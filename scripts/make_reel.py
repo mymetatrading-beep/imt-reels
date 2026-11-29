@@ -94,13 +94,18 @@ STEP = min(0.2, 2.8 / len(OHLC)) if V2 else min(0.25, 4.2 / len(OHLC))
 C0 = -2 * STEP if V2 else 0.4
 MARK = CH.get("marker", {}).get("candle")
 REV = CH["hit_candle"]
+# gancio v4 (default dal 29/11/2026, retention 15,8%): al fotogramma 0 il grafico e' gia'
+# quasi completo e il colpo arriva entro ~1 s. "hook_style": "v3" = comportamento precedente.
+HOOK4 = V3 and SPEC.get("hook_style", "v4") == "v4"
+if HOOK4:
+    C0 = -max(2, REV - 4) * STEP
 SPIKE = CH.get("spike", False)
 HIT = C0 + REV * STEP + 0.17
 YMIN, YMAX = CH["yrange"]
 LEVEL = CH.get("level")
 # tempi delle scene
 if V2:
-    T_RULES = round(CH_T0 + HIT + 2.2, 2)   # impatto + frase finale ben leggibili
+    T_RULES = round(CH_T0 + HIT + (2.0 if V3 and SPEC.get("hook_style", "v4") == "v4" else 2.2), 2)   # impatto + frase finale ben leggibili
     T_OUTRO = T_RULES + 3.0
     DUR = T_OUTRO + 1.7
 else:
@@ -410,6 +415,19 @@ if V2 and SPEC.get("music") != "classic":
                     style=style, seed=sum(map(ord, os.path.basename(OUT))))
 else:
     music()
+if HOOK4:   # colpo audio al fotogramma 0 per fermare lo scroll
+    with wave.open(os.path.join(WORK, "music.wav"), "rb") as w:
+        sr, nch = w.getframerate(), w.getnchannels()
+        a = np.frombuffer(w.readframes(w.getnframes()), np.int16).astype(np.float32) / 32767
+    a = a.reshape(-1, nch)
+    n = int(0.7 * sr); tq = np.arange(n) / sr
+    boom = np.sin(2 * np.pi * (48 + 90 * np.exp(-tq * 18)) * tq) * np.exp(-tq * 5.5) * 0.75
+    rng = np.random.default_rng(1)
+    boom[:int(0.06 * sr)] += rng.standard_normal(int(0.06 * sr)) * np.exp(-np.arange(int(0.06 * sr)) / sr * 60) * 0.35
+    a[:n] = a[:n] * 0.55 + boom[:, None]
+    a = np.clip(a, -1, 1)
+    with wave.open(os.path.join(WORK, "music.wav"), "wb") as w:
+        w.setnchannels(nch); w.setsampwidth(2); w.setframerate(sr); w.writeframes((a * 32767).astype(np.int16).tobytes())
 p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
                       "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", os.path.join(WORK, "music.wav"),
                       "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p",

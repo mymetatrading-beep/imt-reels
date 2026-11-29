@@ -16,6 +16,9 @@ def install(g):
     YMIN, YMAX, LEVEL = g["YMIN"], g["YMAX"], g["LEVEL"]
     CH_T0, T_RULES, T_OUTRO = g["CH_T0"], g["T_RULES"], g["T_OUTRO"]
     ease_out_back, ease_out, clamp = g["ease_out_back"], g["ease_out"], g["clamp"]
+    HOOK4 = g.get("HOOK4", False)
+    HOOK_H = 372 if HOOK4 else 330
+    HOOK_Y = 214 if HOOK4 else 226
 
     BG = G.background(W, H)
     BOX = (90, 566, W - 90, 1380)
@@ -35,10 +38,13 @@ def install(g):
     # ---------- gancio (precalcolato) ----------
     def build_hook():
         rows = SPEC["hook"]
-        im = Image.new("RGBA", (W, 330), (0, 0, 0, 0)); di = ImageDraw.Draw(im)
+        im = Image.new("RGBA", (W, HOOK_H), (0, 0, 0, 0)); di = ImageDraw.Draw(im)
         sizes = []
         for row in rows:
-            sz = min(row.get("size", 96), 96 if len(rows) < 3 else 76)
+            if HOOK4:   # gancio piu' grande: deve dominare il primo fotogramma
+                sz = min(max(row.get("size", 118), 118), 124 if len(rows) < 3 else 94)
+            else:
+                sz = min(row.get("size", 96), 96 if len(rows) < 3 else 76)
             while sz > 50:
                 ff = G.font(sz, "extrabold")
                 tot = sum(di.textlength(w_, font=ff) for w_ in row["words"]) + sz * 0.26 * (len(row["words"]) - 1)
@@ -46,7 +52,7 @@ def install(g):
                 sz -= 4
             sizes.append(sz)
         lh = [int(sz * 1.28) for sz in sizes]
-        y = max(0, (318 - sum(lh)) // 2)
+        y = max(0, (HOOK_H - 12 - sum(lh)) // 2)
         for row, sz, l in zip(rows, sizes, lh):
             ff = G.font(sz, "extrabold"); sp = sz * 0.26
             ws = [di.textlength(w_, font=ff) for w_ in row["words"]]
@@ -240,13 +246,27 @@ def install(g):
             d.polygon([(ax - 48, ay + 118), (ax + 48, ay + 118), (ax, ay + 186)], fill=G.PINK)
         ctext(d, 1700, "Educational content. Not financial advice.", G.font(32, "medium"), G.GREY)
 
+    TEASE = SPEC.get("tease", "Watch the next candle...")
+
+    def tease(img, t):
+        # frase di attesa nella meta' bassa (vuota) prima del colpo: motivo per restare
+        d = ImageDraw.Draw(img)
+        a = 0.6 + 0.4 * (0.5 + 0.5 * math.sin(t * 11))
+        f = fit(d, TEASE, "bold", 56, W - 200)
+        ctext(d, 1430, TEASE, f, G.WHITE + (int(255 * a),))
+        bob = math.sin(t * 9) * 10
+        ax, ay = W / 2, 1530 - bob
+        d.polygon([(ax - 34, ay + 30), (ax + 34, ay + 30), (ax, ay - 20)], fill=G.PINK + (int(255 * a),))
+
     def frame(t):
         img = BG.copy()
         shake = (0, 0)
         if t < T_RULES:
             chart(img, t)
             s = 1 + 0.07 * (1 - ease_out(t / 0.35))
-            G.paste(img, HOOK, (0, 226), s, 1.0)
+            G.paste(img, HOOK, (0, HOOK_Y), s, 1.0)
+            if HOOK4 and t - CH_T0 < HIT:
+                tease(img, t)
             lt = t - CH_T0
             if HIT < lt < HIT + 0.5:
                 k = (HIT + 0.5 - lt) / 0.5
@@ -255,6 +275,10 @@ def install(g):
             rules(img, t)
         else:
             outro(img, t)
+        if HOOK4 and t < T_RULES:   # lento zoom-in: movimento continuo dal fotogramma 0
+            z = 1 + 0.04 * ease_out(clamp(t / T_RULES))
+            zw, zh = int(W * z), int(H * z)
+            img = img.resize((zw, zh), Image.BILINEAR).crop(((zw - W) // 2, (zh - H) // 2, (zw - W) // 2 + W, (zh - H) // 2 + H))
         G.paste_header(img, W, 92)
         if shake != (0, 0):
             img = img.transform(img.size, Image.AFFINE, (1, 0, -shake[0], 0, 1, -shake[1]),
