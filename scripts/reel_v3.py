@@ -17,8 +17,8 @@ def install(g):
     CH_T0, T_RULES, T_OUTRO = g["CH_T0"], g["T_RULES"], g["T_OUTRO"]
     ease_out_back, ease_out, clamp = g["ease_out_back"], g["ease_out"], g["clamp"]
     HOOK4 = g.get("HOOK4", False)
-    HOOK_H = 372 if HOOK4 else 330
-    HOOK_Y = 214 if HOOK4 else 226
+    HOOK_H = 344 if HOOK4 else 330
+    HOOK_Y = 200 if HOOK4 else 226
 
     BG = G.background(W, H)
     BOX = (90, 566, W - 90, 1380)
@@ -42,7 +42,7 @@ def install(g):
         sizes = []
         for row in rows:
             if HOOK4:   # gancio piu' grande: deve dominare il primo fotogramma
-                sz = min(max(row.get("size", 118), 118), 124 if len(rows) < 3 else 94)
+                sz = min(max(row.get("size", 118), 118), 116 if len(rows) < 3 else 84)
             else:
                 sz = min(row.get("size", 96), 96 if len(rows) < 3 else 76)
             while sz > 50:
@@ -278,7 +278,8 @@ def install(g):
         if HOOK4 and t < T_RULES:   # lento zoom-in: movimento continuo dal fotogramma 0
             z = 1 + 0.04 * ease_out(clamp(t / T_RULES))
             zw, zh = int(W * z), int(H * z)
-            img = img.resize((zw, zh), Image.BILINEAR).crop(((zw - W) // 2, (zh - H) // 2, (zw - W) // 2 + W, (zh - H) // 2 + H))
+            oy = int(560 * (z - 1))   # zoom centrato sul bordo gancio/grafico: il gancio non sale
+            img = img.resize((zw, zh), Image.BILINEAR).crop(((zw - W) // 2, oy, (zw - W) // 2 + W, oy + H))
         G.paste_header(img, W, 92)
         if shake != (0, 0):
             img = img.transform(img.size, Image.AFFINE, (1, 0, -shake[0], 0, 1, -shake[1]),
