@@ -1,0 +1,181 @@
+{
+ "hook_type": "mistake",
+ "hook": [
+  {
+   "words": [
+    "You",
+    "fade"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "a",
+    "naked"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "POC."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Naked POC 24,410 > the magnet",
+  "subtitle": "Friday's POC never retested...",
+  "yrange": [
+   30,
+   80
+  ],
+  "level": {
+   "value": 66,
+   "label": "NAKED POC 24,410",
+   "label_after": "TAGGED",
+   "right": true
+  },
+  "ohlc": [
+   [
+    40,
+    43,
+    38,
+    42
+   ],
+   [
+    42,
+    45,
+    41,
+    44
+   ],
+   [
+    44,
+    46,
+    42,
+    43
+   ],
+   [
+    43,
+    48,
+    42,
+    47
+   ],
+   [
+    47,
+    50,
+    46,
+    49
+   ],
+   [
+    49,
+    50,
+    46,
+    47
+   ],
+   [
+    47,
+    48,
+    45,
+    46
+   ],
+   [
+    46,
+    52,
+    45,
+    51
+   ],
+   [
+    51,
+    55,
+    50,
+    54
+   ],
+   [
+    54,
+    58,
+    53,
+    57
+   ],
+   [
+    57,
+    61,
+    56,
+    60
+   ],
+   [
+    60,
+    67,
+    59,
+    64
+   ],
+   [
+    64,
+    65,
+    58,
+    59
+   ],
+   [
+    59,
+    60,
+    55,
+    56
+   ],
+   [
+    56,
+    58,
+    54,
+    57
+   ],
+   [
+    57,
+    58,
+    52,
+    53
+   ]
+  ],
+  "marker": {
+   "candle": 6,
+   "y": 38,
+   "label": "SHORT THE DRIFT",
+   "label_after": "STOPPED OUT",
+   "good": false
+  },
+  "hit_candle": 11,
+  "spike": true,
+  "thuds": [
+   11
+  ],
+  "impact": "POC TAGGED",
+  "impact_bad": true,
+  "punch": [
+   "It's a magnet. ",
+   "Wait for the tag."
+  ]
+ },
+ "rules": [
+  [
+   "Mark every ",
+   "NAKED",
+   " POC"
+  ],
+  [
+   "Don't fade the ",
+   "DRIFT",
+   ""
+  ],
+  [
+   "Read the ",
+   "TAG",
+   " on footprint"
+  ]
+ ],
+ "caption": "You fade a naked POC. ⚠️\n\nFriday's POC at 24,410 was never retested: the price where most volume traded is still \"unfinished business\". Monday opens at 24,355 and drifts higher with shallow pullbacks. Every short on those pullbacks gets stopped, because price is being pulled back to where value was built. The trade is not the drift, it's the reaction AT the POC: stacked sell imbalances and a negative delta there say responsive sellers are defending it.\n\n1️⃣ Mark every naked POC from previous sessions\n2️⃣ Don't fade the drift toward it before it's tagged\n3️⃣ Read the tag on the footprint: rejection or acceptance\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#volumeprofile #orderflow #nakedpoc #footprint #auctionmarkettheory #daytrading #futurestrading #smartmoneyconcepts"
+}

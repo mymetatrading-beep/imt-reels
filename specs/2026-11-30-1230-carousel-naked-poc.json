@@ -1,0 +1,118 @@
+{
+ "format": "carousel",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "VOLUME PROFILE · ORDER FLOW",
+   "title": [
+    "A naked POC",
+    "isn't old news.",
+    "It's a MAGNET."
+   ],
+   "pink": [
+    2
+   ],
+   "sub": "Why price drifts back to untested value, and how to read the tag."
+  },
+  {
+   "kind": "point",
+   "num": 1,
+   "title": "What a naked POC is",
+   "body": "The POC is the price with the most volume of a session. It is \"naked\" when no later session has traded back to it. Value was built there and the auction is unfinished, so price tends to return.",
+   "tip": "Untested value = unfinished business."
+  },
+  {
+   "kind": "point",
+   "num": 2,
+   "title": "The setup on NQ",
+   "body": "Friday's POC sits at 24,410, never retested. Monday opens at 24,355 and drifts higher with shallow pullbacks. Every short on those pullbacks gets stopped: price is being pulled toward the old value.",
+   "tip": "Before the tag, the drift is not your trade."
+  },
+  {
+   "kind": "point",
+   "num": 3,
+   "title": "Footprint at the tag",
+   "body": "At 24,410 sellers hit the bid 3x or more the ask one tick above: 3 stacked sell imbalances at 24,409-24,411 and the high can't extend.",
+   "footprint": {
+    "rows": [
+     [
+      24413,
+      30,
+      20
+     ],
+     [
+      24412,
+      70,
+      35
+     ],
+     [
+      24411,
+      240,
+      40
+     ],
+     [
+      24410,
+      330,
+      75
+     ],
+     [
+      24409,
+      260,
+      85
+     ],
+     [
+      24408,
+      150,
+      120
+     ],
+     [
+      24407,
+      110,
+      140
+     ]
+    ],
+    "sell_imb": [
+     2,
+     3,
+     4
+    ],
+    "poc": 3,
+    "label": "3 stacked sells at the POC · delta -675"
+   }
+  },
+  {
+   "kind": "point",
+   "num": 4,
+   "title": "Rejection vs acceptance",
+   "body": "Rejection: price tags the POC, sell imbalances print, delta stays negative and price leaves fast. Acceptance: price holds above, volume builds, delta flips positive and the old POC becomes support.",
+   "tip": "Tag + sells = fade. Tag + time = follow."
+  },
+  {
+   "kind": "rule",
+   "title": "THE RULE",
+   "items": [
+    [
+     "Mark every ",
+     "NAKED",
+     " POC"
+    ],
+    [
+     "Don't fade the ",
+     "DRIFT",
+     ""
+    ],
+    [
+     "Read the ",
+     "TAG",
+     ""
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "FOLLOW",
+   "sub": "Daily order flow and SMC rules, explained on the footprint."
+  }
+ ],
+ "caption": "A naked POC isn't old news. It's a MAGNET. ⚠️\n\nThe POC is the price where a session traded the most volume. When no later session trades back to it, it stays \"naked\": the auction there is unfinished and price tends to return. On NQ, Friday's POC at 24,410 was untested. Monday opened at 24,355 and drifted higher, stopping every short on the shallow pullbacks. At the tag, the footprint printed 3 stacked sell imbalances at 24,409-24,411 (sellers hitting the bid 3x or more the ask one tick above), delta -675, and the high could not extend: responsive sellers defended old value.\n\n1️⃣ Mark every naked POC from previous sessions on your profile\n2️⃣ Don't fade the drift toward it before it's tagged\n3️⃣ Read the tag: stacked sells + negative delta = rejection, time + volume above = acceptance\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#volumeprofile #orderflow #nakedpoc #footprint #auctionmarkettheory #daytrading #futurestrading #smartmoneyconcepts"
+}

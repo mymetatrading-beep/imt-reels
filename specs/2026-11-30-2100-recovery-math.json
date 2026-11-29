@@ -1,0 +1,181 @@
+{
+ "hook_type": "number",
+ "hook": [
+  {
+   "words": [
+    "Lose",
+    "50%?"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "You",
+    "need"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "+100%."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Account equity > recovery math",
+  "subtitle": "Risking 10% per trade...",
+  "yrange": [
+   36,
+   86
+  ],
+  "level": {
+   "value": 50,
+   "label": "EQUITY -50%",
+   "label_after": "NEED +100%",
+   "right": true
+  },
+  "ohlc": [
+   [
+    76,
+    79,
+    75,
+    78
+   ],
+   [
+    78,
+    80,
+    77,
+    79
+   ],
+   [
+    79,
+    80,
+    76,
+    77
+   ],
+   [
+    77,
+    78,
+    71,
+    72
+   ],
+   [
+    72,
+    73,
+    66,
+    67
+   ],
+   [
+    67,
+    68,
+    62,
+    63
+   ],
+   [
+    63,
+    64,
+    57,
+    58
+   ],
+   [
+    58,
+    59,
+    53,
+    54
+   ],
+   [
+    54,
+    55,
+    50,
+    51
+   ],
+   [
+    51,
+    52,
+    46,
+    47
+   ],
+   [
+    47,
+    49,
+    46,
+    48
+   ],
+   [
+    48,
+    50,
+    47,
+    49
+   ],
+   [
+    49,
+    50,
+    47,
+    48
+   ],
+   [
+    48,
+    51,
+    47,
+    50
+   ],
+   [
+    50,
+    51,
+    48,
+    49
+   ],
+   [
+    49,
+    52,
+    48,
+    51
+   ]
+  ],
+  "marker": {
+   "candle": 3,
+   "y": 84,
+   "label": "RISK 10%",
+   "label_after": "7 LOSSES",
+   "good": false
+  },
+  "hit_candle": 9,
+  "spike": true,
+  "thuds": [
+   9
+  ],
+  "impact": "NEED +100%",
+  "impact_bad": true,
+  "punch": [
+   "Losses compound. ",
+   "Keep them small."
+  ]
+ },
+ "rules": [
+  [
+   "Risk ",
+   "1%",
+   " per trade"
+  ],
+  [
+   "-10% needs ",
+   "+11%",
+   ""
+  ],
+  [
+   "-50% needs ",
+   "+100%",
+   ""
+  ]
+ ],
+ "caption": "Lose 50%? You need +100%. ⚠️\n\nRisk 10% per trade and just 7 losses in a row take the account to about -52%. Now the math turns against you: getting back to breakeven needs +100%, double what you lost. With 1% risk, the same 7 losses cost about -7%, and +7.5% brings you back. Small losses are not a weakness, they are what keeps you in the game.\n\n1️⃣ Risk around 1% per trade, not 5-10%\n2️⃣ A -10% drawdown needs +11% to recover\n3️⃣ A -50% drawdown needs +100%: protect the account first\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#riskmanagement #positionsizing #drawdown #tradingpsychology #daytrading #futurestrading #smartmoneyconcepts #tradingtips"
+}
