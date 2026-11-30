@@ -1,0 +1,16 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "NQ spikes to a new high at 24,570. Intrabar delta hits +900, but the bar closes at 24,520 with delta +40. What is it telling you?",
+   "options": [
+    "Strong buyers: go long",
+    "Buyers absorbed and trapped",
+    "Nothing: delta is positive"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

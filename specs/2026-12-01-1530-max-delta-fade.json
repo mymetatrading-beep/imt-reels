@@ -1,0 +1,194 @@
+{
+ "hook_type": "contrarian",
+ "hook": [
+  {
+   "words": [
+    "Positive"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "delta",
+    "isn't"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "BULLISH."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Max delta +900 > close +40",
+  "subtitle": "New high. Buyers lifting. Then...",
+  "yrange": [
+   34,
+   80
+  ],
+  "level": {
+   "value": 57,
+   "label": "SPIKE LOW 24,512",
+   "label_after": "BROKEN",
+   "right": true
+  },
+  "ohlc": [
+   [
+    40,
+    43,
+    38,
+    42
+   ],
+   [
+    42,
+    45,
+    41,
+    44
+   ],
+   [
+    44,
+    47,
+    43,
+    46
+   ],
+   [
+    46,
+    47,
+    43,
+    44
+   ],
+   [
+    44,
+    49,
+    43,
+    48
+   ],
+   [
+    48,
+    52,
+    47,
+    51
+   ],
+   [
+    51,
+    53,
+    49,
+    50
+   ],
+   [
+    50,
+    55,
+    49,
+    54
+   ],
+   [
+    54,
+    58,
+    53,
+    57
+   ],
+   [
+    57,
+    59,
+    55,
+    58
+   ],
+   [
+    58,
+    72,
+    57,
+    59
+   ],
+   [
+    59,
+    61,
+    56,
+    57
+   ],
+   [
+    57,
+    58,
+    52,
+    53
+   ],
+   [
+    53,
+    55,
+    50,
+    51
+   ],
+   [
+    51,
+    52,
+    47,
+    48
+   ],
+   [
+    48,
+    50,
+    45,
+    46
+   ]
+  ],
+  "bubbles": [
+   {
+    "candle": 10,
+    "y": 69,
+    "r": 24,
+    "buy": true
+   },
+   {
+    "candle": 12,
+    "y": 55,
+    "r": 22,
+    "buy": false
+   }
+  ],
+  "marker": {
+   "candle": 10,
+   "y": 76,
+   "label": "LONG ON +900",
+   "label_after": "CLOSED +40",
+   "good": false
+  },
+  "hit_candle": 12,
+  "spike": true,
+  "thuds": [
+   12
+  ],
+  "impact": "DELTA FADED",
+  "impact_bad": true,
+  "punch": [
+   "+900 at the high, ",
+   "+40 at the close."
+  ]
+ },
+ "rules": [
+  [
+   "Check ",
+   "MAX",
+   " vs close delta"
+  ],
+  [
+   "Faded at a high = ",
+   "TRAPPED",
+   ""
+  ],
+  [
+   "Short the ",
+   "BAR LOW",
+   " break"
+  ]
+ ],
+ "caption": "Positive delta isn't BULLISH. ⚠️\n\nNQ spikes to a new high at 24,570 and intrabar the delta reaches +900: aggressive buyers lifting the offer. But the bar closes back at 24,520 with delta just +40. Passive sellers absorbed the buying and market sells erased almost all of it before the close. Those buyers are now trapped above, with their stops under the bar low. The closing delta looks \"positive\", the max delta tells the real story.\n\n1️⃣ Compare max delta with closing delta on every bar at a high\n2️⃣ Big max delta + weak close + long upper wick = buyers absorbed and trapped\n3️⃣ The trigger is the break of the bar low, invalidation above the spike high\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #delta #footprint #cumulativedelta #trappedtraders #daytrading #futurestrading #smartmoneyconcepts"
+}

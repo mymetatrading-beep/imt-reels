@@ -1,0 +1,193 @@
+{
+ "hook_type": "question",
+ "hook": [
+  {
+   "words": [
+    "Sharp",
+    "rally."
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "Who's",
+    "really"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "BUYING?"
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "P-shape rally > short covering",
+  "subtitle": "Fast up, thin below, no follow-through...",
+  "yrange": [
+   38,
+   80
+  ],
+  "level": {
+   "value": 60,
+   "label": "P VALUE LOW 24,460",
+   "label_after": "NO ACCEPTANCE",
+   "right": true
+  },
+  "ohlc": [
+   [
+    70,
+    72,
+    67,
+    68
+   ],
+   [
+    68,
+    69,
+    64,
+    65
+   ],
+   [
+    65,
+    66,
+    61,
+    62
+   ],
+   [
+    62,
+    63,
+    57,
+    58
+   ],
+   [
+    58,
+    60,
+    55,
+    56
+   ],
+   [
+    56,
+    57,
+    52,
+    53
+   ],
+   [
+    53,
+    54,
+    49,
+    50
+   ],
+   [
+    50,
+    51,
+    46,
+    47
+   ],
+   [
+    47,
+    49,
+    45,
+    48
+   ],
+   [
+    48,
+    56,
+    47,
+    55
+   ],
+   [
+    55,
+    63,
+    54,
+    62
+   ],
+   [
+    62,
+    68,
+    61,
+    67
+   ],
+   [
+    67,
+    69,
+    65,
+    66
+   ],
+   [
+    66,
+    68,
+    64,
+    67
+   ],
+   [
+    67,
+    68,
+    64,
+    65
+   ],
+   [
+    65,
+    66,
+    56,
+    57
+   ],
+   [
+    57,
+    58,
+    52,
+    53
+   ],
+   [
+    53,
+    54,
+    49,
+    50
+   ]
+  ],
+  "marker": {
+   "candle": 12,
+   "y": 73,
+   "label": "CHASE THE RALLY",
+   "label_after": "TRAPPED LONGS",
+   "good": false
+  },
+  "hit_candle": 15,
+  "spike": true,
+  "thuds": [
+   15
+  ],
+  "impact": "NO NEW LONGS",
+  "impact_bad": true,
+  "punch": [
+   "Short covering, ",
+   "not new buyers."
+  ]
+ },
+ "rules": [
+  [
+   "Thin below = ",
+   "SHORTS",
+   " covering"
+  ],
+  [
+   "Don't ",
+   "CHASE",
+   " the spike"
+  ],
+  [
+   "Buy only on ",
+   "ACCEPTANCE",
+   ""
+  ]
+ ],
+ "caption": "Sharp rally. Who's really BUYING? 🤔\n\nAfter a selloff, NQ rips from 24,400 to 24,480 in three bars. The volume profile turns P-shaped: thin single prints below, volume piling up at the top (value low around 24,460). Delta is positive, but much of it is shorts buying back to cover, not new initiative longs. Once they are out, nobody is left to push: the high can't extend and price slides back into the thin zone, trapping whoever chased the top of the P.\n\n1️⃣ P-shape after a selloff with thin prints below = often short covering\n2️⃣ Don't chase the top of the P\n3️⃣ Buy only on acceptance: value building higher and holding on retests\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #volumeprofile #marketprofile #shortcovering #footprint #daytrading #futurestrading #smartmoneyconcepts"
+}

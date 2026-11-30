@@ -1,0 +1,128 @@
+{
+ "format": "carousel",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "ORDER FLOW · DELTA",
+   "title": [
+    "Positive delta",
+    "isn't bullish.",
+    "Read the MAX."
+   ],
+   "pink": [
+    2
+   ],
+   "sub": "How max delta vs closing delta exposes trapped buyers at a high."
+  },
+  {
+   "kind": "point",
+   "num": 1,
+   "title": "Three deltas per bar",
+   "body": "Every footprint bar has a closing delta, a max delta and a min delta: the highest and lowest the delta reached while the bar was open. The close alone hides what happened inside the bar.",
+   "tip": "The path matters, not just the close."
+  },
+  {
+   "kind": "point",
+   "num": 2,
+   "title": "The setup on NQ",
+   "body": "After a steady rally, NQ spikes to 24,570. Intrabar delta hits +900 as buyers lift the offer. The bar closes back at 24,520 with delta +40: almost all of that buying was erased.",
+   "tip": "+900 to +40 = about 96% faded."
+  },
+  {
+   "kind": "point",
+   "num": 3,
+   "title": "Footprint at the high",
+   "body": "A last buy imbalance at 24,570, then sellers hit the bid 3x or more the ask one tick above: 3 stacked sell imbalances at 24,565-24,567.",
+   "footprint": {
+    "rows": [
+     [
+      24570,
+      15,
+      210
+     ],
+     [
+      24569,
+      40,
+      260
+     ],
+     [
+      24568,
+      90,
+      70
+     ],
+     [
+      24567,
+      290,
+      60
+     ],
+     [
+      24566,
+      340,
+      50
+     ],
+     [
+      24565,
+      260,
+      45
+     ],
+     [
+      24564,
+      120,
+      120
+     ]
+    ],
+    "sell_imb": [
+     3,
+     4,
+     5
+    ],
+    "buy_imb": [
+     0
+    ],
+    "poc": 4,
+    "label": "Top of the spike bar · 3 stacked sells"
+   }
+  },
+  {
+   "kind": "point",
+   "num": 4,
+   "title": "Healthy vs faded push",
+   "body": "Healthy: closing delta near the max, close near the high. Faded: big max delta, small closing delta, long upper wick. The buyers who paid up are underwater and their stops sit under the bar low.",
+   "tip": "Weak close vs max at a high = fade risk."
+  },
+  {
+   "kind": "point",
+   "num": 5,
+   "title": "The trigger",
+   "body": "Don't short the spike itself. Wait for price to break the bar low at 24,512 with delta staying negative; invalidation above 24,570. A reclaim of the high with delta kills the idea.",
+   "tip": "Location + footprint + break."
+  },
+  {
+   "kind": "rule",
+   "title": "THE RULE",
+   "items": [
+    [
+     "Read ",
+     "MAX",
+     " delta, not just close"
+    ],
+    [
+     "Faded at a high = ",
+     "TRAPPED",
+     ""
+    ],
+    [
+     "Trigger: ",
+     "BAR LOW",
+     " break"
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "FOLLOW",
+   "sub": "Daily order flow and SMC rules, explained on the footprint."
+  }
+ ],
+ "caption": "Positive delta isn't bullish. Read the MAX. ⚠️\n\nEvery footprint bar has three deltas: the closing delta, plus the max and min delta reached while the bar was open. On NQ, a spike to a new high at 24,570 pushed intrabar delta to +900, yet the bar closed back at 24,520 with delta +40. At the top, a last buy imbalance at 24,570 was followed by 3 stacked sell imbalances at 24,565-24,567 (sellers hitting the bid 3x or more the ask one tick above). Passive sellers absorbed the buying, market sells erased it, and the buyers who paid up were left trapped above the bar low.\n\n1️⃣ Read max delta vs closing delta on every bar at a high\n2️⃣ Big max delta + weak close + long upper wick = buyers absorbed and trapped\n3️⃣ Trigger on the break of the bar low with delta staying negative, invalidation above the spike high\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #delta #footprint #cumulativedelta #trappedtraders #daytrading #futurestrading #smartmoneyconcepts"
+}

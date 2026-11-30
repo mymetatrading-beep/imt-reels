@@ -1,0 +1,15 @@
+{
+  "publish_at": "2026-12-01T12:30:00+01:00",
+  "type": "CAROUSEL",
+  "media": [
+    "posts/2026-12-01-1230-carousel-max-delta-01.jpg",
+    "posts/2026-12-01-1230-carousel-max-delta-02.jpg",
+    "posts/2026-12-01-1230-carousel-max-delta-03.jpg",
+    "posts/2026-12-01-1230-carousel-max-delta-04.jpg",
+    "posts/2026-12-01-1230-carousel-max-delta-05.jpg",
+    "posts/2026-12-01-1230-carousel-max-delta-06.jpg",
+    "posts/2026-12-01-1230-carousel-max-delta-07.jpg",
+    "posts/2026-12-01-1230-carousel-max-delta-08.jpg"
+  ],
+  "caption": "Positive delta isn't bullish. Read the MAX. ⚠️\n\nEvery footprint bar has three deltas: the closing delta, plus the max and min delta reached while the bar was open. On NQ, a spike to a new high at 24,570 pushed intrabar delta to +900, yet the bar closed back at 24,520 with delta +40. At the top, a last buy imbalance at 24,570 was followed by 3 stacked sell imbalances at 24,565-24,567 (sellers hitting the bid 3x or more the ask one tick above). Passive sellers absorbed the buying, market sells erased it, and the buyers who paid up were left trapped above the bar low.\n\n1️⃣ Read max delta vs closing delta on every bar at a high\n2️⃣ Big max delta + weak close + long upper wick = buyers absorbed and trapped\n3️⃣ Trigger on the break of the bar low with delta staying negative, invalidation above the spike high\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #delta #footprint #cumulativedelta #trappedtraders #daytrading #futurestrading #smartmoneyconcepts"
+}

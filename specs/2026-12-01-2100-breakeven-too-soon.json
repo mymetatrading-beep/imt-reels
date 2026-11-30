@@ -1,0 +1,182 @@
+{
+ "hook_type": "mistake",
+ "hook": [
+  {
+   "words": [
+    "You",
+    "move",
+    "to"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "breakeven"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "too",
+    "SOON."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    1
+   ],
+   "underline": 1,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Breakeven at +4 > wicked out",
+  "subtitle": "Long 24,450. Stop under the swing low...",
+  "yrange": [
+   32,
+   80
+  ],
+  "level": {
+   "value": 45,
+   "label": "ENTRY 24,450",
+   "label_after": "BE HIT",
+   "right": true
+  },
+  "ohlc": [
+   [
+    50,
+    52,
+    47,
+    48
+   ],
+   [
+    48,
+    49,
+    44,
+    45
+   ],
+   [
+    45,
+    46,
+    41,
+    42
+   ],
+   [
+    42,
+    44,
+    40,
+    43
+   ],
+   [
+    43,
+    47,
+    42,
+    46
+   ],
+   [
+    46,
+    50,
+    45,
+    49
+   ],
+   [
+    49,
+    50,
+    46,
+    47
+   ],
+   [
+    47,
+    48,
+    44,
+    45
+   ],
+   [
+    45,
+    49,
+    44,
+    48
+   ],
+   [
+    48,
+    53,
+    47,
+    52
+   ],
+   [
+    52,
+    56,
+    51,
+    55
+   ],
+   [
+    55,
+    60,
+    54,
+    59
+   ],
+   [
+    59,
+    62,
+    57,
+    61
+   ],
+   [
+    61,
+    66,
+    60,
+    65
+   ],
+   [
+    65,
+    68,
+    63,
+    67
+   ],
+   [
+    67,
+    72,
+    66,
+    71
+   ]
+  ],
+  "marker": {
+   "candle": 5,
+   "y": 55,
+   "label": "BE AT +4",
+   "label_after": "WICKED OUT",
+   "good": false
+  },
+  "hit_candle": 7,
+  "spike": true,
+  "thuds": [
+   7
+  ],
+  "impact": "STOPPED AT 0",
+  "impact_bad": true,
+  "punch": [
+   "Then it ran +30. ",
+   "Without you."
+  ]
+ },
+ "rules": [
+  [
+   "Stop goes below ",
+   "STRUCTURE",
+   ""
+  ],
+  [
+   "BE only after a ",
+   "NEW",
+   " higher low"
+  ],
+  [
+   "Noise isn't ",
+   "INVALIDATION",
+   ""
+  ]
+ ],
+ "caption": "You move to breakeven too SOON. ⚠️\n\nLong at 24,450 with the stop under the swing low at 24,425: that low is your invalidation. Price goes +4 points and you move the stop to breakeven to \"protect\" the trade. A normal pullback retests the entry, takes you out at zero, and the move runs +30 points without you. The swing low never broke: the idea was still valid. A breakeven stop inside the noise turns a good trade into a scratch.\n\n1️⃣ Keep the stop beyond structure, where the idea is wrong\n2️⃣ Move to breakeven only after a new higher low has formed above entry\n3️⃣ A retest of your entry is noise, not invalidation\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#riskmanagement #stoploss #breakeven #trademanagement #tradingpsychology #daytrading #futurestrading #smartmoneyconcepts"
+}
