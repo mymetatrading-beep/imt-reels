@@ -76,3 +76,8 @@ Oltre al testo, i file in `telegram/queue/*.json` possono avere:
 
 Percorsi nel repo oppure URL https. Se il testo supera 1024 caratteri il media esce senza didascalia e il testo subito dopo.
 Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto", "video": "reels/2026-11-25-0800-x.mp4"}`
+
+## Reel con la faccia di Glauco alle 17:00 (dal 02/12/2026)
+- Video girati da Glauco dai copioni e montati in chat: file `reels/AAAA-MM-GG-1700-face-*.mp4`, coda `queue/AAAA-MM-GG-1700-face-*.json`, `"hook_type": "face"`. Sono un Reel Instagram IN PIÙ alle 17:00 (non occupano gli slot 08:00/15:30/21:00).
+- Nei giorni in cui esiste un Reel face con `youtube_at` alle 17:00, lo Short YouTube delle 17:00 è il Reel face: il Reel delle 21:00 di quel giorno va creato con `"no_youtube": true` (senza `youtube_at`). Lo Short delle 18:30 resta invariato.
+- In programma: 02/12 absorption (solo Instagram, limite 24 h del passaggio orari), 03/12 POC, 04/12 sweep, 05/12 mindset (con Short alle 17:00).
