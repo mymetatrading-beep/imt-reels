@@ -251,7 +251,8 @@ def add_youtube(f, post, chans):
     target = datetime.fromisoformat(post.get("youtube_at") or post["publish_at"])
     soon = datetime.now(timezone.utc).replace(microsecond=0) + timedelta(minutes=5)
     target = max(target, soon.astimezone(target.tzinfo))
-    if target.weekday() == 6 and target.hour < 20:
+    if target.weekday() == 6 and target.hour < 20 and not post.get("youtube_at"):
+        # (dal 01/12/2026 la domenica esce 1 solo Short alle 17:00 con youtube_at: quello passa)
         # domenica: niente Short delle 18 (scelta dell'utente); azzera anche lo slittamento
         post["no_youtube"] = True
         json.dump(post, open(f, "w"), indent=2, ensure_ascii=False)

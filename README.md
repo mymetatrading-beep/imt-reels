@@ -29,6 +29,16 @@ Reel di IMT
 - Reel: gancio leggibile dal fotogramma 0 sopra la lastra del grafico (parola chiave rosa sottolineata), grafico in movimento da subito, riflesso che scorre sulla lastra nei primi secondi, impatto in una lastra di vetro, regole in lastre che entrano con scala + dissolvenza, finale con logo e FOLLOW.
 - Footprint (caroselli): ask in pillola rosa = buy imbalance, bid in pillola argento = sell imbalance, POC con contorno oro.
 
+## Storie video "nuovo Reel" e storie dei Reel promo (dal 01/12/2026)
+- `python3 scripts/make_story_video.py reels/REEL.mp4 reels/OUT.mp4 "ETICHETTA" "testo in basso"`: stesso video e musica del Reel ridotto al 78%, pillola di vetro rosa in alto e lastra di vetro in basso (stile v3). Con `>` nel testo in basso la seconda parte va a capo in rosa. `PREVIEW=1` salva `OUT-preview.png` (da cancellare prima del commit).
+- Nuovo Reel (08:30): `"NEW REEL" "Full rule on our profile > @institutionalmetatrading"` -> `reels/AAAA-MM-GG-0830-story-newreel.mp4`.
+- Libro: `"MY BOOK"`/`"IL MIO LIBRO"` + `"Link in bio"`; Telegram: `"TELEGRAM IMT"` + `"Entra gratis: link in bio"` (30 min dopo il Reel promo).
+- Coda: `"type": "STORIES"`, `"media": ["reels/...mp4"]`, caption vuota, `"no_youtube": true`.
+
+## YouTube Shorts alle 17:00 e 18:30 (test dal 01/12/2026)
+- Lun-sab: 18:30 = Short principale (miglior Reel tecnico, o Reel del libro) con teaser Telegram; 17:00 = Reel delle 21:00 di Instagram. Domenica: 1 solo Short alle 17:00 (`buffer_sync.py` lo lascia passare se ha `youtube_at`).
+- Passaggio dai vecchi orari: il 02/12 per il limite 24 h mobili può uscire un solo Short (quello delle 18:30); l'altro resta solo su Instagram.
+
 ## Durata dei Reel ~7 s (dal 01/12/2026)
 - Con il gancio v4 (default v3) il Reel dura gia' ~7,5 s e il colpo sul grafico arriva entro ~1 s (verificato sui Reel del 01/12: 7,47-7,57 s).
 - Campo opzionale `"duration": 7.0` nella spec: accorcia la scena della regola e il finale (impatto invariato). Senza campo nulla cambia.
