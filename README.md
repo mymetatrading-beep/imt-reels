@@ -29,6 +29,10 @@ Reel di IMT
 - Reel: gancio leggibile dal fotogramma 0 sopra la lastra del grafico (parola chiave rosa sottolineata), grafico in movimento da subito, riflesso che scorre sulla lastra nei primi secondi, impatto in una lastra di vetro, regole in lastre che entrano con scala + dissolvenza, finale con logo e FOLLOW.
 - Footprint (caroselli): ask in pillola rosa = buy imbalance, bid in pillola argento = sell imbalance, POC con contorno oro.
 
+## Durata dei Reel ~7 s (dal 01/12/2026)
+- Con il gancio v4 (default v3) il Reel dura gia' ~7,5 s e il colpo sul grafico arriva entro ~1 s (verificato sui Reel del 01/12: 7,47-7,57 s).
+- Campo opzionale `"duration": 7.0` nella spec: accorcia la scena della regola e il finale (impatto invariato). Senza campo nulla cambia.
+
 ## Stile dei Reel v2 (dal 24/11/2026)
 - `make_reel.py` usa di default lo stile v2: gancio leggibile già dal primo fotogramma (sopra il grafico), grafico in movimento da subito, regola 1-2-3 veloce, durata ~9-10 s. Per il vecchio stile da 16,5 s: `"version": 1` nella spec.
 - Motivo: nella settimana 17-23/11 circa l'81% degli spettatori lasciava il Reel nei primi 3 secondi.

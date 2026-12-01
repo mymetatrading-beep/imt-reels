@@ -108,6 +108,12 @@ if V2:
     T_RULES = round(CH_T0 + HIT + (2.0 if V3 and SPEC.get("hook_style", "v4") == "v4" else 2.2), 2)   # impatto + frase finale ben leggibili
     T_OUTRO = T_RULES + 3.0
     DUR = T_OUTRO + 1.7
+    # durata opzionale (dal 01/12/2026): "duration": 7.0 accorcia regola e finale
+    # mantenendo l'impatto entro ~1 s; senza campo resta ~7,5 s
+    if SPEC.get("duration"):
+        extra = max(0.0, DUR - float(SPEC["duration"]))
+        T_OUTRO = round(T_OUTRO - min(extra * 0.6, 0.6), 2)
+        DUR = max(T_OUTRO + 1.2, DUR - extra)
 else:
     T_RULES, T_OUTRO = 9.5, 14.0
 
