@@ -1,0 +1,175 @@
+{
+ "hook_type": "contrarian",
+ "hook": [
+  {
+   "words": [
+    "Balance"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "isn't"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "BORING."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "3 days of balance > breakout",
+  "subtitle": "Value overlapping 24,400-24,460...",
+  "yrange": [
+   42,
+   80
+  ],
+  "level": {
+   "value": 58,
+   "label": "BALANCE HIGH 24,460",
+   "label_after": "ACCEPTED",
+   "right": true
+  },
+  "ohlc": [
+   [
+    50,
+    55,
+    47,
+    53
+   ],
+   [
+    53,
+    57,
+    50,
+    51
+   ],
+   [
+    51,
+    53,
+    46,
+    48
+   ],
+   [
+    48,
+    54,
+    47,
+    53
+   ],
+   [
+    53,
+    57,
+    51,
+    52
+   ],
+   [
+    52,
+    55,
+    47,
+    49
+   ],
+   [
+    49,
+    55,
+    48,
+    54
+   ],
+   [
+    54,
+    57,
+    52,
+    56
+   ],
+   [
+    56,
+    58,
+    54,
+    57
+   ],
+   [
+    57,
+    66,
+    56,
+    65
+   ],
+   [
+    65,
+    67,
+    60,
+    61
+   ],
+   [
+    61,
+    68,
+    60,
+    67
+   ],
+   [
+    67,
+    72,
+    66,
+    71
+   ],
+   [
+    71,
+    75,
+    69,
+    74
+   ]
+  ],
+  "bubbles": [
+   {
+    "candle": 9,
+    "y": 62,
+    "r": 24,
+    "buy": true
+   }
+  ],
+  "marker": {
+   "candle": 10,
+   "y": 49,
+   "label": "RETEST HOLDS",
+   "label_after": "LONG",
+   "good": true
+  },
+  "hit_candle": 9,
+  "spike": true,
+  "thuds": [
+   9
+  ],
+  "impact": "EXPANSION",
+  "impact_bad": false,
+  "punch": [
+   "4 stacked buys. ",
+   "Then +60 points."
+  ]
+ },
+ "rules": [
+  [
+   "Mark the ",
+   "BALANCE",
+   " edges"
+  ],
+  [
+   "Break + ",
+   "STACKED",
+   " buys + hold"
+  ],
+  [
+   "Back inside = ",
+   "FAILED",
+   " break"
+  ]
+ ],
+ "caption": "Balance isn't BORING. 📊\n\nThree sessions of NQ with overlapping value between 24,400 and 24,460: most traders get bored, fade every edge and stop paying attention. That compression is energy being stored. When price finally leaves the balance, the footprint shows it: 4 stacked buy imbalances through 24,460, delta +1,100, and the pullback holds above the old balance high. Value starts building higher and the market travels 60 points in an hour.\n\n1️⃣ Mark the edges of multi-day balance: overlapping value areas\n2️⃣ Breakout + stacked buy imbalances + a retest that holds the edge = acceptance, follow it\n3️⃣ Back inside the balance with negative delta = failed breakout, look for the other side\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #volumeprofile #marketprofile #balance #footprint #daytrading #futurestrading #smartmoneyconcepts"
+}

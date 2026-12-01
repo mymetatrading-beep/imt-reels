@@ -1,0 +1,178 @@
+{
+ "hook_type": "contrarian",
+ "hook": [
+  {
+   "words": [
+    "An",
+    "IB",
+    "break"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "isn't",
+    "a"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "TREND."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "IB high broken > delta +60",
+  "subtitle": "Initial balance 24,420-24,470...",
+  "yrange": [
+   38,
+   70
+  ],
+  "level": {
+   "value": 60,
+   "label": "IB HIGH 24,470",
+   "label_after": "FAILED",
+   "right": true
+  },
+  "ohlc": [
+   [
+    50,
+    56,
+    48,
+    55
+   ],
+   [
+    55,
+    60,
+    53,
+    54
+   ],
+   [
+    54,
+    56,
+    46,
+    47
+   ],
+   [
+    47,
+    52,
+    45,
+    51
+   ],
+   [
+    51,
+    58,
+    50,
+    57
+   ],
+   [
+    57,
+    59,
+    53,
+    55
+   ],
+   [
+    55,
+    60,
+    54,
+    59
+   ],
+   [
+    59,
+    65,
+    58,
+    62
+   ],
+   [
+    62,
+    64,
+    59,
+    60
+   ],
+   [
+    60,
+    61,
+    52,
+    53
+   ],
+   [
+    53,
+    55,
+    48,
+    49
+   ],
+   [
+    49,
+    51,
+    46,
+    47
+   ],
+   [
+    47,
+    50,
+    45,
+    48
+   ],
+   [
+    48,
+    49,
+    44,
+    45
+   ]
+  ],
+  "bubbles": [
+   {
+    "candle": 9,
+    "y": 56,
+    "r": 22,
+    "buy": false
+   }
+  ],
+  "marker": {
+   "candle": 7,
+   "y": 67,
+   "label": "LONG THE BREAK",
+   "label_after": "TRAPPED",
+   "good": false
+  },
+  "hit_candle": 9,
+  "spike": true,
+  "thuds": [
+   9
+  ],
+  "impact": "BACK INSIDE",
+  "impact_bad": true,
+  "punch": [
+   "Delta +60. ",
+   "No real buyers."
+  ]
+ },
+ "rules": [
+  [
+   "IB break needs ",
+   "STACKED",
+   " buys"
+  ],
+  [
+   "Weak delta outside = ",
+   "FADE",
+   ""
+  ],
+  [
+   "Back inside = ",
+   "OTHER SIDE",
+   " next"
+  ]
+ ],
+ "caption": "An IB break isn't a TREND. ⚠️\n\nNQ's first hour builds an initial balance from 24,420 to 24,470. Price pokes above the IB high to 24,482 and breakout buyers jump in. But the footprint is empty: delta on the break just +60, no stacked buy imbalances, volume below the morning average. Nobody with size is extending the range. Price slips back inside the IB, the breakout longs become sellers and the rotation runs toward the IB low.\n\n1️⃣ A real range extension shows stacked buy imbalances and strong delta outside the IB\n2️⃣ A poke outside on weak delta and low volume = likely failure, don't chase it\n3️⃣ Back inside the IB = expect a rotation to the other side\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #initialbalance #marketprofile #footprint #delta #daytrading #futurestrading #smartmoneyconcepts"
+}

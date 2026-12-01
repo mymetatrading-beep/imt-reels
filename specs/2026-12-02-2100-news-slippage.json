@@ -1,0 +1,170 @@
+{
+ "hook_type": "number",
+ "hook": [
+  {
+   "words": [
+    "CPI",
+    "spike."
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "Stop",
+    "-10."
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "Filled",
+    "-38."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    1
+   ],
+   "underline": 1,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Stop -10 > filled -38",
+  "subtitle": "Long into the CPI release...",
+  "yrange": [
+   24,
+   64
+  ],
+  "level": {
+   "value": 47,
+   "label": "STOP 24,440",
+   "label_after": "SLIPPED",
+   "right": true
+  },
+  "ohlc": [
+   [
+    55,
+    57,
+    53,
+    56
+   ],
+   [
+    56,
+    58,
+    54,
+    55
+   ],
+   [
+    55,
+    57,
+    54,
+    56
+   ],
+   [
+    56,
+    58,
+    55,
+    57
+   ],
+   [
+    57,
+    58,
+    55,
+    56
+   ],
+   [
+    56,
+    58,
+    55,
+    57
+   ],
+   [
+    57,
+    59,
+    56,
+    58
+   ],
+   [
+    58,
+    59,
+    56,
+    57
+   ],
+   [
+    57,
+    58,
+    28,
+    32
+   ],
+   [
+    32,
+    45,
+    30,
+    43
+   ],
+   [
+    43,
+    50,
+    41,
+    48
+   ],
+   [
+    48,
+    52,
+    46,
+    50
+   ],
+   [
+    50,
+    53,
+    48,
+    52
+   ],
+   [
+    52,
+    54,
+    49,
+    53
+   ]
+  ],
+  "marker": {
+   "candle": 6,
+   "y": 62,
+   "label": "LONG PRE-CPI",
+   "label_after": "-38 PTS",
+   "good": false
+  },
+  "hit_candle": 8,
+  "spike": true,
+  "thuds": [
+   8
+  ],
+  "impact": "SLIPPAGE",
+  "impact_bad": true,
+  "punch": [
+   "A stop isn't ",
+   "a guaranteed price."
+  ]
+ },
+ "rules": [
+  [
+   "Flat ",
+   "2 MIN",
+   " before red news"
+  ],
+  [
+   "No stops ",
+   "INSIDE",
+   " the spike"
+  ],
+  [
+   "Trade the ",
+   "FIRST",
+   " 5-min close"
+  ]
+ ],
+ "caption": "CPI spike. Stop -10. Filled -38. 🧠\n\nLong NQ at 24,450 into the CPI release, stop 10 points below. The number hits and liquidity disappears from the book in a second: the bid gets pulled, price gaps through 24,440 and the stop fills 28 points lower. A 1R planned loss becomes almost 4R. A stop order is a request to exit at market, not a guaranteed price, and during red news there is no market at your price.\n\n1️⃣ Be flat 2 minutes before high-impact news\n2️⃣ Never keep a tight stop inside a news spike: the book is empty\n3️⃣ Trade the reaction after the first 5-minute candle closes\n\nFollow @institutionalmetatrading for daily trading rules on risk, psychology and order flow.\n\nEducational content. Not financial advice.\n\n#riskmanagement #slippage #cpi #newstrading #daytrading #futurestrading #tradingpsychology #nasdaq"
+}

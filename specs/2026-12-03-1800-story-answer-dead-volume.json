@@ -1,0 +1,13 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "Skip it: the imbalance has no size behind it.",
+   "explain": "40 vs 10 passes the 3x ratio, but one trader can print that. Read imbalances against the bar's volume: under 50% of the session average, footprint signals are noise.",
+   "footer": "Full breakdown in today's 15:30 Reel on our profile."
+  }
+ ]
+}

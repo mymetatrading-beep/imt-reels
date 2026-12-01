@@ -1,0 +1,16 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "NQ flushes to 24,380 and snaps back. The profile shows single prints from 24,380 to 24,388 under a long lower wick. Price retests 24,395. What is the tail telling you?",
+   "options": [
+    "Weak low: short the retest",
+    "Excess: buyers ended the auction",
+    "Nothing until the next bar"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

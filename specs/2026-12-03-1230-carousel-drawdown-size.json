@@ -1,0 +1,73 @@
+{
+ "format": "carousel",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "RISK · DRAWDOWN",
+   "title": [
+    "Losing streak?",
+    "Don't size up.",
+    "Size DOWN."
+   ],
+   "pink": [
+    2
+   ],
+   "sub": "The math of drawdowns, and the size ladder that keeps you in the game."
+  },
+  {
+   "kind": "point",
+   "num": 1,
+   "title": "Streaks are normal",
+   "body": "With a 50% win rate, the chance of at least 6 losses in a row over 200 trades is about 80%. At a 40% win rate it is almost certain. A streak doesn't mean your edge is gone.",
+   "tip": "Plan for the streak before it starts."
+  },
+  {
+   "kind": "point",
+   "num": 2,
+   "title": "The doubling trap",
+   "body": "Down -5R in a week, you double the size to win it back faster. Two more normal losses: -5R -2R -2R = -9R. At normal size it is -7R. At half size it is -6R.",
+   "tip": "Same trades. 3R less damage."
+  },
+  {
+   "kind": "point",
+   "num": 3,
+   "title": "Why it hurts more",
+   "body": "The deeper the drawdown, the more you need to recover: -10% needs +11%, -30% needs +43%. Bigger size in a drawdown makes the hole deeper exactly when your read is off.",
+   "tip": "Protect the account first."
+  },
+  {
+   "kind": "point",
+   "num": 4,
+   "title": "The size ladder",
+   "body": "Full size at the equity peak. -5R from the peak: half size. -10R: stop, review the journal, then restart at half. Back to full size only after +3R recovered at half size.",
+   "tip": "Size follows equity, not emotion."
+  },
+  {
+   "kind": "rule",
+   "title": "THE RULE",
+   "items": [
+    [
+     "-5R from peak = ",
+     "HALF",
+     " size"
+    ],
+    [
+     "-10R = ",
+     "STOP",
+     " and review"
+    ],
+    [
+     "Full size after ",
+     "+3R",
+     ""
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "FOLLOW",
+   "sub": "Daily rules on risk, psychology and order flow."
+  }
+ ],
+ "caption": "Losing streak? Size DOWN. Here's the full math. 🧠\n\nOur most watched Reel of the week, in depth. Losing streaks are not a sign your edge is gone: with a 50% win rate, the chance of at least 6 losses in a row over 200 trades is about 80%. The danger is what most traders do next. Down -5R, they double the size to win it back. Two more normal losses at double risk and the account is at -9R instead of -7R, or -6R at half size. Same strategy, very different damage.\n\n1️⃣ After -5R from your equity peak, cut risk per trade in half\n2️⃣ After -10R, stop and review the journal before trading again\n3️⃣ Back to full size only after +3R recovered at half size\n\nSave this for your next drawdown.\n\nFollow @institutionalmetatrading for daily trading rules on risk, psychology and order flow.\n\nEducational content. Not financial advice.\n\n#riskmanagement #positionsizing #drawdown #tradingpsychology #tradingdiscipline #daytrading #futurestrading #smartmoneyconcepts"
+}

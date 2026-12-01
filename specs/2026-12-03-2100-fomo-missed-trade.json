@@ -1,0 +1,169 @@
+{
+ "hook_type": "contrarian",
+ "hook": [
+  {
+   "words": [
+    "Missing",
+    "a"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "trade",
+    "isn't"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "LOSING."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Missed the break > chased it",
+  "subtitle": "+40 points without you...",
+  "yrange": [
+   38,
+   72
+  ],
+  "level": {
+   "value": 57,
+   "label": "STOP 24,520",
+   "label_after": "STOPPED",
+   "right": true
+  },
+  "ohlc": [
+   [
+    45,
+    47,
+    43,
+    46
+   ],
+   [
+    46,
+    48,
+    44,
+    45
+   ],
+   [
+    45,
+    52,
+    44,
+    51
+   ],
+   [
+    51,
+    58,
+    50,
+    57
+   ],
+   [
+    57,
+    63,
+    56,
+    62
+   ],
+   [
+    62,
+    66,
+    61,
+    65
+   ],
+   [
+    65,
+    67,
+    62,
+    63
+   ],
+   [
+    63,
+    64,
+    54,
+    55
+   ],
+   [
+    55,
+    58,
+    53,
+    57
+   ],
+   [
+    57,
+    59,
+    54,
+    58
+   ],
+   [
+    58,
+    62,
+    56,
+    61
+   ],
+   [
+    61,
+    63,
+    58,
+    59
+   ],
+   [
+    59,
+    64,
+    58,
+    63
+   ],
+   [
+    63,
+    66,
+    61,
+    62
+   ]
+  ],
+  "marker": {
+   "candle": 5,
+   "y": 69,
+   "label": "FOMO LONG",
+   "label_after": "-1R",
+   "good": false
+  },
+  "hit_candle": 7,
+  "spike": true,
+  "thuds": [
+   7
+  ],
+  "impact": "FOMO TAX",
+  "impact_bad": true,
+  "punch": [
+   "Missed: 0R. ",
+   "Chased: -1R."
+  ]
+ },
+ "rules": [
+  [
+   "A missed trade ",
+   "COSTS 0",
+   ""
+  ],
+  [
+   "Chasing = ",
+   "WORSE",
+   " R:R"
+  ],
+  [
+   "Wait for the ",
+   "NEXT",
+   " setup"
+  ]
+ ],
+ "caption": "Missing a trade isn't LOSING. 🧠\n\nYour setup triggers while you're away from the screen. NQ runs 40 points without you. FOMO says get in now, so you buy the top of the move, stop under the last swing. The first normal pullback takes it: -1R. The missed trade cost you nothing. The chase cost you a full loss, with a worse entry and the same risk. The market prints new setups every day.\n\n1️⃣ A missed trade costs 0R: let it go\n2️⃣ Chasing = worse entry, same stop, worse risk:reward\n3️⃣ Wait for a retest or the next setup in your plan\n\nFollow @institutionalmetatrading for daily trading rules on risk, psychology and order flow.\n\nEducational content. Not financial advice.\n\n#tradingpsychology #fomo #riskmanagement #tradingdiscipline #daytrading #futurestrading #smartmoneyconcepts #trading"
+}

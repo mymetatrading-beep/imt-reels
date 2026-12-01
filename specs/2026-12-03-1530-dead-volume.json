@@ -1,0 +1,168 @@
+{
+ "hook_type": "mistake",
+ "hook": [
+  {
+   "words": [
+    "You",
+    "trade"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "dead"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "VOLUME."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Lunch: 300 lots vs 2,500",
+  "subtitle": "3 buy imbalances on 40-lot rows...",
+  "yrange": [
+   48,
+   72
+  ],
+  "level": {
+   "value": 54.5,
+   "label": "STOP 24,436",
+   "label_after": "HIT",
+   "right": true
+  },
+  "ohlc": [
+   [
+    60,
+    66,
+    58,
+    64
+   ],
+   [
+    64,
+    68,
+    60,
+    61
+   ],
+   [
+    61,
+    63,
+    55,
+    56
+   ],
+   [
+    56,
+    58,
+    53,
+    57
+   ],
+   [
+    57,
+    59,
+    55,
+    56
+   ],
+   [
+    56,
+    58,
+    55,
+    57
+   ],
+   [
+    57,
+    58,
+    55,
+    56
+   ],
+   [
+    56,
+    59,
+    55,
+    58
+   ],
+   [
+    58,
+    60,
+    57,
+    59
+   ],
+   [
+    59,
+    60,
+    53,
+    54
+   ],
+   [
+    54,
+    57,
+    53,
+    56
+   ],
+   [
+    56,
+    58,
+    54,
+    55
+   ],
+   [
+    55,
+    57,
+    54,
+    56
+   ],
+   [
+    56,
+    57,
+    54,
+    55
+   ]
+  ],
+  "marker": {
+   "candle": 8,
+   "y": 63,
+   "label": "3 BUY IMBS",
+   "label_after": "ON 40 LOTS",
+   "good": false
+  },
+  "hit_candle": 9,
+  "spike": true,
+  "thuds": [
+   9
+  ],
+  "impact": "CHOPPED OUT",
+  "impact_bad": true,
+  "punch": [
+   "40-lot imbalance? ",
+   "Noise."
+  ]
+ },
+ "rules": [
+  [
+   "Check ",
+   "VOLUME",
+   " first"
+  ],
+  [
+   "Under 50% of avg = ",
+   "SKIP",
+   ""
+  ],
+  [
+   "Lunch chop? ",
+   "SIT",
+   " on hands"
+  ]
+ ],
+ "caption": "You trade dead VOLUME. ⚠️\n\nMorning NQ bars trade around 2,500 contracts. At lunch the same bars trade 300. The footprint still prints 3 stacked buy imbalances, but each row has 40 lots on the ask against 10 on the bid: the ratio passes the 3x test, the size means nothing. One participant can paint that. You buy, nobody follows, the chop takes the stop and price goes nowhere for an hour. An imbalance is only information when there is volume behind it.\n\n1️⃣ Always read imbalances against the bar's volume, not alone\n2️⃣ Bar volume under 50% of the session average = ignore footprint signals\n3️⃣ Midday chop? Fewer trades, or no trades\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #footprint #imbalance #volume #daytrading #futurestrading #smartmoneyconcepts #tradingtips"
+}

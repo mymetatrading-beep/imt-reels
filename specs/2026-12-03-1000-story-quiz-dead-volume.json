@@ -1,0 +1,16 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "Lunch hour. NQ bars trade about 300 contracts vs 2,500 in the morning. The footprint shows 3 stacked buy imbalances, 40 lots vs 10 per row. What do you do?",
+   "options": [
+    "Buy: stacked imbalances",
+    "Skip: too little volume to matter",
+    "Short: fade the buyers"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

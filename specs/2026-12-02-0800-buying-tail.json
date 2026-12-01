@@ -1,0 +1,177 @@
+{
+ "hook_type": "mistake",
+ "hook": [
+  {
+   "words": [
+    "You",
+    "short"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "the",
+    "buying"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "TAIL."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Tail at the low > short squeezed",
+  "subtitle": "Single prints 24,380-24,388. Then...",
+  "yrange": [
+   34,
+   76
+  ],
+  "level": {
+   "value": 40,
+   "label": "BUYING TAIL 24,382",
+   "label_after": "EXCESS HELD",
+   "right": true
+  },
+  "ohlc": [
+   [
+    70,
+    72,
+    66,
+    67
+   ],
+   [
+    67,
+    68,
+    62,
+    63
+   ],
+   [
+    63,
+    65,
+    59,
+    60
+   ],
+   [
+    60,
+    61,
+    55,
+    56
+   ],
+   [
+    56,
+    58,
+    52,
+    53
+   ],
+   [
+    53,
+    54,
+    49,
+    50
+   ],
+   [
+    50,
+    51,
+    38,
+    48
+   ],
+   [
+    48,
+    52,
+    46,
+    51
+   ],
+   [
+    51,
+    52,
+    47,
+    49
+   ],
+   [
+    49,
+    60,
+    48,
+    59
+   ],
+   [
+    59,
+    63,
+    57,
+    62
+   ],
+   [
+    62,
+    66,
+    60,
+    65
+   ],
+   [
+    65,
+    67,
+    62,
+    64
+   ],
+   [
+    64,
+    70,
+    63,
+    69
+   ]
+  ],
+  "bubbles": [
+   {
+    "candle": 6,
+    "y": 41,
+    "r": 24,
+    "buy": true
+   }
+  ],
+  "marker": {
+   "candle": 8,
+   "y": 56,
+   "label": "SHORT 24,395",
+   "label_after": "SQUEEZED",
+   "good": false
+  },
+  "hit_candle": 9,
+  "spike": true,
+  "thuds": [
+   9
+  ],
+  "impact": "SQUEEZED OUT",
+  "impact_bad": true,
+  "punch": [
+   "The tail was ",
+   "the buyers."
+  ]
+ },
+ "rules": [
+  [
+   "Tail at a low = ",
+   "EXCESS",
+   ""
+  ],
+  [
+   "Don't short ",
+   "ABOVE",
+   " the tail"
+  ],
+  [
+   "Tail broken = ",
+   "SELLERS",
+   " back"
+  ]
+ ],
+ "caption": "You short the buying TAIL. ⚠️\n\nNQ flushes to 24,380 and snaps back in minutes. The profile leaves single prints from 24,380 to 24,388 under a long lower wick: a buying tail. That's excess, the auction went too far, found aggressive responsive buyers and was rejected fast. Shorting the retest at 24,395 means selling right above the buyers who just ended the move. They defend it, delta flips and the shorts get squeezed toward 24,450.\n\n1️⃣ A tail of single prints at a low = excess, the downside auction is finished for now\n2️⃣ Don't short the retest above the tail: trade with it, not against it\n3️⃣ The tail is only broken if price trades back through it with sell imbalances\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #marketprofile #volumeprofile #auctionmarkettheory #footprint #daytrading #futurestrading #smartmoneyconcepts"
+}
