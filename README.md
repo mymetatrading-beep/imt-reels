@@ -81,3 +81,10 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Video girati da Glauco dai copioni e montati in chat: file `reels/AAAA-MM-GG-1700-face-*.mp4`, coda `queue/AAAA-MM-GG-1700-face-*.json`, `"hook_type": "face"`. Sono un Reel Instagram IN PIÙ alle 17:00 (non occupano gli slot 08:00/15:30/21:00).
 - Nei giorni in cui esiste un Reel face con `youtube_at` alle 17:00, lo Short YouTube delle 17:00 è il Reel face: il Reel delle 21:00 di quel giorno va creato con `"no_youtube": true` (senza `youtube_at`). Lo Short delle 18:30 resta invariato.
 - In programma: 02/12 absorption (solo Instagram, limite 24 h del passaggio orari), 03/12 POC, 04/12 sweep, 05/12 mindset (con Short alle 17:00).
+
+## Primo secondo senza marchio + gancio "crowd" (dal 02/12/2026)
+- Analisi Short "Price opened BELOW value" (02/12): fidelizzazione 96% ma visualizzazioni ferme dopo il 1° giorno, 81,6% dal feed Shorts -> il problema e' lo scroll nel primo secondo, non il contenuto.
+- `reel_v3.py` (gancio v4): l'header "IMT · SMC ORDER FLOW" NON compare nel primo secondo; entra in dissolvenza da 1,0 s. Il frame 0 e' solo gancio + grafico in movimento. Il marchio resta nel finale con FOLLOW.
+- Nuovo `"hook_type": "crowd"`: "[90%/Most] traders [fanno X] here. Big money [fa Y]." (es. "90% of traders / SELL here. / Big money BUYS."). Ogni giorno: 1 contrarian ("X isn't Y") + 1 crowd + 1 mistake. Niente ganci a domanda.
+- Gancio max 7 parole, leggibile in mezzo secondo.
+- Serie con voce "The OPEN decides the trade" (Ep. 1 e 3 ancora da fare): partire subito sul grafico in movimento con il gancio scritto grande al frame 0, niente intro o titolo prima.

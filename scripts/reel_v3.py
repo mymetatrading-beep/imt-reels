@@ -280,7 +280,12 @@ def install(g):
             zw, zh = int(W * z), int(H * z)
             oy = int(560 * (z - 1))   # zoom centrato sul bordo gancio/grafico: il gancio non sale
             img = img.resize((zw, zh), Image.BILINEAR).crop(((zw - W) // 2, oy, (zw - W) // 2 + W, oy + H))
-        G.paste_header(img, W, 92)
+        # dal 02/12/2026: niente marchio nel primo secondo (il frame 0 e' solo gancio + grafico),
+        # poi l'header entra in dissolvenza; nelle regole e nel finale resta pieno
+        if not HOOK4:
+            G.paste_header(img, W, 92)
+        elif t >= 1.0:
+            G.paste_header(img, W, 92, opacity=clamp((t - 1.0) / 0.3))
         if shake != (0, 0):
             img = img.transform(img.size, Image.AFFINE, (1, 0, -shake[0], 0, 1, -shake[1]),
                                 fillcolor=G.BG + (255,))
