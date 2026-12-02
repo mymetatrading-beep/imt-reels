@@ -6,5 +6,6 @@
   ],
   "caption": "You trade dead VOLUME. ⚠️\n\nMorning NQ bars trade around 2,500 contracts. At lunch the same bars trade 300. The footprint still prints 3 stacked buy imbalances, but each row has 40 lots on the ask against 10 on the bid: the ratio passes the 3x test, the size means nothing. One participant can paint that. You buy, nobody follows, the chop takes the stop and price goes nowhere for an hour. An imbalance is only information when there is volume behind it.\n\n1️⃣ Always read imbalances against the bar's volume, not alone\n2️⃣ Bar volume under 50% of the session average = ignore footprint signals\n3️⃣ Midday chop? Fewer trades, or no trades\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #footprint #imbalance #volume #daytrading #futurestrading #smartmoneyconcepts #tradingtips",
   "hook_type": "mistake",
-  "no_youtube": true
+  "no_youtube": true,
+  "buffer_id": "6b0ff955cff421dcd022d803"
 }
