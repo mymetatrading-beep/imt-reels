@@ -6,5 +6,6 @@
   ],
   "caption": "A big bid isn't SUPPORT. ⚠️\n\nNQ drifts down toward 24,400 and the DOM shows a 900-lot bid sitting there. It looks like a wall, so traders buy in front of it. But as price gets within a few ticks, the bid shrinks to 150, then disappears: only 40 contracts actually trade at 24,400. Displayed size is an intention, executed size is a fact. The bid is pulled, the longs have nothing under them and price trades straight through to 24,380.\n\n1️⃣ Trust executed volume on the footprint, not displayed size on the DOM\n2️⃣ A bid that shrinks as price approaches = pulled liquidity, not support\n3️⃣ Real support = heavy volume traded on the bid and no new low (absorption)\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #dom #orderbook #liquidity #footprint #daytrading #futurestrading #smartmoneyconcepts",
   "hook_type": "contrarian",
-  "no_youtube": true
+  "no_youtube": true,
+  "buffer_id": "6b1157e8575f141aa959e918"
 }
