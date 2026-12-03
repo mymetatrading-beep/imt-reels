@@ -1,0 +1,131 @@
+{
+ "format": "carousel",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "ORDER FLOW · ABSORPTION",
+   "title": [
+    "Sellers hit it.",
+    "Price didn't move.",
+    "ABSORPTION."
+   ],
+   "pink": [
+    2
+   ],
+   "sub": "How to read the passive wall on the footprint, and when to trade it."
+  },
+  {
+   "kind": "point",
+   "num": 1,
+   "title": "Effort without result",
+   "body": "Aggressive sellers hit the bid with market orders. Passive buyers with limit orders take every contract. Volume explodes, price makes no progress.",
+   "tip": "Big effort + no result = absorption."
+  },
+  {
+   "kind": "point",
+   "num": 2,
+   "title": "The setup on NQ",
+   "body": "Support at 24,400. Sellers dump 1,620 contracts in three ticks, delta -1,470 on the bar. The low is only one tick lower and the bar closes mid-range.",
+   "tip": "-1,470 delta, 1 tick of progress."
+  },
+  {
+   "kind": "point",
+   "num": 3,
+   "title": "Footprint at the low",
+   "body": "Bid 3x or more the ask one tick above at 24,400-24,402: 3 stacked sell imbalances. And yet no follow-through below.",
+   "footprint": {
+    "rows": [
+     [
+      24406,
+      60,
+      80
+     ],
+     [
+      24405,
+      110,
+      90
+     ],
+     [
+      24404,
+      180,
+      70
+     ],
+     [
+      24403,
+      260,
+      60
+     ],
+     [
+      24402,
+      520,
+      80
+     ],
+     [
+      24401,
+      560,
+      110
+     ],
+     [
+      24400,
+      540,
+      150
+     ],
+     [
+      24399,
+      20,
+      140
+     ]
+    ],
+    "sell_imb": [
+     4,
+     5,
+     6
+    ],
+    "buy_imb": [],
+    "poc": 5,
+    "label": "Absorption bar · 3 stacked sells, no new low"
+   }
+  },
+  {
+   "kind": "point",
+   "num": 4,
+   "title": "Absorption vs exhaustion",
+   "body": "Absorption: huge volume, price stuck, a passive wall. Exhaustion: volume dries up, aggressors simply stop. Opposite footprints, both can end a move.",
+   "tip": "Heavy volume vs no volume."
+  },
+  {
+   "kind": "point",
+   "num": 5,
+   "title": "The trigger",
+   "body": "Don't buy the absorption bar. Wait for the flip: stacked buy imbalances and a reclaim of the bar high at 24,406. A new low below 24,399 with sell imbalances = the wall broke.",
+   "tip": "Location + absorption + flip."
+  },
+  {
+   "kind": "rule",
+   "title": "THE RULE",
+   "items": [
+    [
+     "Big volume + ",
+     "NO",
+     " new low"
+    ],
+    [
+     "Wait for the delta ",
+     "FLIP",
+     ""
+    ],
+    [
+     "New low = ",
+     "WALL GONE",
+     ""
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "FOLLOW",
+   "sub": "Daily order flow and SMC rules, explained on the footprint."
+  }
+ ],
+ "caption": "Sellers hit it. Price didn't move. That's ABSORPTION. 🔍\n\nAbsorption is effort without result: aggressive market orders keep hitting the bid, but passive limit buyers take everything and price can't make progress. On NQ at 24,400 sellers dumped 1,620 contracts on the bid in three ticks (24,400-24,402), delta -1,470 on the bar, 3 stacked sell imbalances, yet the low was only one tick lower and the bar closed mid-range. It is not exhaustion, where volume dries up: here volume is huge and price is stuck. The trade is not the absorption bar, it's the delta flip that follows.\n\n1️⃣ Huge volume on the bid + no new low = passive buyers absorbing, don't short into it\n2️⃣ Wait for the delta flip: stacked buy imbalances and a reclaim of the absorption bar high\n3️⃣ A new low with sell imbalances below the absorption = the wall broke, idea invalid\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #absorption #footprint #delta #volumeprofile #daytrading #futurestrading #smartmoneyconcepts"
+}

@@ -1,0 +1,13 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "Stand aside: that bid was never support.",
+   "explain": "Displayed size is an intention, executed size is a fact. A bid that shrinks as price approaches is pulled liquidity. Real support = heavy volume traded on the bid and no new low.",
+   "footer": "Full breakdown in today's 08:00 Reel on our profile."
+  }
+ ]
+}

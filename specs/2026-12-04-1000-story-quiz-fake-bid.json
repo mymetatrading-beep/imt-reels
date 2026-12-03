@@ -1,0 +1,16 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "NQ falls toward 24,400. The DOM shows a 900-lot bid there. As price gets close it shrinks to 150, and only 40 contracts trade at 24,400. What do you do?",
+   "options": [
+    "Buy: big bid = support",
+    "Wait: the bid is pulled",
+    "Buy more: sellers are trapped"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

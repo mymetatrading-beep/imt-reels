@@ -1,0 +1,169 @@
+{
+ "hook_type": "contrarian",
+ "hook": [
+  {
+   "words": [
+    "A",
+    "big",
+    "bid"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "isn't"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "SUPPORT."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "900-lot bid at 24,400",
+  "subtitle": "It shrinks as price gets close...",
+  "yrange": [
+   40,
+   70
+  ],
+  "level": {
+   "value": 50,
+   "label": "BID 900 @ 24,400",
+   "label_after": "PULLED",
+   "right": true
+  },
+  "ohlc": [
+   [
+    64,
+    66,
+    61,
+    62
+   ],
+   [
+    62,
+    64,
+    59,
+    60
+   ],
+   [
+    60,
+    62,
+    57,
+    58
+   ],
+   [
+    58,
+    61,
+    56,
+    59
+   ],
+   [
+    59,
+    60,
+    55,
+    56
+   ],
+   [
+    56,
+    58,
+    54,
+    55
+   ],
+   [
+    55,
+    57,
+    52,
+    53
+   ],
+   [
+    53,
+    55,
+    51,
+    54
+   ],
+   [
+    54,
+    55,
+    50.5,
+    51.5
+   ],
+   [
+    51.5,
+    52,
+    44,
+    45
+   ],
+   [
+    45,
+    48,
+    43,
+    47
+   ],
+   [
+    47,
+    48,
+    42,
+    43
+   ],
+   [
+    43,
+    45,
+    41,
+    42
+   ],
+   [
+    42,
+    44,
+    40.5,
+    41.5
+   ]
+  ],
+  "marker": {
+   "candle": 8,
+   "y": 57,
+   "label": "ONLY 40 TRADED",
+   "label_after": "BID GONE",
+   "good": false
+  },
+  "hit_candle": 9,
+  "spike": true,
+  "thuds": [
+   9
+  ],
+  "impact": "FAKE BID",
+  "impact_bad": true,
+  "punch": [
+   "Shown: 900. ",
+   "Traded: 40."
+  ]
+ },
+ "rules": [
+  [
+   "Trust ",
+   "EXECUTED",
+   " volume"
+  ],
+  [
+   "Shrinking bid = ",
+   "FAKE",
+   ""
+  ],
+  [
+   "Real support = ",
+   "ABSORPTION",
+   ""
+  ]
+ ],
+ "caption": "A big bid isn't SUPPORT. ⚠️\n\nNQ drifts down toward 24,400 and the DOM shows a 900-lot bid sitting there. It looks like a wall, so traders buy in front of it. But as price gets within a few ticks, the bid shrinks to 150, then disappears: only 40 contracts actually trade at 24,400. Displayed size is an intention, executed size is a fact. The bid is pulled, the longs have nothing under them and price trades straight through to 24,380.\n\n1️⃣ Trust executed volume on the footprint, not displayed size on the DOM\n2️⃣ A bid that shrinks as price approaches = pulled liquidity, not support\n3️⃣ Real support = heavy volume traded on the bid and no new low (absorption)\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #dom #orderbook #liquidity #footprint #daytrading #futurestrading #smartmoneyconcepts"
+}

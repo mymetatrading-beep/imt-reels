@@ -1,0 +1,16 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "SMC + ORDER FLOW QUIZ",
+   "question": "A bullish FVG at 24,470-24,480 broke with stacked sell imbalances. Price rallies back to 24,476, delta turns negative and new sell imbalances print. What now?",
+   "options": [
+    "Long: the FVG is support",
+    "Short: the gap is now resistance",
+    "Nothing: a broken FVG is dead"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

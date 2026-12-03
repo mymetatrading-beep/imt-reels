@@ -1,0 +1,180 @@
+{
+ "hook_type": "crowd",
+ "hook": [
+  {
+   "words": [
+    "90%",
+    "of",
+    "traders"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "SELL",
+    "here."
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "Big",
+    "money",
+    "BUYS."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    2
+   ],
+   "underline": 2,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Anchored VWAP from Monday's low",
+  "subtitle": "Pullback to 24,420, sellers hit the bid...",
+  "yrange": [
+   44,
+   70
+  ],
+  "level": {
+   "value": 51,
+   "label": "AVWAP 24,420",
+   "label_after": "DEFENDED",
+   "right": true
+  },
+  "ohlc": [
+   [
+    64,
+    66,
+    62,
+    65
+   ],
+   [
+    65,
+    67,
+    63,
+    63.5
+   ],
+   [
+    63.5,
+    64,
+    60,
+    61
+   ],
+   [
+    61,
+    62.5,
+    58,
+    58.5
+   ],
+   [
+    58.5,
+    60,
+    56,
+    59
+   ],
+   [
+    59,
+    59.5,
+    55,
+    55.5
+   ],
+   [
+    55.5,
+    57,
+    53,
+    54
+   ],
+   [
+    54,
+    55,
+    52,
+    52.5
+   ],
+   [
+    52.5,
+    53,
+    49.5,
+    52.5
+   ],
+   [
+    52.5,
+    60,
+    52,
+    59.5
+   ],
+   [
+    59.5,
+    62,
+    58,
+    61
+   ],
+   [
+    61,
+    63.5,
+    60,
+    63
+   ],
+   [
+    63,
+    64,
+    61,
+    62
+   ],
+   [
+    62,
+    66,
+    61.5,
+    65.5
+   ]
+  ],
+  "bubbles": [
+   {
+    "candle": 8,
+    "y": 50.5,
+    "r": 24,
+    "buy": true
+   }
+  ],
+  "marker": {
+   "candle": 8,
+   "y": 47,
+   "label": "4 BUY IMBS",
+   "label_after": "LONG",
+   "good": true
+  },
+  "hit_candle": 9,
+  "spike": true,
+  "thuds": [
+   9
+  ],
+  "impact": "DEFENDED",
+  "impact_bad": false,
+  "punch": [
+   "Their average price. ",
+   "They defend it."
+  ]
+ },
+ "rules": [
+  [
+   "Anchor VWAP at the ",
+   "SWING",
+   " low"
+  ],
+  [
+   "1st test + buy imbs = ",
+   "LONG",
+   ""
+  ],
+  [
+   "Accepted below = ",
+   "TREND OVER",
+   ""
+  ]
+ ],
+ "caption": "90% of traders SELL here. Big money BUYS. 📊\n\nAnchor a VWAP to Monday's low on NQ and you get the average price of everyone who bought the move. The pullback reaches that line at 24,420, the trend looks broken and most traders sell. On the footprint the sellers get absorbed: heavy volume on the bid, no new low, then 4 stacked buy imbalances from 24,421 to 24,424. The buyers are defending their average, delta flips positive and price runs back to 24,470.\n\n1️⃣ Anchor the VWAP at the swing low that started the move: it's the buyers' average price\n2️⃣ First test + absorption + stacked buy imbalances = look for the long\n3️⃣ Acceptance below the AVWAP (closes and value under it) = the buyers are underwater, trend over\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #vwap #anchoredvwap #footprint #volumeprofile #daytrading #futurestrading #smartmoneyconcepts"
+}
