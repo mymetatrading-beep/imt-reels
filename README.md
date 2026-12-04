@@ -81,6 +81,8 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Video girati da Glauco dai copioni e montati in chat: file `reels/AAAA-MM-GG-1700-face-*.mp4`, coda `queue/AAAA-MM-GG-1700-face-*.json`, `"hook_type": "face"`. Sono un Reel Instagram IN PIÙ alle 17:00 (non occupano gli slot 08:00/15:30/21:00).
 - Nei giorni in cui esiste un Reel face con `youtube_at` alle 17:00, lo Short YouTube delle 17:00 è il Reel face: il Reel delle 21:00 di quel giorno va creato con `"no_youtube": true` (senza `youtube_at`). Lo Short delle 18:30 resta invariato.
 - In programma: 02/12 absorption (solo Instagram, limite 24 h del passaggio orari), 03/12 POC, 04/12 sweep, 05/12 mindset (con Short alle 17:00).
+- Seconda serie (riprese 04/12): 06/12 absorption-crowd (domenica: solo Instagram, lo Short unico della domenica resta invariato), 07/12 winrate e 08/12 telegram-promo (con Short alle 17:00: il Reel delle 21:00 di quei giorni va creato con `"no_youtube": true`).
+- In attesa in `hold/face-volume-imbalance.mp4`: rimanda al video lungo YouTube sui Volume Imbalances; va messo in coda solo dopo l'uscita di quel video.
 
 ## Primo secondo senza marchio + gancio "crowd" (dal 02/12/2026)
 - Analisi Short "Price opened BELOW value" (02/12): fidelizzazione 96% ma visualizzazioni ferme dopo il 1° giorno, 81,6% dal feed Shorts -> il problema e' lo scroll nel primo secondo, non il contenuto.
