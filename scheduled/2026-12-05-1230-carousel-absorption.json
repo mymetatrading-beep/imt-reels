@@ -1,0 +1,16 @@
+{
+  "publish_at": "2026-12-05T12:30:00+01:00",
+  "type": "CAROUSEL",
+  "media": [
+    "posts/2026-12-05-1230-carousel-absorption-01.jpg",
+    "posts/2026-12-05-1230-carousel-absorption-02.jpg",
+    "posts/2026-12-05-1230-carousel-absorption-03.jpg",
+    "posts/2026-12-05-1230-carousel-absorption-04.jpg",
+    "posts/2026-12-05-1230-carousel-absorption-05.jpg",
+    "posts/2026-12-05-1230-carousel-absorption-06.jpg",
+    "posts/2026-12-05-1230-carousel-absorption-07.jpg",
+    "posts/2026-12-05-1230-carousel-absorption-08.jpg"
+  ],
+  "caption": "Sellers hit it. Price didn't move. That's ABSORPTION. 🔍\n\nAbsorption is effort without result: aggressive market orders keep hitting the bid, but passive limit buyers take everything and price can't make progress. On NQ at 24,400 sellers dumped 1,620 contracts on the bid in three ticks (24,400-24,402), delta -1,470 on the bar, 3 stacked sell imbalances, yet the low was only one tick lower and the bar closed mid-range. It is not exhaustion, where volume dries up: here volume is huge and price is stuck. The trade is not the absorption bar, it's the delta flip that follows.\n\n1️⃣ Huge volume on the bid + no new low = passive buyers absorbing, don't short into it\n2️⃣ Wait for the delta flip: stacked buy imbalances and a reclaim of the absorption bar high\n3️⃣ A new low with sell imbalances below the absorption = the wall broke, idea invalid\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #absorption #footprint #delta #volumeprofile #daytrading #futurestrading #smartmoneyconcepts",
+  "buffer_id": "6b128366881f644bb5cc6844"
+}
