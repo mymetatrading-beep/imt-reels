@@ -6,5 +6,6 @@
   ],
   "caption": "Most traders FADE this. Big money ADDS. 📊\n\nThe VWAP bands are built for mean reversion, and on a balanced day fading +2 SD works. On a trend day it's the most expensive trade on the chart. NQ opens above VWAP, VWAP slopes up all morning and price holds above the +1 SD band. At +2 SD (24,510) the faders short. Price only pulls back to +1 SD at 24,485, buy imbalances print there, delta turns positive and the trend runs to 24,540 through their stops.\n\n1️⃣ First classify the day: rising VWAP + price holding above +1 SD = trend, not balance\n2️⃣ On a trend day don't fade +2 SD: it's a sign of strength, not an extreme\n3️⃣ Buy the pullback to +1 SD when buy imbalances print there; acceptance back below +1 SD = trend paused\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #vwap #vwapbands #trenddays #footprint #daytrading #futurestrading #smartmoneyconcepts",
   "hook_type": "crowd",
-  "no_youtube": true
+  "no_youtube": true,
+  "buffer_id": "6b1439116eec0b01ffb46783"
 }
