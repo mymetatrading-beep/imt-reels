@@ -1,0 +1,13 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "On a trend day, +1 SD is the pullback buy.",
+   "explain": "Rising VWAP + price holding +1 SD = trend, not balance. Fading +2 SD fights it. Pause signal: acceptance back below +1 SD.",
+   "footer": "Full breakdown in today's 15:30 Reel on our profile."
+  }
+ ]
+}

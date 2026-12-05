@@ -1,0 +1,13 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "A hidden iceberg: the bid keeps refilling.",
+   "explain": "Volume traded far above the size shown = iceberg. Don't short into it. It's done when volume dries up and a new low prints with sell imbalances.",
+   "footer": "Full breakdown in today's 08:00 Reel on our profile."
+  }
+ ]
+}

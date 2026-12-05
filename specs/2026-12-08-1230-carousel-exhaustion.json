@@ -1,0 +1,129 @@
+{
+ "format": "carousel",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "ORDER FLOW · EXHAUSTION",
+   "title": [
+    "Delta still green.",
+    "Buyers already",
+    "GONE."
+   ],
+   "pink": [
+    2
+   ],
+   "sub": "How to read the ask drying up at a high, and when it becomes a trade."
+  },
+  {
+   "kind": "point",
+   "num": 1,
+   "title": "The trap at the high",
+   "body": "NQ grinds into 24,580. Bar delta is still positive, so the push looks healthy. Most traders read the color of the delta and buy the high.",
+   "tip": "The sign of delta isn't enough."
+  },
+  {
+   "kind": "point",
+   "num": 2,
+   "title": "Read the ask, tick by tick",
+   "body": "Ask volume on the last four ticks: 520 > 210 > 60 > 4. The only buy imbalance is at 24,577, below the high. Above it, nobody pays up.",
+   "footprint": {
+    "rows": [
+     [
+      24580,
+      8,
+      4
+     ],
+     [
+      24579,
+      10,
+      60
+     ],
+     [
+      24578,
+      40,
+      210
+     ],
+     [
+      24577,
+      120,
+      520
+     ],
+     [
+      24576,
+      150,
+      480
+     ],
+     [
+      24575,
+      170,
+      430
+     ],
+     [
+      24574,
+      160,
+      380
+     ],
+     [
+      24573,
+      150,
+      300
+     ]
+    ],
+    "sell_imb": [],
+    "buy_imb": [
+     3
+    ],
+    "poc": 3,
+    "label": "Ask at the high: 520 > 210 > 60 > 4"
+   }
+  },
+  {
+   "kind": "point",
+   "num": 3,
+   "title": "A filter, not an entry",
+   "body": "A drying ask only says the push is over. Price can still drift sideways for an hour. Shorting the dry-up alone means guessing the top.",
+   "tip": "Exhaustion = stop buying, not sell."
+  },
+  {
+   "kind": "point",
+   "num": 4,
+   "title": "The trigger",
+   "body": "Wait for the first sell imbalance below the high and delta turning negative. Short under that bar, stop above 24,580, first target back in value at 24,520.",
+   "tip": "Dry-up + sell imbalance."
+  },
+  {
+   "kind": "point",
+   "num": 5,
+   "title": "Where it counts",
+   "body": "At a prior high, a value area high or the top of a balance. In the middle of nowhere it's noise. Heavy ask volume at a new high cancels the read.",
+   "tip": "Location first, then footprint."
+  },
+  {
+   "kind": "rule",
+   "title": "THE RULE",
+   "items": [
+    [
+     "Ask shrinking at the ",
+     "HIGH",
+     ""
+    ],
+    [
+     "Wait for the first ",
+     "SELL IMB",
+     ""
+    ],
+    [
+     "Big ask at a new high = ",
+     "CANCELLED",
+     ""
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "FOLLOW",
+   "sub": "Daily order flow and SMC rules, explained on the footprint."
+  }
+ ],
+ "caption": "Delta still green. Buyers already GONE. 📉\n\nExhaustion is easy to define and easy to misuse. NQ grinds into 24,580 and the bar delta is still positive, so most traders read the color and buy the high. The footprint shows the real story: ask volume on the last four ticks 520 > 210 > 60 > 4. Aggressive buyers are leaving tick by tick. But a drying ask only tells you the push is over: it isn't a short signal on its own, and price can go sideways for an hour. The trade comes when the first sell imbalance prints below the high at a reference level, with delta turning negative.\n\n1️⃣ At a high, read the ask volume tick by tick: shrinking prints = no fuel, even with green delta\n2️⃣ Exhaustion means stop buying, not start selling: wait for the first sell imbalance below the high\n3️⃣ It matters at a reference level (prior high, VAH, top of balance); heavy ask volume at a new high cancels it\n\nSwipe for the footprint and the trigger.\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #footprint #exhaustion #delta #volumeprofile #daytrading #futurestrading #smartmoneyconcepts"
+}

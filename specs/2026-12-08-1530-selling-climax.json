@@ -1,0 +1,176 @@
+{
+ "hook_type": "mistake",
+ "hook": [
+  {
+   "words": [
+    "You",
+    "short"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "the"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "CLIMAX."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "80-point selloff, then 4x volume",
+  "subtitle": "Delta -2,600 on one bar...",
+  "yrange": [
+   38,
+   70
+  ],
+  "level": {
+   "value": 44,
+   "label": "LOW 24,352",
+   "label_after": "HELD",
+   "right": true
+  },
+  "ohlc": [
+   [
+    66,
+    67,
+    64,
+    64.5
+   ],
+   [
+    64.5,
+    65,
+    61.5,
+    62
+   ],
+   [
+    62,
+    63,
+    60,
+    60.5
+   ],
+   [
+    60.5,
+    61,
+    57,
+    57.5
+   ],
+   [
+    57.5,
+    58.5,
+    55,
+    55.5
+   ],
+   [
+    55.5,
+    56,
+    52,
+    52.5
+   ],
+   [
+    52.5,
+    53,
+    49.5,
+    50
+   ],
+   [
+    50,
+    51,
+    44,
+    48.5
+   ],
+   [
+    48.5,
+    49,
+    46.5,
+    48
+   ],
+   [
+    48,
+    55,
+    47.5,
+    54.5
+   ],
+   [
+    54.5,
+    58,
+    54,
+    57.5
+   ],
+   [
+    57.5,
+    59,
+    56,
+    56.5
+   ],
+   [
+    56.5,
+    60,
+    56,
+    59.5
+   ],
+   [
+    59.5,
+    61,
+    58.5,
+    60.5
+   ]
+  ],
+  "bubbles": [
+   {
+    "candle": 7,
+    "y": 45.5,
+    "r": 28,
+    "buy": false
+   }
+  ],
+  "marker": {
+   "candle": 8,
+   "y": 42,
+   "label": "YOU SHORT",
+   "label_after": "SQUEEZED",
+   "good": false
+  },
+  "hit_candle": 9,
+  "spike": true,
+  "thuds": [
+   9
+  ],
+  "impact": "CLIMAX",
+  "impact_bad": true,
+  "punch": [
+   "Biggest volume. ",
+   "Last sellers."
+  ]
+ },
+ "rules": [
+  [
+   "Volume 3x + wick = ",
+   "CLIMAX",
+   ""
+  ],
+  [
+   "Don't short ",
+   "THE LOW",
+   ""
+  ],
+  [
+   "Long over the ",
+   "BAR HIGH",
+   ""
+  ]
+ ],
+ "caption": "You short the CLIMAX. ⚠️\n\nNQ falls 80 points in a straight line. Then one bar trades 9,800 contracts, four times the session average, with delta -2,600. It looks like the strongest selling of the day, so traders short its close. But the bar leaves a long lower wick, closes mid-range at 24,372 and the next bar can't make a new low. That was a selling climax: the last panicked sellers hitting the bid while larger buyers took the other side. The late shorts become the fuel and price squeezes 40 points.\n\n1️⃣ Volume 3x the average + long wick + close off the low after an extended move = possible climax\n2️⃣ Don't short the climax bar or the bar after it\n3️⃣ Long trigger: break of the climax bar high; a new low with sell imbalances = no climax\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #volumeclimax #footprint #delta #volumeanalysis #daytrading #futurestrading #smartmoneyconcepts"
+}

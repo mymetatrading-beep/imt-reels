@@ -1,0 +1,16 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "VWAP + ORDER FLOW QUIZ",
+   "question": "Trend day on NQ: VWAP rising, price above +1 SD since the open. It tags +2 SD at 24,510, then pulls back to +1 SD at 24,485 with buy imbalances. Best play?",
+   "options": [
+    "Short +2 SD: it's stretched",
+    "Long +1 SD with the trend",
+    "Short +1 SD: target VWAP"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

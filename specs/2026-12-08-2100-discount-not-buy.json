@@ -1,0 +1,168 @@
+{
+ "hook_type": "contrarian",
+ "hook": [
+  {
+   "words": [
+    "Discount"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "isn't",
+    "a"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "BUY."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Range 24,400-24,500, price in discount",
+  "subtitle": "Structure still bearish...",
+  "yrange": [
+   34,
+   66
+  ],
+  "level": {
+   "value": 50,
+   "label": "50% 24,450",
+   "label_after": "NO BUYERS",
+   "right": true
+  },
+  "ohlc": [
+   [
+    62,
+    63.5,
+    60.5,
+    61
+   ],
+   [
+    61,
+    62,
+    58.5,
+    59
+   ],
+   [
+    59,
+    60.5,
+    57,
+    60
+   ],
+   [
+    60,
+    60.5,
+    55.5,
+    56
+   ],
+   [
+    56,
+    58,
+    55,
+    57.5
+   ],
+   [
+    57.5,
+    58,
+    52.5,
+    53
+   ],
+   [
+    53,
+    55,
+    52,
+    54.5
+   ],
+   [
+    54.5,
+    55,
+    48.5,
+    49
+   ],
+   [
+    49,
+    49.5,
+    43,
+    43.5
+   ],
+   [
+    43.5,
+    45.5,
+    42.5,
+    45
+   ],
+   [
+    45,
+    46,
+    41,
+    41.5
+   ],
+   [
+    41.5,
+    43,
+    40,
+    42.5
+   ],
+   [
+    42.5,
+    43.5,
+    39.5,
+    40
+   ],
+   [
+    40,
+    42,
+    39,
+    41.5
+   ]
+  ],
+  "marker": {
+   "candle": 7,
+   "y": 45.5,
+   "label": "YOU BUY",
+   "label_after": "-1R",
+   "good": false
+  },
+  "hit_candle": 8,
+  "spike": true,
+  "thuds": [
+   8
+  ],
+  "impact": "NO BUYERS",
+  "impact_bad": true,
+  "punch": [
+   "Cheap price. ",
+   "Bearish structure."
+  ]
+ },
+ "rules": [
+  [
+   "Discount = ",
+   "LOCATION",
+   ""
+  ],
+  [
+   "Wait for a bullish ",
+   "CHoCH",
+   ""
+  ],
+  [
+   "Plus ",
+   "BUY IMBS",
+   " on the footprint"
+  ]
+ ],
+ "caption": "Discount isn't a BUY. ⚠️\n\nNQ ranges between 24,400 and 24,500, so the 50% level is 24,450. Price drops below it into discount and SMC traders buy because it's \"cheap\". But the structure on the lower timeframe is still bearish: lower highs, a break of structure down, delta negative on every push and no buy imbalances in the zone. Nobody is buying there yet. Price keeps falling to 24,390 and the discount longs take the full loss.\n\n1️⃣ Premium and discount tell you where to look, not when to enter\n2️⃣ In discount, wait for a bullish change of character on the lower timeframe\n3️⃣ Confirm on the footprint: buy imbalances and a delta flip inside the zone\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#smartmoneyconcepts #smc #premiumdiscount #orderflow #footprint #daytrading #futurestrading #tradingtips"
+}

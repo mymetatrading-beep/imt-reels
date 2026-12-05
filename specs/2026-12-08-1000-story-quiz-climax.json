@@ -1,0 +1,16 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "After an 80-point selloff, one bar trades 4x the average volume, delta -2,600, long lower wick, close mid-range. Next bar: no new low. Your move?",
+   "options": [
+    "Short: delta is very negative",
+    "Long over the bar high",
+    "Short the next close"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

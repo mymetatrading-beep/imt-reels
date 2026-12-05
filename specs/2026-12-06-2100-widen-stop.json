@@ -1,0 +1,168 @@
+{
+ "hook_type": "mistake",
+ "hook": [
+  {
+   "words": [
+    "You",
+    "widen"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "your"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "STOP."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Long 24,450, stop under 24,430",
+  "subtitle": "Price gets close to the stop...",
+  "yrange": [
+   38,
+   64
+  ],
+  "level": {
+   "value": 50,
+   "label": "STOP 24,430",
+   "label_after": "MOVED",
+   "right": true
+  },
+  "ohlc": [
+   [
+    56,
+    59,
+    55.5,
+    58.5
+   ],
+   [
+    58.5,
+    60,
+    57.5,
+    58
+   ],
+   [
+    58,
+    58.5,
+    55,
+    55.5
+   ],
+   [
+    55.5,
+    57,
+    54.5,
+    56.5
+   ],
+   [
+    56.5,
+    57,
+    53,
+    53.5
+   ],
+   [
+    53.5,
+    54.5,
+    51.5,
+    52
+   ],
+   [
+    52,
+    53,
+    50.6,
+    51
+   ],
+   [
+    51,
+    52,
+    50.3,
+    50.8
+   ],
+   [
+    50.8,
+    51,
+    47,
+    47.5
+   ],
+   [
+    47.5,
+    48,
+    43,
+    43.5
+   ],
+   [
+    43.5,
+    45,
+    42,
+    44.5
+   ],
+   [
+    44.5,
+    45.5,
+    41.5,
+    42
+   ],
+   [
+    42,
+    44,
+    41,
+    43.5
+   ],
+   [
+    43.5,
+    45,
+    42.5,
+    44
+   ]
+  ],
+  "marker": {
+   "candle": 7,
+   "y": 55,
+   "label": "YOU WIDEN IT",
+   "label_after": "-2R",
+   "good": false
+  },
+  "hit_candle": 8,
+  "spike": true,
+  "thuds": [
+   8
+  ],
+  "impact": "-2R",
+  "impact_bad": true,
+  "punch": [
+   "The stop was the plan. ",
+   "Moving it isn't."
+  ]
+ },
+ "rules": [
+  [
+   "Stop = where the idea is ",
+   "WRONG",
+   ""
+  ],
+  [
+   "Never ",
+   "WIDEN",
+   " it"
+  ],
+  [
+   "Move it only to ",
+   "CUT",
+   " risk"
+  ]
+ ],
+ "caption": "You widen your STOP. 🧠\n\nLong NQ at 24,450, stop at 24,430 under the swing low: if that low breaks, the idea is wrong. Price drifts down to 24,432 and you move the stop to 24,410 to \"give it room\". The low breaks, the idea is already invalid, and the wider stop fills: -2R instead of the -1R you planned. The size was calculated on 20 points of risk, not 40. Every widened stop doubles a loss the plan had already accepted.\n\n1️⃣ The stop goes where the trade idea is wrong, decided before entry\n2️⃣ Never move it further away once you're in\n3️⃣ A stop only moves in one direction: to reduce risk\n\nFollow @institutionalmetatrading for daily trading rules on risk, psychology and order flow.\n\nEducational content. Not financial advice.\n\n#riskmanagement #stoploss #tradingpsychology #tradingdiscipline #daytrading #futurestrading #smartmoneyconcepts #trading"
+}

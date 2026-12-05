@@ -1,0 +1,179 @@
+{
+ "hook_type": "crowd",
+ "hook": [
+  {
+   "words": [
+    "Most",
+    "traders"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "BUY",
+    "here."
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "Big",
+    "money",
+    "SELLS."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    2
+   ],
+   "underline": 2,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Break of yesterday's high 24,560",
+  "subtitle": "Buy imbalances at the very top...",
+  "yrange": [
+   42,
+   68
+  ],
+  "level": {
+   "value": 60,
+   "label": "PDH 24,560",
+   "label_after": "FAILED",
+   "right": true
+  },
+  "ohlc": [
+   [
+    48,
+    50,
+    47.5,
+    49.5
+   ],
+   [
+    49.5,
+    52,
+    49,
+    51.5
+   ],
+   [
+    51.5,
+    53,
+    50.5,
+    51
+   ],
+   [
+    51,
+    54.5,
+    50.5,
+    54
+   ],
+   [
+    54,
+    57,
+    53.5,
+    56.5
+   ],
+   [
+    56.5,
+    58,
+    55.5,
+    57
+   ],
+   [
+    57,
+    59.5,
+    56.5,
+    59
+   ],
+   [
+    59,
+    62.5,
+    58.5,
+    61.8
+   ],
+   [
+    61.8,
+    62,
+    55,
+    55.5
+   ],
+   [
+    55.5,
+    56,
+    52,
+    52.5
+   ],
+   [
+    52.5,
+    54,
+    51,
+    53.5
+   ],
+   [
+    53.5,
+    54,
+    49.5,
+    50
+   ],
+   [
+    50,
+    51.5,
+    48.5,
+    49
+   ],
+   [
+    49,
+    50.5,
+    48,
+    50
+   ]
+  ],
+  "bubbles": [
+   {
+    "candle": 7,
+    "y": 62,
+    "r": 24,
+    "buy": true
+   }
+  ],
+  "marker": {
+   "candle": 7,
+   "y": 65.5,
+   "label": "3 BUY IMBS",
+   "label_after": "TRAPPED",
+   "good": false
+  },
+  "hit_candle": 8,
+  "spike": true,
+  "thuds": [
+   8
+  ],
+  "impact": "TRAPPED",
+  "impact_bad": false,
+  "punch": [
+   "Buyers at the top. ",
+   "Stops below."
+  ]
+ },
+ "rules": [
+  [
+   "Buy imbs at the ",
+   "HIGH",
+   ""
+  ],
+  [
+   "Back below the level = ",
+   "TRAPPED",
+   ""
+  ],
+  [
+   "Short the fail, stop ",
+   "ABOVE",
+   ""
+  ]
+ ],
+ "caption": "Most traders BUY here. Big money SELLS. 🎯\n\nNQ breaks yesterday's high at 24,560 and the top of the bar prints 3 stacked buy imbalances from 24,563 to 24,565. It reads like strength, so breakout traders pile in. But the next bar is back below 24,560 with sell imbalances and negative delta. The buyers who paid the highest prices of the day are now underwater, with their stops just below the breakout. Their exits are the fuel: price drops to 24,520. Buy imbalances at the high only mean strength if price holds above the level.\n\n1️⃣ Buy imbalances printed at the extreme of a breakout bar = possible trapped buyers\n2️⃣ Next bar back below the level with sell imbalances = they are trapped\n3️⃣ Short the failed breakout, stop above the high of the trap bar\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #footprint #trappedtraders #imbalance #failedbreakout #daytrading #futurestrading #smartmoneyconcepts"
+}

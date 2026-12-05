@@ -1,0 +1,176 @@
+{
+ "hook_type": "mistake",
+ "hook": [
+  {
+   "words": [
+    "You",
+    "short"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "the"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "ICEBERG."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "DOM: only 50 lots bid at 24,350",
+  "subtitle": "Footprint: 1,400 traded there...",
+  "yrange": [
+   44,
+   70
+  ],
+  "level": {
+   "value": 50,
+   "label": "50 SHOWN",
+   "label_after": "1,400 TRADED",
+   "right": true
+  },
+  "ohlc": [
+   [
+    64,
+    65,
+    62,
+    62.5
+   ],
+   [
+    62.5,
+    63.5,
+    60,
+    60.5
+   ],
+   [
+    60.5,
+    61,
+    57,
+    57.5
+   ],
+   [
+    57.5,
+    59,
+    56,
+    58.5
+   ],
+   [
+    58.5,
+    59,
+    54,
+    54.5
+   ],
+   [
+    54.5,
+    55,
+    51,
+    51.5
+   ],
+   [
+    51.5,
+    53,
+    50.1,
+    52
+   ],
+   [
+    52,
+    52.5,
+    50.1,
+    50.6
+   ],
+   [
+    50.6,
+    52,
+    50.1,
+    51.8
+   ],
+   [
+    51.8,
+    58,
+    51.5,
+    57.5
+   ],
+   [
+    57.5,
+    61,
+    57,
+    60.5
+   ],
+   [
+    60.5,
+    62,
+    59,
+    59.5
+   ],
+   [
+    59.5,
+    64,
+    59,
+    63.5
+   ],
+   [
+    63.5,
+    65.5,
+    63,
+    65
+   ]
+  ],
+  "bubbles": [
+   {
+    "candle": 7,
+    "y": 50.6,
+    "r": 26,
+    "buy": true
+   }
+  ],
+  "marker": {
+   "candle": 8,
+   "y": 47,
+   "label": "YOU SHORT",
+   "label_after": "SQUEEZED",
+   "good": false
+  },
+  "hit_candle": 9,
+  "spike": true,
+  "thuds": [
+   9
+  ],
+  "impact": "ICEBERG",
+  "impact_bad": true,
+  "punch": [
+   "50 shown. ",
+   "1,400 traded."
+  ]
+ },
+ "rules": [
+  [
+   "Traded >> shown = ",
+   "ICEBERG",
+   ""
+  ],
+  [
+   "Never short ",
+   "INTO",
+   " it"
+  ],
+  [
+   "Volume dries + new low = ",
+   "GONE",
+   ""
+  ]
+ ],
+ "caption": "You short the ICEBERG. ⚠️\n\nNQ sells off into 24,350. The DOM shows just 50 lots on the bid, so the level looks thin and traders short the break. But the footprint tells a different story: 1,400 contracts trade at 24,350 in three minutes and price can't print a new low. The bid keeps refilling after every hit: a hidden iceberg order buying everything the sellers throw at it. The shorts are selling into a passive buyer, and when they cover price squeezes 30 points.\n\n1️⃣ Compare volume traded at a price with the size shown on the DOM: traded far above shown = iceberg\n2️⃣ Never short into a refilling bid, even if the DOM looks empty\n3️⃣ The iceberg is done when volume at the price dries up and a new low prints with sell imbalances\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #iceberg #dom #orderbook #footprint #daytrading #futurestrading #smartmoneyconcepts"
+}

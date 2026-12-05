@@ -1,0 +1,16 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "NQ at 24,350. The DOM shows only 50 lots on the bid, but the footprint has 1,400 contracts traded there in 3 minutes and no new low. What is it?",
+   "options": [
+    "A thin bid: short the break",
+    "A hidden iceberg buyer",
+    "Low volume: no signal"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

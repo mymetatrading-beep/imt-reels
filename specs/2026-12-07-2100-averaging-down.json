@@ -1,0 +1,171 @@
+{
+ "hook_type": "crowd",
+ "hook": [
+  {
+   "words": [
+    "Most",
+    "traders"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "AVERAGE",
+    "DOWN."
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "Big",
+    "money",
+    "CUTS."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    2
+   ],
+   "underline": 2,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Long 24,450, stop 24,430",
+  "subtitle": "Instead of the stop: add, add...",
+  "yrange": [
+   38,
+   66
+  ],
+  "level": {
+   "value": 54,
+   "label": "STOP 24,430",
+   "label_after": "SKIPPED",
+   "right": true
+  },
+  "ohlc": [
+   [
+    60,
+    62,
+    59,
+    61.5
+   ],
+   [
+    61.5,
+    62,
+    58.5,
+    59
+   ],
+   [
+    59,
+    60.5,
+    57,
+    57.5
+   ],
+   [
+    57.5,
+    59,
+    56,
+    58.5
+   ],
+   [
+    58.5,
+    59,
+    54.5,
+    55
+   ],
+   [
+    55,
+    56.5,
+    53.5,
+    56
+   ],
+   [
+    56,
+    56.5,
+    52,
+    52.5
+   ],
+   [
+    52.5,
+    54,
+    51,
+    53.5
+   ],
+   [
+    53.5,
+    54,
+    47,
+    47.5
+   ],
+   [
+    47.5,
+    48.5,
+    45,
+    45.5
+   ],
+   [
+    45.5,
+    47,
+    44,
+    46.5
+   ],
+   [
+    46.5,
+    47,
+    43,
+    43.5
+   ],
+   [
+    43.5,
+    45,
+    42.5,
+    44.5
+   ],
+   [
+    44.5,
+    46,
+    43.5,
+    45
+   ]
+  ],
+  "marker": {
+   "candle": 7,
+   "y": 48.5,
+   "label": "ADD #3",
+   "label_after": "-6R",
+   "good": false
+  },
+  "hit_candle": 8,
+  "spike": true,
+  "thuds": [
+   8
+  ],
+  "impact": "-6R",
+  "impact_bad": true,
+  "punch": [
+   "Planned: -1R. ",
+   "Averaged: -6R."
+  ]
+ },
+ "rules": [
+  [
+   "Size is set ",
+   "BEFORE",
+   " entry"
+  ],
+  [
+   "Never add to a ",
+   "LOSER",
+   ""
+  ],
+  [
+   "Add only when ",
+   "IN PROFIT",
+   ""
+  ]
+ ],
+ "caption": "Most traders AVERAGE DOWN. Big money CUTS. 🧠\n\nLong 1 NQ contract at 24,450, stop at 24,430: 20 points, that's 1R. Price hits 24,430 and instead of exiting you add a contract \"at a better price\", then another at 24,410. Now you hold 3 contracts on an idea that was already invalid. The exit comes at 24,390: 60 + 40 + 20 points = -6R on a trade planned to lose 1R. Adding to a loser doesn't improve the entry, it multiplies the size of the mistake.\n\n1️⃣ Size and stop are decided before entry, not while the trade goes against you\n2️⃣ Never add to a losing position\n3️⃣ Add only to a position already in profit, with the stop moved to protect it\n\nFollow @institutionalmetatrading for daily trading rules on risk, psychology and order flow.\n\nEducational content. Not financial advice.\n\n#riskmanagement #positionsizing #averagingdown #tradingpsychology #tradingdiscipline #daytrading #futurestrading #trading"
+}
