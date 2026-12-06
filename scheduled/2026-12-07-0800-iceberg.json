@@ -6,5 +6,6 @@
   ],
   "caption": "You short the ICEBERG. ⚠️\n\nNQ sells off into 24,350. The DOM shows just 50 lots on the bid, so the level looks thin and traders short the break. But the footprint tells a different story: 1,400 contracts trade at 24,350 in three minutes and price can't print a new low. The bid keeps refilling after every hit: a hidden iceberg order buying everything the sellers throw at it. The shorts are selling into a passive buyer, and when they cover price squeezes 30 points.\n\n1️⃣ Compare volume traded at a price with the size shown on the DOM: traded far above shown = iceberg\n2️⃣ Never short into a refilling bid, even if the DOM looks empty\n3️⃣ The iceberg is done when volume at the price dries up and a new low prints with sell imbalances\n\nFollow @institutionalmetatrading for daily order flow and SMC rules.\n\nEducational content. Not financial advice.\n\n#orderflow #iceberg #dom #orderbook #footprint #daytrading #futurestrading #smartmoneyconcepts",
   "hook_type": "mistake",
-  "no_youtube": true
+  "no_youtube": true,
+  "buffer_id": "6b1508566f7991d6c51f0712"
 }
