@@ -109,3 +109,9 @@
 - 2026-12-08 15:30 — Selling climax (selloff di 80 punti, barra da 9,800 contratti = 4x, delta -2,600, ombra lunga, chiusura 24,372, nessun nuovo minimo, squeeze di 40 punti) [gancio: mistake]: "You short the CLIMAX." (reels/2026-12-08-1530-selling-climax.mp4) [programmato, solo Instagram] [stile v3 Liquid Glass]
 - 2026-12-08 17:30 STORIA video "TELEGRAM IMT" (rilancio del Reel face telegram-promo delle 17:00)
 - 2026-12-08 21:00 — SMC: premium/discount (range 24,400-24,500, acquisto in discount sotto 24,450 con struttura ribassista, discesa a 24,390; serve CHoCH rialzista + buy imbalances) [gancio: contrarian]: "Discount isn't a BUY." (reels/2026-12-08-2100-discount-not-buy.mp4) [programmato, solo Instagram: Short 17:00 = Reel face telegram-promo] [stile v3 Liquid Glass]
+- 2026-12-10 12:30 CAROSELLO: SMC vs Order Flow "Let me show you" (formato What they see / What I see: BOS con delta -860, EQH con iceberg seller, CHoCH con stacked buy imbalances) [creato in chat]
+- 2026-12-12 12:30 CAROSELLO: QUIZ #1 Long or short? (rottura del minimo 24,402, 2,000+ venduti senza nuovo minimo, reclaim = trigger) [creato in chat]
+- 2026-12-15 12:30 CAROSELLO: STORIA VERA "I lost 3x my risk on ONE trade" (FOMO, ingresso in ritardo, ask 410>180>60>12) [creato in chat]
+- 2026-12-17 12:30 CAROSELLO: MITO vs REALTÀ "Your indicators aren't wrong. They're LATE" (VWAP, RSI, EMA 21) [creato in chat]
+- 2026-12-19 12:30 CAROSELLO: "Same candle. Opposite result" (engulfing, hammer, doji: funziona / fallisce) [creato in chat]
+- 2026-12-22 12:30 CAROSELLO: CHEAT SHEET footprint (stacked imbalances, absorption, exhaustion, unfinished auction, delta divergence) [creato in chat]

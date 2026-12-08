@@ -50,7 +50,7 @@ Reel di IMT
 - Test dei ganci: ogni Reel ha `"hook_type"` (question / number / mistake / contrarian) nella spec e nel file di coda; nei 3 Reel di un giorno si usano 3 tipi diversi. Alla verifica del martedì si confrontano i tipi.
 
 ## Slot già occupati e gancio contrarian (dal 27/11/2026)
-- Prima di creare i Reel del giorno dopo controlla queue/, scheduled/ e published/: se per uno slot (08:00, 15:30, 21:00) esiste già un Reel (es. creato a mano in chat), NON crearne un altro per quello slot e non toccare i suoi campi youtube_at / no_youtube; se esiste già telegram/teasers/<data>.json non sovrascriverlo. Carosello e storie si creano comunque.
+- Prima di creare i Reel del giorno dopo controlla queue/, scheduled/ e published/: se per uno slot (08:00, 15:30, 21:00) esiste già un Reel (es. creato a mano in chat), NON crearne un altro per quello slot e non toccare i suoi campi youtube_at / no_youtube; se esiste già telegram/teasers/<data>.json non sovrascriverlo. Carosello e storie si creano comunque, TRANNE se in queue/ c'è già un carosello per quella data (in quel caso niente carosello nuovo).
 - Il gancio "contrarian" nella forma "[convinzione comune] isn't [verità] ⚠️" è quello che rende di più ("Tight stop isn't less RISK." = 111,8% di visualizzazione media): ogni giorno almeno 1 Reel usa questo formato, gli altri continuano il test degli altri ganci.
 - Già creati in chat il 27/11: 29/11 08:00, 15:30, 21:00 e 30/11 08:00 (con Short YouTube del 30/11 alle 18:00 e teaser Telegram).
 
@@ -102,3 +102,7 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Chiusura: invito a condividere o salvare ("Send this to a trader who…", "Save this for your next session") invece del solo "Follow".
 - Storia "nuovo Reel": alle 16:00, rilancia il Reel con la voce delle 15:30 (non più il Reel delle 08:00).
 - Storico dei numeri: foglio Google "IMT – Storico social e progetti" (https://docs.google.com/spreadsheets/d/1Kh9fHCnFJDXvfUr7osbVOD0U6zBmGG36BJs9S2xima8/edit). Alla verifica del martedì si aggiungono i reel della settimana nel foglio "Reel Instagram" e una riga nei fogli settimanali (Instagram, YouTube, Telegram). Il foglio è in locale italiano: nelle formule si usa il punto e virgola.
+
+## Caroselli: formati VARI (dal 08/12/2026, richiesta di Glauco)
+- Glauco vuole contenuti più variegati: i caroselli NON devono avere sempre la stessa struttura. Alternare i formati: "What they see / What I see" (split candele vs order flow), QUIZ "Long or short?" con risposta nelle slide dopo, STORIA VERA in prima persona, MITO vs REALTÀ (indicatori), "Same candle, opposite result" (pattern che funziona / fallisce), CHEAT SHEET da salvare. Mai due caroselli di fila con lo stesso formato.
+- Serie creata in chat l'08/12/2026, già in queue/: 10/12 smc-vs-orderflow, 12/12 quiz-long-short, 15/12 fomo-3r, 17/12 indicator-myths, 19/12 same-candle, 22/12 footprint-cheat-sheet (tutti alle 12:30, ritmo mar/gio/sab). In quei giorni l'attività giornaliera NON crea un altro carosello.
