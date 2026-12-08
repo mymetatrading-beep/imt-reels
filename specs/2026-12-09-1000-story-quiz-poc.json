@@ -1,0 +1,16 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "DAX drops back to yesterday's POC at 25,880 and chops around it for 6 bars. Longs and shorts both get stopped. Your play?",
+   "options": [
+    "Buy the POC as support",
+    "Short the POC as resistance",
+    "Wait for price to leave it and hold"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

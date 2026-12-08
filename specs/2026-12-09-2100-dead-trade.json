@@ -1,0 +1,169 @@
+{
+ "hook_type": "mistake",
+ "hook": [
+  {
+   "words": [
+    "You",
+    "hold"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "the"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "DEAD",
+    "TRADE."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0,
+    1
+   ],
+   "underline": 1,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "DAX long 25,880. Then... nothing.",
+  "subtitle": "10 bars of chop, no follow-through...",
+  "yrange": [
+   24,
+   52
+  ],
+  "level": {
+   "value": 30,
+   "label": "STOP 25,860",
+   "label_after": "HIT",
+   "right": true
+  },
+  "ohlc": [
+   [
+    44,
+    45,
+    39,
+    40
+   ],
+   [
+    40,
+    42,
+    38.5,
+    41.5
+   ],
+   [
+    41.5,
+    44,
+    40.5,
+    43
+   ],
+   [
+    43,
+    44,
+    40,
+    41
+   ],
+   [
+    41,
+    43,
+    39.5,
+    42.5
+   ],
+   [
+    42.5,
+    43.5,
+    40,
+    40.5
+   ],
+   [
+    40.5,
+    42.5,
+    39,
+    42
+   ],
+   [
+    42,
+    43,
+    39.5,
+    40
+   ],
+   [
+    40,
+    41.5,
+    38,
+    39
+   ],
+   [
+    39,
+    41,
+    37.5,
+    40.5
+   ],
+   [
+    40.5,
+    41,
+    36,
+    36.5
+   ],
+   [
+    36.5,
+    37.5,
+    32,
+    33
+   ],
+   [
+    33,
+    34,
+    28.5,
+    29.5
+   ],
+   [
+    29.5,
+    31,
+    27,
+    28
+   ]
+  ],
+  "marker": {
+   "candle": 7,
+   "y": 46.5,
+   "label": "YOU HOLD",
+   "label_after": "-1R",
+   "good": false
+  },
+  "hit_candle": 12,
+  "thuds": [
+   12
+  ],
+  "impact": "DEAD TRADE",
+  "impact_bad": true,
+  "punch": [
+   "No follow-through ",
+   "= no edge."
+  ]
+ },
+ "rules": [
+  [
+   "No move in ",
+   "5 BARS",
+   "? Exit."
+  ],
+  [
+   "Scratch near ",
+   "ENTRY",
+   ""
+  ],
+  [
+   "Re-enter on a ",
+   "NEW SIGNAL",
+   ""
+  ]
+ ],
+ "caption": "You hold the DEAD trade. \u23f3\n\nDAX long at 25,880, stop 25,860. The entry is fine, but then nothing happens: ten bars of chop around your price, no expansion, no new buy imbalances. You keep holding because the stop hasn't been hit. Eventually the buyers who were supposed to push it give up and price slides through 25,860 for a full -1R. A good trade usually works quickly. When it doesn't, the reason you entered is gone, even if the stop is still far away.\n\n1\ufe0f\u20e3 Set a time stop: no follow-through within 5 bars of the entry = the idea failed\n2\ufe0f\u20e3 Scratch it near entry instead of waiting for the full stop\n3\ufe0f\u20e3 Re-enter only on a new signal, not out of hope\n\nSave this for your next session.\n\nEducational content. Not financial advice.\n\n#dax #timestop #riskmanagement #tradingpsychology #orderflow #futurestrading #daytrader #tradingrules"
+}

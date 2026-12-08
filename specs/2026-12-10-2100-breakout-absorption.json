@@ -1,0 +1,175 @@
+{
+ "hook_type": "mistake",
+ "hook": [
+  {
+   "words": [
+    "You",
+    "buy"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "into"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "ABSORPTION."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Gold breaks the 3,800 high",
+  "subtitle": "Delta +1,900. Price goes nowhere...",
+  "yrange": [
+   18,
+   72
+  ],
+  "level": {
+   "value": 60,
+   "label": "HIGH 3,800",
+   "label_after": "TRAP",
+   "right": true
+  },
+  "ohlc": [
+   [
+    40,
+    46,
+    39,
+    45
+   ],
+   [
+    45,
+    50,
+    44,
+    49
+   ],
+   [
+    49,
+    56,
+    48,
+    55
+   ],
+   [
+    55,
+    60,
+    53,
+    54
+   ],
+   [
+    54,
+    57,
+    51,
+    52
+   ],
+   [
+    52,
+    58,
+    51.5,
+    57.5
+   ],
+   [
+    57.5,
+    64,
+    57,
+    61
+   ],
+   [
+    61,
+    68,
+    60,
+    61.5
+   ],
+   [
+    61.5,
+    63,
+    57,
+    58
+   ],
+   [
+    58,
+    59,
+    52,
+    53
+   ],
+   [
+    53,
+    54,
+    46,
+    47
+   ],
+   [
+    47,
+    48,
+    38,
+    39
+   ],
+   [
+    39,
+    40,
+    30,
+    31
+   ],
+   [
+    31,
+    33,
+    25,
+    27
+   ]
+  ],
+  "bubbles": [
+   {
+    "candle": 7,
+    "y": 64,
+    "r": 30,
+    "buy": true
+   }
+  ],
+  "marker": {
+   "candle": 7,
+   "y": 68,
+   "label": "YOU BUY",
+   "label_after": "TRAPPED",
+   "good": false
+  },
+  "hit_candle": 9,
+  "thuds": [
+   9
+  ],
+  "impact": "ABSORBED",
+  "impact_bad": true,
+  "punch": [
+   "Buyers hit it. ",
+   "Price didn't move."
+  ]
+ },
+ "rules": [
+  [
+   "Delta up, price flat = ",
+   "ABSORPTION",
+   ""
+  ],
+  [
+   "Don't buy ",
+   "THE STALL",
+   ""
+  ],
+  [
+   "Short back under ",
+   "THE HIGH",
+   ""
+  ]
+ ],
+ "caption": "You buy into ABSORPTION. \ud83e\uddf1\n\nGold breaks the 3,800 high and the footprint lights up: delta +1,900 on one bar, the most aggressive buying of the session. It looks like the breakout is confirmed, so traders buy. But the bar closes at 3,800.75 after trading up to 3,804, and the next bar can't go higher. All that buying hit a passive seller who absorbed every lot. When the aggressive buyers run out, price falls back under the high and the late longs fuel the move down to 3,783.\n\n1\ufe0f\u20e3 Big positive delta + no price progress at a key high = absorption, not strength\n2\ufe0f\u20e3 Don't buy the stall bar or chase the breakout above it\n3\ufe0f\u20e3 Only short once price closes back under the high, stop above the absorption bar\n\nSend this to a trader who buys every breakout.\n\nEducational content. Not financial advice.\n\n#gold #xauusd #absorption #footprintchart #orderflowtrading #breakouttrading #goldfutures #volumetrading"
+}

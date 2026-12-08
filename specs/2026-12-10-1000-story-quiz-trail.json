@@ -1,0 +1,16 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "Gold long running. Pullback with delta -1,450 but no new low, then the next leg prints buy imbalances. Where does your stop go?",
+   "options": [
+    "Under every new candle",
+    "Under the pullback low that held",
+    "Leave the original stop"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

@@ -1,0 +1,304 @@
+{
+ "format": "voice",
+ "tts": "2026-12-09-1530-poc-coin-flip",
+ "voice": "en-US-AndrewNeural",
+ "hook_type": "contrarian",
+ "captions": [
+  "The POC isn't support. It's where both sides agree.",
+  "At the end, I'll show you the only entry I take around it.",
+  "Price comes back to the POC. Traders buy it as support.",
+  "Stopped. Then sellers short it as resistance. Stopped too.",
+  "At the POC, nobody has an edge. It's a coin flip.",
+  "The edge starts when price leaves it. Buyers push, and price holds above.",
+  "That's my entry. First pullback, target the value area high.",
+  "The POC is where you wait, not where you trade.",
+  "Send this to a trader who buys every POC touch."
+ ],
+ "gaps": [
+  0.3,
+  0.3,
+  0.15,
+  0.3,
+  0.3,
+  0.3,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "The",
+    "POC",
+    "isn't"
+   ],
+   "size": 104
+  },
+  {
+   "words": [
+    "SUPPORT."
+   ],
+   "size": 112,
+   "pink": [
+    0
+   ],
+   "underline": 0
+  }
+ ],
+ "keywords": [
+  [
+   2,
+   "BUY THE POC?",
+   "silver"
+  ],
+  [
+   3,
+   "BOTH SIDES STOPPED",
+   "silver"
+  ],
+  [
+   4,
+   "COIN FLIP",
+   "gold"
+  ],
+  [
+   5,
+   "PRICE LEAVES IT",
+   "pink"
+  ],
+  [
+   6,
+   "ENTRY: 1ST PULLBACK",
+   "pink"
+  ]
+ ],
+ "chart": {
+  "instrument": "FDAX \u00b7 5 MIN \u00b7 VOLUME PROFILE",
+  "yrange": [
+   30,
+   68
+  ],
+  "profile": {
+   "poc": 40,
+   "vah": 65,
+   "val": 20
+  },
+  "pre": 4,
+  "reveal": [
+   [
+    2,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    6
+   ]
+  ],
+  "ohlc": [
+   [
+    62,
+    63,
+    57,
+    58
+   ],
+   [
+    58,
+    59,
+    54,
+    55
+   ],
+   [
+    55,
+    57,
+    52,
+    53
+   ],
+   [
+    53,
+    54,
+    49,
+    50
+   ],
+   [
+    50,
+    51,
+    46,
+    47
+   ],
+   [
+    47,
+    48,
+    43,
+    44
+   ],
+   [
+    44,
+    45,
+    40,
+    41
+   ],
+   [
+    41,
+    43,
+    39.5,
+    42
+   ],
+   [
+    42,
+    42.5,
+    35,
+    36.5
+   ],
+   [
+    36.5,
+    44,
+    36,
+    43.5
+   ],
+   [
+    43.5,
+    46,
+    41,
+    41.5
+   ],
+   [
+    41.5,
+    43,
+    38.5,
+    39.5
+   ],
+   [
+    39.5,
+    42,
+    38,
+    41
+   ],
+   [
+    41,
+    48,
+    40.5,
+    47.5
+   ],
+   [
+    47.5,
+    51,
+    46.5,
+    50.5
+   ],
+   [
+    50.5,
+    51,
+    46.5,
+    47.5
+   ],
+   [
+    47.5,
+    57,
+    47,
+    56
+   ],
+   [
+    56,
+    65,
+    55.5,
+    64
+   ]
+  ],
+  "levels": [
+   {
+    "value": 40,
+    "label": "POC 25,880",
+    "kind": "gold",
+    "seg": 0,
+    "at": 0.3
+   },
+   {
+    "value": 65,
+    "label": "TARGET VAH 25,930",
+    "kind": "silver",
+    "seg": 6,
+    "at": 0.5
+   }
+  ],
+  "markers": [
+   {
+    "candle": 7,
+    "y": 39.5,
+    "label": "LONG",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.6,
+    "until": 4,
+    "side": "left"
+   },
+   {
+    "candle": 8,
+    "y": 35,
+    "label": "STOPPED",
+    "kind": "silver",
+    "seg": 3,
+    "at": 0.05,
+    "until": 5,
+    "side": "down"
+   },
+   {
+    "candle": 10,
+    "y": 46,
+    "label": "STOPPED",
+    "kind": "silver",
+    "seg": 3,
+    "at": 0.7,
+    "until": 5,
+    "side": "up"
+   },
+   {
+    "candle": 15,
+    "y": 47,
+    "label": "ENTRY 25,894",
+    "kind": "pink",
+    "seg": 6,
+    "at": 0.2,
+    "side": "down"
+   }
+  ],
+  "bubbles": [
+   {
+    "candle": 13,
+    "y": 44,
+    "r": 30,
+    "buy": true,
+    "seg": 5,
+    "at": 0.25
+   }
+  ],
+  "hit": {
+   "seg": 5,
+   "at": 0.25
+  }
+ },
+ "rule": [
+  7,
+  "The POC is where you WAIT.",
+  "Not where you trade."
+ ],
+ "outro": {
+  "seg": 8,
+  "big": "SEND",
+  "small": "this to a trader who buys every POC touch"
+ }
+}

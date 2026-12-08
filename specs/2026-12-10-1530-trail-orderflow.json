@@ -1,0 +1,302 @@
+{
+ "format": "voice",
+ "tts": "2026-12-10-1530-trail-orderflow",
+ "voice": "en-US-AndrewNeural",
+ "hook_type": "contrarian",
+ "music": "cinematic",
+ "captions": [
+  "Trailing under every candle isn't safe. It's a donation.",
+  "At the end, I'll show you where my stop actually goes.",
+  "Gold breaks out. You trail the stop under each candle.",
+  "One normal pullback. Stopped. Then price runs without you.",
+  "Look at the delta on that pullback. Sellers hit hard, but no new low.",
+  "Then the next leg prints buy imbalances. That low is defended.",
+  "That's where my stop goes. Only under lows that order flow proves.",
+  "Trail behind the defended low, not behind every candle.",
+  "Save this for your next session."
+ ],
+ "gaps": [
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "Trailing",
+    "every",
+    "candle"
+   ],
+   "size": 100
+  },
+  {
+   "words": [
+    "isn't",
+    "SAFE."
+   ],
+   "size": 112,
+   "pink": [
+    1
+   ],
+   "underline": 1
+  }
+ ],
+ "keywords": [
+  [
+   2,
+   "TRAIL EVERY CANDLE?",
+   "silver"
+  ],
+  [
+   3,
+   "STOPPED. THEN IT RUNS",
+   "silver"
+  ],
+  [
+   4,
+   "HEAVY SELLING. NO NEW LOW",
+   "pink"
+  ],
+  [
+   5,
+   "BUY IMBALANCES",
+   "pink"
+  ],
+  [
+   6,
+   "DEFENDED LOW = STOP",
+   "pink"
+  ]
+ ],
+ "chart": {
+  "instrument": "GC GOLD \u00b7 3 MIN \u00b7 CANDLES + DELTA",
+  "yrange": [
+   24,
+   82
+  ],
+  "pre": 4,
+  "reveal": [
+   [
+    2,
+    1
+   ],
+   [
+    3,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    6
+   ]
+  ],
+  "ohlc": [
+   [
+    30,
+    34,
+    28,
+    33
+   ],
+   [
+    33,
+    35,
+    29,
+    30
+   ],
+   [
+    30,
+    33,
+    28,
+    32
+   ],
+   [
+    32,
+    36,
+    31,
+    35
+   ],
+   [
+    35,
+    42,
+    34.5,
+    41.5
+   ],
+   [
+    41.5,
+    47,
+    40.5,
+    46
+   ],
+   [
+    46,
+    51,
+    45,
+    50
+   ],
+   [
+    50,
+    55,
+    49.5,
+    54.5
+   ],
+   [
+    54.5,
+    59,
+    53.5,
+    58
+   ],
+   [
+    58,
+    58.5,
+    49,
+    50.5
+   ],
+   [
+    50.5,
+    57,
+    50,
+    56.5
+   ],
+   [
+    56.5,
+    63,
+    56,
+    62
+   ],
+   [
+    62,
+    67,
+    61.5,
+    66.5
+   ],
+   [
+    66.5,
+    72,
+    66,
+    71.5
+   ],
+   [
+    71.5,
+    74,
+    69,
+    70
+   ],
+   [
+    70,
+    78,
+    69.5,
+    77.5
+   ]
+  ],
+  "delta": [
+   120,
+   -200,
+   150,
+   260,
+   820,
+   640,
+   380,
+   450,
+   300,
+   -1450,
+   520,
+   610,
+   880,
+   760,
+   -240,
+   690
+  ],
+  "delta_labels": [
+   {
+    "candle": 9,
+    "label": "-1,450",
+    "kind": "silver",
+    "seg": 4,
+    "at": 0.1
+   }
+  ],
+  "levels": [
+   {
+    "value": 53,
+    "label": "YOUR STOP 3,776",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.7,
+    "until": 3,
+    "until_at": 0.6
+   },
+   {
+    "value": 48,
+    "label": "MY STOP 3,774",
+    "kind": "pink",
+    "seg": 6,
+    "at": 0.25
+   }
+  ],
+  "markers": [
+   {
+    "candle": 9,
+    "y": 49,
+    "label": "STOPPED",
+    "kind": "silver",
+    "seg": 3,
+    "at": 0.15,
+    "until": 4,
+    "side": "down"
+   },
+   {
+    "candle": 9,
+    "y": 49,
+    "label": "LOW HELD",
+    "kind": "pink",
+    "seg": 4,
+    "at": 0.55,
+    "side": "down"
+   }
+  ],
+  "bubbles": [
+   {
+    "candle": 10,
+    "y": 53,
+    "r": 22,
+    "buy": true,
+    "seg": 5,
+    "at": 0.15
+   },
+   {
+    "candle": 11,
+    "y": 59,
+    "r": 26,
+    "buy": true,
+    "seg": 5,
+    "at": 0.4
+   }
+  ],
+  "hit": {
+   "seg": 3,
+   "at": 0.15
+  }
+ },
+ "rule": [
+  7,
+  "Trail the DEFENDED low.",
+  "Not every candle."
+ ],
+ "outro": {
+  "seg": 8,
+  "big": "SAVE",
+  "small": "this for your next session"
+ }
+}
