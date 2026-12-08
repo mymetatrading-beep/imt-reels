@@ -90,3 +90,14 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Nuovo `"hook_type": "crowd"`: "[90%/Most] traders [fanno X] here. Big money [fa Y]." (es. "90% of traders / SELL here. / Big money BUYS."). Ogni giorno: 1 contrarian ("X isn't Y") + 1 crowd + 1 mistake. Niente ganci a domanda.
 - Gancio max 7 parole, leggibile in mezzo secondo.
 - Serie con voce "The OPEN decides the trade" (Ep. 1 e 3 ancora da fare): partire subito sul grafico in movimento con il gancio scritto grande al frame 0, niente intro o titolo prima.
+
+## Nuovo piano dal 09/12/2026 (verifica del martedì 08/12)
+- Analisi 01-07/12: visualizzazioni dei Reel dimezzate (~830 contro ~1.600), copertura media ~26 persone per Reel contro ~50. Lo scroll nei primi 3 s è rimasto uguale (70-85%): Instagram ha mostrato meno i Reel automatici perché troppo simili tra loro (stesso grafico Nasdaq, stessi livelli 24.4xx, stessa struttura e hashtag, 3 al giorno), con tempo di visione 2-3 s e zero condivisioni. I Reel con la faccia hanno tenuto (Absorption 133, POC 108; tempo medio 7-28 s).
+- Ogni giorno 2 Reel tecnici invece di 3+1:
+  1. **Reel automatico con VOCE sintetica** (formato "The OPEN decides the trade": grafico animato + voce, sottotitoli grandi). Instagram 15:30, YouTube 18:30 (Short principale, con teaser Telegram). Voce via `tts/<nome>.json` + workflow "Voce sintetica (TTS)" (edge-tts, voce en-US-AndrewNeural), poi video a tempo della voce come `scripts/reel_vp_ep2_open_below_val.py`. Se la voce non arriva, si pubblica comunque il Reel v3 senza voce (la pubblicazione non salta mai).
+  2. **Reel con la faccia di Glauco** alle 17:00 (Instagram + Short YouTube 17:00), girato in verticale 4K dai copioni con le grafiche montate sopra le sue parole. Copioni 09-15/12: doc "IMT – Copioni riprese settimana 9-15 dicembre". Se per un giorno non c'è un Reel face completo, al suo posto esce un secondo Reel automatico (v3, gancio "mistake") alle 21:00 Instagram con `youtube_at` alle 17:00.
+- I Reel promo del libro e del canale Telegram restano IN PIÙ (2 a settimana): totale ~16 Reel a settimana. Su YouTube restano max 2 Shorts al giorno: nei giorni promo il Reel promo prende uno dei due slot.
+- Varietà obbligatoria nei Reel automatici: alternare DAX, Nasdaq e oro (mai lo stesso strumento due giorni di fila), livelli di prezzo realistici per lo strumento, tipo di grafica diverso ogni giorno (footprint, volume profile, DOM, candele + delta, VWAP), hashtag variati.
+- Gancio parlato e semplice, un'idea sola, niente numeri o livelli nei primi 3 secondi (compaiono dopo sul grafico).
+- Chiusura: invito a condividere o salvare ("Send this to a trader who…", "Save this for your next session") invece del solo "Follow".
+- Storia "nuovo Reel": alle 16:00, rilancia il Reel con la voce delle 15:30 (non più il Reel delle 08:00).
