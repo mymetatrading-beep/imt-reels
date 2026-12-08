@@ -101,3 +101,4 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Gancio parlato e semplice, un'idea sola, niente numeri o livelli nei primi 3 secondi (compaiono dopo sul grafico).
 - Chiusura: invito a condividere o salvare ("Send this to a trader who…", "Save this for your next session") invece del solo "Follow".
 - Storia "nuovo Reel": alle 16:00, rilancia il Reel con la voce delle 15:30 (non più il Reel delle 08:00).
+- Storico dei numeri: foglio Google "IMT – Storico social e progetti" (https://docs.google.com/spreadsheets/d/1Kh9fHCnFJDXvfUr7osbVOD0U6zBmGG36BJs9S2xima8/edit). Alla verifica del martedì si aggiungono i reel della settimana nel foglio "Reel Instagram" e una riga nei fogli settimanali (Instagram, YouTube, Telegram). Il foglio è in locale italiano: nelle formule si usa il punto e virgola.
