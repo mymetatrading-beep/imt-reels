@@ -1,7 +1,10 @@
 #!/usr/bin/env python3
 """Scarica dati di mercato gratuiti (chiusure giornaliere) e li salva in telegram/data/market.json.
 Fonti: FRED (VIX, rendimenti USA), Stooq e Yahoo Finance (indici, oro, forex). Per ogni serie vale la prima fonte che risponde."""
-import csv, io, json, sys, urllib.request, urllib.parse, datetime
+import csv, io, json, sys, signal, urllib.request, urllib.parse, datetime
+
+def _alarm(*a): raise TimeoutError('timeout 20s')
+signal.signal(signal.SIGALRM, _alarm)
 
 UA = {"User-Agent": "Mozilla/5.0 (IMT market data)"}
 FRED = {"VIX": "VIXCLS", "US10Y": "DGS10", "US2Y": "DGS2", "SPREAD_10Y2Y": "T10Y2Y"}
@@ -10,7 +13,7 @@ YAHOO = {"DAX": "^GDAXI", "NASDAQ100": "^NDX", "SP500": "^GSPC", "ORO": "GC=F", 
          "DXY": "DX-Y.NYB", "VIX": "^VIX", "WTI": "CL=F", "BTCUSD": "BTC-USD"}
 
 def get(url):
-    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+    with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=15) as r:
         return r.read().decode("utf-8", "replace")
 
 def fred(sid):
@@ -35,10 +38,11 @@ jobs = [(k, "FRED", fred, v) for k, v in FRED.items()] + [(k, "Stooq", stooq, v)
 for k, src, fn, arg in jobs:
     if k in res: continue
     try:
-        data = fn(arg); res[k] = {"source": src, "series": data}
-        print("OK", k, src, data[-1])
+        signal.alarm(20)
+        data = fn(arg); signal.alarm(0); res[k] = {"source": src, "series": data}
+        print("OK", k, src, data[-1], flush=True)
     except Exception as e:
-        err[f"{k}/{src}"] = str(e)[:120]; print("ERR", k, src, e)
+        err[f"{k}/{src}"] = str(e)[:120]; signal.alarm(0); print("ERR", k, src, e, flush=True)
 json.dump({"updated_utc": datetime.datetime.utcnow().isoformat(timespec="seconds"), "data": res, "errors": err},
           open("telegram/data/market.json", "w"), ensure_ascii=False)
 sys.exit(0 if res else 1)
