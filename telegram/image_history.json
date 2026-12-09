@@ -1,13 +1,15 @@
 [
  {
   "date": "2026-12-09",
-  "count": 5,
+  "count": 7,
   "types": [
    "timeline",
    "scenari",
    "vix",
    "curva",
-   "fedday"
+   "fedday",
+   "vix-reale",
+   "nasdaq-rendimenti"
   ]
  }
 ]
