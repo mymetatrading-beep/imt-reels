@@ -192,14 +192,32 @@ def rome_time(iso):
     return datetime.fromisoformat(iso.replace("Z", "+00:00")).astimezone(ROME)
 
 
-def short_allowed(cfg, published):
-    """Su Telegram va solo lo Short delle 18 (fascia in config "shorts_window")."""
+def planned_time(title, published):
+    """Orario PREVISTO dello Short ("youtube_at" del Reel con lo stesso titolo e giorno), o None."""
+    def norm(t):
+        return re.sub(r"\s*#shorts\b", "", t, flags=re.I).strip()
+    day = rome_time(published).date()
+    for path in glob.glob("published/*.json") + glob.glob("scheduled/*.json") + glob.glob("queue/*.json"):
+        try:
+            post = json.load(open(path))
+            first = (post.get("caption") or "").strip().split("\n")[0].strip()
+            at = post.get("youtube_at")
+            if at and first and norm(title) == first[:88].rstrip() and rome_time(at).date() == day:
+                return at
+        except Exception as e:
+            print(f"Ignoro {path}: {e}")
+    return None
+
+
+def short_allowed(cfg, published, title=""):
+    """Su Telegram va solo lo Short delle 18 (fascia in config "shorts_window").
+    Conta l'orario previsto: lo Short delle 17 slittato dopo le 17:45 (limite 24 h) non passa."""
     if not cfg.get("include_shorts", True):
         return False
     win = cfg.get("shorts_window")
     if not win:
         return True
-    hm = rome_time(published).strftime("%H:%M")
+    hm = rome_time(planned_time(title, published) or published).strftime("%H:%M")
     return win[0] <= hm <= win[1]
 
 
@@ -242,7 +260,7 @@ def youtube(cfg, cid):
     for v in new:
         short = is_short(v["id"], v["link"])
         seen.append(v["id"])
-        if short and not short_allowed(cfg, v["published"]):
+        if short and not short_allowed(cfg, v["published"], v["title"]):
             print(f"Short saltato (fuori dalla fascia delle 18): {v['title']}")
             continue
         watch = f"https://youtu.be/{v['id']}" if not short else f"https://youtube.com/shorts/{v['id']}"
