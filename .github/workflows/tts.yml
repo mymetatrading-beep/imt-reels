@@ -20,7 +20,7 @@ jobs:
         run: |
           pip install -q edge-tts
           python3 - <<'PY'
-          import json, glob, os, subprocess
+          import json, glob, os, subprocess, time
           for spec in sorted(glob.glob("tts/*.json")):
               name = os.path.splitext(os.path.basename(spec))[0]
               out = f"tts/out/{name}"
@@ -32,9 +32,19 @@ jobs:
                   vdir = f"{out}/{voice}"
                   os.makedirs(vdir, exist_ok=True)
                   for i, line in enumerate(s["lines"]):
-                      subprocess.run(["edge-tts", "--voice", voice, "--rate", s.get("rate", "+0%"),
-                                      "--pitch", s.get("pitch", "+0Hz"), "--text", line,
-                                      "--write-media", f"{vdir}/{i:02d}.mp3"], check=True)
+                      dst = f"{vdir}/{i:02d}.mp3"
+                      if os.path.exists(dst) and os.path.getsize(dst) > 1000:
+                          continue
+                      for att in range(6):   # edge-tts a volte chiude la connessione: riprova
+                          r = subprocess.run(["edge-tts", "--voice", voice, "--rate", s.get("rate", "+0%"),
+                                              "--pitch", s.get("pitch", "+0Hz"), "--text", line,
+                                              "--write-media", dst])
+                          if r.returncode == 0:
+                              break
+                          time.sleep(10 * (att + 1))
+                      else:
+                          raise SystemExit(f"edge-tts fallito: {line}")
+                      time.sleep(2)
               open(out + "/done.txt", "w").write("ok\n")
           PY
       - name: Salva
