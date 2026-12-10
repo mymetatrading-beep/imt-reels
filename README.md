@@ -82,6 +82,7 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Nei giorni in cui esiste un Reel face con `youtube_at` alle 17:00, lo Short YouTube delle 17:00 è il Reel face: il Reel delle 21:00 di quel giorno va creato con `"no_youtube": true` (senza `youtube_at`). Lo Short delle 18:30 resta invariato.
 - In programma: 02/12 absorption (solo Instagram, limite 24 h del passaggio orari), 03/12 POC, 04/12 sweep, 05/12 mindset (con Short alle 17:00).
 - Seconda serie (riprese 04/12): 06/12 absorption-crowd (domenica: solo Instagram, lo Short unico della domenica resta invariato), 07/12 winrate e 08/12 telegram-promo (con Short alle 17:00: il Reel delle 21:00 di quei giorni va creato con `"no_youtube": true`).
+- Terza serie (riprese 10/12, 7 reel con grafici animati di Claude come B-roll): 11/12 vwap-trap, 12/12 absorption-initiative, 13/12 profile-shapes (domenica: è lo Short unico), 14/12 trade-the-range, 15/12 revenge-trading, 16/12 structure-vs-value, 17/12 initial-balance-aaa, tutti Instagram + Short alle 17:00. Reel delle 21:00 dell'11 e 12/12 messi `no_youtube`.
 - In attesa in `hold/face-volume-imbalance.mp4`: rimanda al video lungo YouTube sui Volume Imbalances; va messo in coda solo dopo l'uscita di quel video.
 
 ## Primo secondo senza marchio + gancio "crowd" (dal 02/12/2026)
