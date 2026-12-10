@@ -109,6 +109,10 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - 3) `python3 scripts/make_voice_reel.py specs/X.json reels/X.mp4` (~30 s di calcolo). Anteprime: `PREVIEW=hit` (fotogramma 0 + impatto) o `PREVIEW=3.5,12` (PNG `reels/X-prev_*.png`, da cancellare prima del commit).
 - Stile v3 (imt_glass): gancio dal fotogramma 0, header da 1,0 s, grafico in una lastra di vetro, parola chiave in pillola sotto il gancio, sottotitoli grandi in basso, regola in lastra, finale con logo + SEND/SAVE + header + disclaimer. Il video segue la durata reale di ogni frase. Grafici: candele, volume profile (`profile`), barre delta (`delta`) o CVD (`cvd`), VWAP (`vwap`), livelli, marker, bolle.
 
+## Workflow voce: tentativi automatici (dal 10/12/2026)
+- edge-tts a volte chiude la connessione a metà (errore `ConnectionClosedBeforeAudio`, 10/12 tre run falliti): il workflow ora riprova ogni frase fino a 6 volte con attese crescenti e salta gli mp3 già generati. Se fallisce comunque: rilancialo a mano (workflow_dispatch).
+- Shorts 11-12/12: con gli Shorts del 09-10/12 già schiacciati a 18:30-19:00, il secondo Short è stato messo alle 20:00 (11/12) e 20:30 (12/12) invece delle 17:00, così lo Short col teaser resta nella fascia 17:45-19:45 e l'altro fuori.
+
 ## Caroselli: formati VARI (dal 08/12/2026, richiesta di Glauco)
 - Glauco vuole contenuti più variegati: i caroselli NON devono avere sempre la stessa struttura. Alternare i formati: "What they see / What I see" (split candele vs order flow), QUIZ "Long or short?" con risposta nelle slide dopo, STORIA VERA in prima persona, MITO vs REALTÀ (indicatori), "Same candle, opposite result" (pattern che funziona / fallisce), CHEAT SHEET da salvare. Mai due caroselli di fila con lo stesso formato.
 - Serie creata in chat l'08/12/2026, già in queue/: 10/12 smc-vs-orderflow, 12/12 quiz-long-short, 15/12 fomo-3r, 17/12 indicator-myths, 19/12 same-candle, 22/12 footprint-cheat-sheet (tutti alle 12:30, ritmo mar/gio/sab). In quei giorni l'attività giornaliera NON crea un altro carosello.

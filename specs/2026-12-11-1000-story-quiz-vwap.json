@@ -1,0 +1,16 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "Nasdaq sold off all morning. One candle pops back above VWAP with only +90 delta. What do you do?",
+   "options": [
+    "Buy the reclaim now",
+    "Wait for a retest that holds with buyers",
+    "Short it right away"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

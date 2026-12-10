@@ -1,0 +1,13 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "Wait for the retest that holds.",
+   "explain": "A VWAP cross on tiny delta is shorts covering, not new demand. The trade is the pullback to VWAP that holds with buyers hitting the ask.",
+   "footer": "Full breakdown in today's 15:30 Reel on our profile."
+  }
+ ]
+}

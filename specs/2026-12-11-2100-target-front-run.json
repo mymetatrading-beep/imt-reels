@@ -1,0 +1,182 @@
+{
+ "hook_type": "mistake",
+ "hook": [
+  {
+   "words": [
+    "You",
+    "target"
+   ],
+   "y": 620,
+   "size": 120
+  },
+  {
+   "words": [
+    "the",
+    "exact"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "HIGH."
+   ],
+   "y": 1020,
+   "size": 120,
+   "pink": [
+    0
+   ],
+   "underline": 0,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "Nasdaq rallies to the 26,880 high",
+  "subtitle": "Your target sits right on it...",
+  "yrange": [
+   24,
+   72
+  ],
+  "level": {
+   "value": 66,
+   "label": "HIGH 26,880",
+   "label_after": "NEVER HIT",
+   "right": true
+  },
+  "ohlc": [
+   [
+    30,
+    35,
+    29,
+    34
+   ],
+   [
+    34,
+    39,
+    33,
+    38
+   ],
+   [
+    38,
+    43,
+    37,
+    42
+   ],
+   [
+    42,
+    44,
+    39,
+    40
+   ],
+   [
+    40,
+    46,
+    39.5,
+    45.5
+   ],
+   [
+    45.5,
+    51,
+    45,
+    50
+   ],
+   [
+    50,
+    55,
+    49,
+    54
+   ],
+   [
+    54,
+    58,
+    53,
+    57
+   ],
+   [
+    57,
+    63,
+    56.5,
+    62
+   ],
+   [
+    62,
+    64.5,
+    60,
+    61
+   ],
+   [
+    61,
+    64.5,
+    59,
+    60
+   ],
+   [
+    60,
+    61,
+    54,
+    55
+   ],
+   [
+    55,
+    56,
+    49,
+    50
+   ],
+   [
+    50,
+    51,
+    44,
+    45
+   ]
+  ],
+  "bubbles": [
+   {
+    "candle": 9,
+    "y": 64,
+    "r": 26,
+    "buy": false
+   },
+   {
+    "candle": 10,
+    "y": 64,
+    "r": 24,
+    "buy": false
+   }
+  ],
+  "marker": {
+   "candle": 8,
+   "y": 62,
+   "label": "+2R OPEN",
+   "label_after": "GAVE IT BACK",
+   "good": true
+  },
+  "hit_candle": 11,
+  "thuds": [
+   11
+  ],
+  "impact": "FRONT-RUN",
+  "impact_bad": true,
+  "punch": [
+   "Sellers sat below the high. ",
+   "Price never got there."
+  ]
+ },
+ "rules": [
+  [
+   "Target ",
+   "BEFORE",
+   " the level"
+  ],
+  [
+   "Take a partial, ",
+   "TRAIL",
+   " the rest"
+  ],
+  [
+   "Sellers ",
+   "FRONT-RUN",
+   " highs"
+  ]
+ ],
+ "caption": "You target the exact HIGH. 🎯\n\nNasdaq long from 26,800, target the prior high at 26,880. Price runs to 26,876, you're up +2R, and then it stalls. Two bars print heavy selling a few points under the high: sellers who also see that level and don't wait for it. Price never tags 26,880, rolls over to 26,830, and the +2R turns into a scratch. Obvious highs get front-run, by sellers and by every trader with the same target.\n\n1️⃣ Put the target a few ticks before the level, not on it\n2️⃣ Take a partial before the level and trail the rest beyond it\n3️⃣ Selling that shows up before the high = exit, don't wait for the tag\n\nSave this for your next session.\n\nEducational content. Not financial advice.\n\n#nasdaq100 #nqfutures #takeprofit #trademanagement #orderflowtrading #scalping #daytrader #priceaction"
+}

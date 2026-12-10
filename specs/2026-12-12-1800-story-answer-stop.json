@@ -1,0 +1,13 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "Let the sweep take the obvious stops.",
+   "explain": "Equal lows are resting liquidity. If CVD barely moves on the sweep, those were stops, not sellers: enter on the reclaim, stop under the sweep low.",
+   "footer": "Full breakdown in today's 15:30 Reel on our profile."
+  }
+ ]
+}

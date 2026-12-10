@@ -1,0 +1,10 @@
+{
+  "publish_at": "2026-12-11T15:30:00+01:00",
+  "type": "REELS",
+  "media": [
+    "reels/2026-12-11-1530-vwap-retest.mp4"
+  ],
+  "caption": "Reclaiming VWAP isn't a BUY. 📉\n\nNasdaq sells off all morning, then one candle pops back above VWAP and everyone buys the reclaim. Two candles later price is back below and the late longs are trapped. The tell was on the delta: +90 on the pop. That wasn't new buying, it was shorts covering. The trade came later: a pullback to VWAP at 26,842 that held, with +1,250 hitting the ask on the next bar.\n\n1️⃣ A cross of VWAP on weak delta is short covering, not demand\n2️⃣ Wait for the first pullback to VWAP after the reclaim\n3️⃣ Enter only if it holds and buyers hit the ask, stop under the retest low\n\nSend this to a trader who buys every VWAP cross.\n\nEducational content. Not financial advice.\n\n#nasdaq #nq #vwap #daytrading #orderflow #futurestrading #deltavolume #tradingtips",
+  "hook_type": "contrarian",
+  "youtube_at": "2026-12-11T18:30:00+01:00"
+}

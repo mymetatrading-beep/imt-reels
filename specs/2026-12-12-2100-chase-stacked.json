@@ -1,0 +1,181 @@
+{
+ "hook_type": "mistake",
+ "hook": [
+  {
+   "words": [
+    "You",
+    "CHASE"
+   ],
+   "y": 620,
+   "size": 120,
+   "pink": [
+    1
+   ],
+   "underline": 1
+  },
+  {
+   "words": [
+    "stacked"
+   ],
+   "y": 790,
+   "size": 120
+  },
+  {
+   "words": [
+    "imbalances."
+   ],
+   "y": 1020,
+   "size": 120,
+   "gap": 0.24
+  }
+ ],
+ "chart": {
+  "title": "DAX breaks out with stacked buyers",
+  "subtitle": "You buy the top. Then it pulls back...",
+  "yrange": [
+   30,
+   76
+  ],
+  "level": {
+   "value": 48,
+   "label": "STACKED 25,974",
+   "label_after": "HELD",
+   "right": true
+  },
+  "ohlc": [
+   [
+    38,
+    41,
+    36,
+    40
+   ],
+   [
+    40,
+    42,
+    38,
+    39
+   ],
+   [
+    39,
+    41,
+    37,
+    40.5
+   ],
+   [
+    40.5,
+    47,
+    40,
+    46.5
+   ],
+   [
+    46.5,
+    53,
+    46,
+    52.5
+   ],
+   [
+    52.5,
+    59,
+    52,
+    58.5
+   ],
+   [
+    58.5,
+    61,
+    57,
+    60
+   ],
+   [
+    60,
+    60.5,
+    53,
+    54
+   ],
+   [
+    54,
+    55,
+    48.5,
+    50.5
+   ],
+   [
+    50.5,
+    52,
+    48.5,
+    51.5
+   ],
+   [
+    51.5,
+    58,
+    51,
+    57.5
+   ],
+   [
+    57.5,
+    63,
+    57,
+    62.5
+   ],
+   [
+    62.5,
+    67,
+    62,
+    66.5
+   ],
+   [
+    66.5,
+    71,
+    66,
+    70.5
+   ]
+  ],
+  "bubbles": [
+   {
+    "candle": 3,
+    "y": 45,
+    "r": 26,
+    "buy": true
+   },
+   {
+    "candle": 9,
+    "y": 50,
+    "r": 24,
+    "buy": true
+   }
+  ],
+  "marker": {
+   "candle": 6,
+   "y": 61,
+   "label": "YOU BUY",
+   "label_after": "SHAKEN OUT",
+   "good": false
+  },
+  "hit_candle": 8,
+  "thuds": [
+   8
+  ],
+  "impact": "BUY THE ZONE",
+  "impact_bad": false,
+  "punch": [
+   "You chased the top. ",
+   "The zone held."
+  ]
+ },
+ "rules": [
+  [
+   "Stacked imbalances = ",
+   "SUPPORT",
+   ""
+  ],
+  [
+   "Wait for the ",
+   "PULLBACK",
+   ""
+  ],
+  [
+   "Stop under ",
+   "THE ZONE",
+   ""
+  ]
+ ],
+ "caption": "You CHASE stacked imbalances. 🧱\n\nDAX breaks out and the footprint prints three stacked buy imbalances around 25,974. Traders see the aggression and buy the top at 26,000. Price pulls back into the stacked zone, shakes them out, then holds right there and runs to 26,040. The imbalances weren't a signal to buy now: they marked where buyers were willing to defend.\n\n1️⃣ Stacked buy imbalances = a support zone to plan around, not a chase signal\n2️⃣ Wait for the first pullback into the zone\n3️⃣ Enter if it holds, stop under the zone, not under the top you chased\n\nSend this to a trader who buys every green footprint.\n\nEducational content. Not financial advice.\n\n#dax #fdax #footprint #stackedimbalances #orderflow #tradingpsychology #futurestrader #volumeanalysis"
+}

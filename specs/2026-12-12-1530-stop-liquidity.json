@@ -1,0 +1,303 @@
+{
+ "format": "voice",
+ "tts": "2026-12-12-1530-stop-liquidity",
+ "voice": "en-US-AndrewNeural",
+ "hook_type": "contrarian",
+ "music": "cinematic",
+ "captions": [
+  "Your stop isn't hidden. It's the liquidity they need.",
+  "At the end, I'll show you where I put mine instead.",
+  "DAX long. Stop just under the obvious lows, like everyone else.",
+  "Price dips a few points, takes every stop, then rips without you.",
+  "Now look at cumulative delta on that dip. It barely moved.",
+  "No real sellers. Just stops getting filled by a big buyer.",
+  "So I wait for the sweep. Entry on the reclaim, stop under the sweep low.",
+  "Don't park your stop where everyone parks theirs.",
+  "Send this to a trader who always gets stopped by one tick."
+ ],
+ "gaps": [
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "Your",
+    "stop"
+   ],
+   "size": 112
+  },
+  {
+   "words": [
+    "isn't",
+    "HIDDEN."
+   ],
+   "size": 112,
+   "pink": [
+    1
+   ],
+   "underline": 1
+  }
+ ],
+ "keywords": [
+  [
+   2,
+   "STOP UNDER THE LOWS",
+   "silver"
+  ],
+  [
+   3,
+   "SWEPT",
+   "silver"
+  ],
+  [
+   4,
+   "CVD BARELY MOVED",
+   "pink"
+  ],
+  [
+   5,
+   "STOPS FILLED A BUYER",
+   "pink"
+  ],
+  [
+   6,
+   "STOP UNDER THE SWEEP",
+   "pink"
+  ]
+ ],
+ "chart": {
+  "instrument": "FDAX · 3 MIN · CANDLES + CVD",
+  "yrange": [
+   30,
+   74
+  ],
+  "pre": 8,
+  "reveal": [
+   [
+    1,
+    2
+   ],
+   [
+    4,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    1,
+    6
+   ]
+  ],
+  "ohlc": [
+   [
+    40,
+    46,
+    39,
+    45
+   ],
+   [
+    45,
+    50,
+    44,
+    49
+   ],
+   [
+    49,
+    51,
+    44,
+    45
+   ],
+   [
+    45,
+    46,
+    40,
+    41
+   ],
+   [
+    41,
+    47,
+    40.5,
+    46
+   ],
+   [
+    46,
+    50,
+    45,
+    49.5
+   ],
+   [
+    49.5,
+    51,
+    44,
+    45
+   ],
+   [
+    45,
+    46,
+    40,
+    41.5
+   ],
+   [
+    41.5,
+    48,
+    41,
+    47
+   ],
+   [
+    47,
+    49,
+    44,
+    44.5
+   ],
+   [
+    44.5,
+    45,
+    37,
+    39.5
+   ],
+   [
+    39.5,
+    46,
+    39,
+    45.5
+   ],
+   [
+    45.5,
+    52,
+    45,
+    51.5
+   ],
+   [
+    51.5,
+    58,
+    51,
+    57
+   ],
+   [
+    57,
+    63,
+    56,
+    62.5
+   ],
+   [
+    62.5,
+    68,
+    62,
+    67
+   ]
+  ],
+  "delta": [
+   300,
+   420,
+   -380,
+   -520,
+   450,
+   380,
+   -410,
+   -560,
+   500,
+   -300,
+   -180,
+   1150,
+   1300,
+   1100,
+   900,
+   700
+  ],
+  "cvd": true,
+  "levels": [
+   {
+    "value": 40,
+    "label": "EQUAL LOWS 25,940",
+    "kind": "gold",
+    "seg": 2,
+    "at": 0.15,
+    "until": 6
+   },
+   {
+    "value": 37,
+    "label": "MY STOP 25,932",
+    "kind": "pink",
+    "seg": 6,
+    "at": 0.6
+   }
+  ],
+  "markers": [
+   {
+    "candle": 8,
+    "y": 48,
+    "label": "YOUR LONG",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.3,
+    "until": 4,
+    "side": "up"
+   },
+   {
+    "candle": 10,
+    "y": 37,
+    "label": "STOPPED",
+    "kind": "silver",
+    "seg": 3,
+    "at": 0.3,
+    "until": 5,
+    "side": "down"
+   },
+   {
+    "candle": 10,
+    "y": 37,
+    "label": "SWEEP",
+    "kind": "pink",
+    "seg": 5,
+    "at": 0.1,
+    "side": "down"
+   },
+   {
+    "candle": 11,
+    "y": 46,
+    "label": "ENTRY",
+    "kind": "pink",
+    "seg": 6,
+    "at": 0.3,
+    "side": "up"
+   }
+  ],
+  "bubbles": [
+   {
+    "candle": 10,
+    "y": 38.5,
+    "r": 24,
+    "buy": true,
+    "seg": 5,
+    "at": 0.4
+   }
+  ],
+  "hit": {
+   "seg": 3,
+   "at": 0.35
+  }
+ },
+ "rule": [
+  7,
+  "Let the SWEEP happen.",
+  "Then enter on the reclaim."
+ ],
+ "outro": {
+  "seg": 8,
+  "big": "SEND",
+  "small": "this to a trader stopped by one tick"
+ }
+}

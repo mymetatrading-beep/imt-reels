@@ -1,0 +1,16 @@
+{
+ "format": "story",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "DAX long. Clean equal lows sit just under your entry. Where does your stop go?",
+   "options": [
+    "One tick under the equal lows",
+    "Let the sweep happen, stop under the sweep low",
+    "No stop, add on the dip"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}
