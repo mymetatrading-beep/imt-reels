@@ -11,5 +11,14 @@
    "vix-reale",
    "nasdaq-rendimenti"
   ]
+ },
+ {
+  "date": "2026-12-10",
+  "count": 3,
+  "types": [
+   "dax-nasdaq",
+   "oro-rendimenti",
+   "tema-cpi"
+  ]
  }
 ]
