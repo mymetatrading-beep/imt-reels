@@ -104,6 +104,15 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Storia "nuovo Reel": alle 16:00, rilancia il Reel con la voce delle 15:30 (non più il Reel delle 08:00).
 - Storico dei numeri: foglio Google "IMT – Storico social e progetti" (https://docs.google.com/spreadsheets/d/1Kh9fHCnFJDXvfUr7osbVOD0U6zBmGG36BJs9S2xima8/edit). Alla verifica del martedì si aggiungono i reel della settimana nel foglio "Reel Instagram" e una riga nei fogli settimanali (Instagram, YouTube, Telegram). Il foglio è in locale italiano: nelle formule si usa il punto e virgola.
 
+## Recupero reach Instagram dal 11/12/2026 (ha la precedenza sul "Nuovo piano dal 09/12/2026")
+- Analisi Metricool 11/12: views medie per Reel Instagram 65 (17-30/11) > 35 (1-7/12) > ~13 (8-10/12); YouTube invece +60% (1-7/12 contro settimana prima). Il calo e' di tutto l'account Instagram dal 03/12. Reel automatici: 75-90% scorre via nei primi 3 s, 2-3 s di visione; Reel face: 40-55% e 5-28 s. Condivisioni e salvataggi quasi a zero su 80 Reel. Causa probabile: troppi Reel automatici quasi identici (stesso schema, stessa chiusura della caption, stessi hashtag).
+- MAX 1 REEL AUTOMATICO AL GIORNO su Instagram (il Reel con voce delle 15:30). Niente piu' Reel automatici alle 21:00, nemmeno nei giorni senza Reel face: in quei giorni lo Short delle 17:00 si salta (resta solo lo Short delle 18:30). I Reel delle 21:00 gia' fatti per l'11 e il 12/12 sono stati spostati in `hold/` (riutilizzabili piu' avanti).
+- Al centro i Reel con la faccia di Glauco (17:00). I Reel promo in italiano (libro, canale Telegram) restano come prima: Glauco vuole tenerli.
+- Varieta' anche nel testo: ogni caption con apertura e chiusura diverse (vietata la frase fissa "Follow @institutionalmetatrading for daily order flow and SMC rules"), hashtag diversi ogni giorno (max 2 in comune con il giorno prima), formato del video diverso (strumento, grafica, durata).
+- Ogni Reel chiede una condivisione CONCRETA rivolta a una persona precisa (es. "Send this to the friend who always moves his stop", "Tag the trader who buys every breakout"), non generica.
+- Temi: piu' rischio e psicologia (i Reel migliori: "Losing streak? Size DOWN" 134, "Down -2R today?" 115, "Lose 50%? You need +100%" 89) presentati con un gancio di order flow; meno sigle tecniche nel gancio (niente IB, FVG, LVN, tail, naked POC nei primi 3 s).
+- Verifica martedi' 15/12: obiettivo media sopra 50 views per Reel Instagram.
+
 ## Reel con voce: script generico `scripts/make_voice_reel.py` (dal 09/12/2026)
 - 1) Scrivi `tts/AAAA-MM-GG-1530-tema.json` (voices ["en-US-AndrewNeural"], rate "+6%", sigle puntate tipo "P.O.C.") e fai push: il workflow "Voce sintetica (TTS)" crea `tts/out/<nome>/en-US-AndrewNeural/NN.mp3` in 1-3 min; poi `git pull`.
 - 2) Scrivi `specs/AAAA-MM-GG-1530-tema.json` con `"format": "voice"`, `"tts": "<nome>"`, `"captions"` (una per frase, sigle senza punti), `"hook"`, `"keywords"`, `"chart"`, `"rule"`, `"outro"` (campi descritti in testa allo script; esempi: `specs/2026-12-09-1530-poc-coin-flip.json` = volume profile, `specs/2026-12-10-1530-trail-orderflow.json` = candele + delta).

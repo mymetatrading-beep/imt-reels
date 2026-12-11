@@ -131,3 +131,5 @@
 - 2026-12-12 15:30 — REEL CON VOCE (Andrew): lo stop sotto i minimi uguali è liquidità (DAX, minimi 25,940 spazzati, CVD quasi piatto sullo sweep, ingresso sul reclaim, stop 25,932 sotto lo sweep) [strumento: DAX] [grafica: candele + CVD] [gancio: contrarian]: "Your stop isn't HIDDEN." (reels/2026-12-12-1530-stop-liquidity.mp4) [con voce] [YouTube Short 18:30 + teaser Telegram]
 - 2026-12-12 16:00 STORIA video "NEW REEL" (rilancio del Reel con voce stop-liquidity)
 - 2026-12-12 21:00 — Stacked buy imbalances come supporto, non segnale da inseguire (DAX, zona 25,974, acquisto in cima a 26,000, pullback nella zona che tiene, salita a 26,040) [strumento: DAX] [grafica: candele + bolle footprint] [gancio: mistake]: "You CHASE stacked imbalances." (reels/2026-12-12-2100-chase-stacked.mp4) [senza voce] [YouTube Short 20:30, nessun Reel face]
+
+- 2026-12-11: Reel delle 21:00 dell'11/12 (target-front-run) e del 12/12 (chase-stacked) TOLTI dalla coda e messi in hold/ (regola max 1 Reel automatico al giorno). Temi non ancora usati: riutilizzabili.
