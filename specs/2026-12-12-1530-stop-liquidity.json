@@ -3,7 +3,7 @@
  "tts": "2026-12-12-1530-stop-liquidity",
  "voice": "en-US-AndrewNeural",
  "hook_type": "contrarian",
- "music": "cinematic",
+ "music": "dark_trap",
  "captions": [
   "Your stop isn't hidden. It's the liquidity they need.",
   "At the end, I'll show you where I put mine instead.",
@@ -299,5 +299,23 @@
   "seg": 8,
   "big": "SEND",
   "small": "this to a trader stopped by one tick"
- }
+ },
+ "theme": "ember",
+ "layout": "fix",
+ "stamps": [
+  {
+   "seg": 3,
+   "at": 0.6,
+   "until": 6,
+   "text": "WRONG",
+   "kind": "silver"
+  },
+  {
+   "seg": 6,
+   "at": 0.3,
+   "until": 7,
+   "text": "RIGHT",
+   "kind": "pink"
+  }
+ ]
 }

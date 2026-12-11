@@ -18,6 +18,44 @@ WHITE = (255, 255, 255); SILVER = (228, 234, 242); SILVER_D = (140, 150, 166)
 SILVER_M = (185, 195, 209); GOLD = (255, 194, 75); GOLD_L = (255, 210, 122)
 GREY = (154, 166, 184)          # testo secondario #9AA6B8
 TEXT = (228, 234, 242)           # testo principale #E4EAF2
+GLOW1 = PINK; GLOW1_A = 0.22; GLOW2 = (170, 180, 230); GLOW2_A = 0.10
+# il marchio (logo + puntino dell'header) resta SEMPRE nei colori originali IMT
+LOGO_PINK = PINK; LOGO_PINK_L = PINK_L; LOGO_PINK_D = PINK_D
+
+# ---------------- temi colore (dal 11/12/2026) ----------------
+# Ogni tema sostituisce l'ACCENTO (le variabili PINK*: candele ribassiste, parole chiave,
+# pillole, sfere), il fondo, i bagliori e il colore dei livelli chiave (GOLD*).
+# Bianco/argento e logo IMT restano uguali. "imt" = colori originali.
+THEMES = {
+    "imt":     dict(PINK=(255, 102, 196), PINK_L=(255, 184, 226), PINK_D=(168, 40, 122),
+                    BG=(5, 7, 13), GLOW1=(255, 102, 196), GLOW2=(170, 180, 230),
+                    GOLD=(255, 194, 75), GOLD_L=(255, 210, 122)),
+    "ember":   dict(PINK=(255, 84, 46), PINK_L=(255, 168, 132), PINK_D=(158, 34, 14),
+                    BG=(9, 6, 5), GLOW1=(255, 72, 30), GLOW2=(255, 150, 60),
+                    GOLD=(255, 214, 102), GOLD_L=(255, 230, 160)),
+    "cyan":    dict(PINK=(0, 214, 255), PINK_L=(150, 238, 255), PINK_D=(0, 112, 160),
+                    BG=(3, 8, 16), GLOW1=(0, 190, 255), GLOW2=(120, 90, 255),
+                    GOLD=(255, 196, 80), GOLD_L=(255, 218, 140)),
+    "emerald": dict(PINK=(36, 226, 140), PINK_L=(160, 248, 205), PINK_D=(10, 128, 76),
+                    BG=(3, 10, 8), GLOW1=(30, 220, 140), GLOW2=(40, 160, 220),
+                    GOLD=(255, 206, 84), GOLD_L=(255, 226, 150)),
+    "violet":  dict(PINK=(156, 112, 255), PINK_L=(208, 188, 255), PINK_D=(86, 50, 180),
+                    BG=(7, 5, 16), GLOW1=(140, 90, 255), GLOW2=(255, 102, 196),
+                    GOLD=(255, 200, 90), GOLD_L=(255, 222, 150)),
+    "amber":   dict(PINK=(255, 176, 32), PINK_L=(255, 216, 140), PINK_D=(170, 100, 0),
+                    BG=(10, 8, 4), GLOW1=(255, 160, 20), GLOW2=(255, 90, 60),
+                    GOLD=(120, 220, 255), GOLD_L=(180, 236, 255)),
+}
+THEME = "imt"
+
+
+def apply_theme(name):
+    """Da chiamare UNA volta, prima di disegnare qualsiasi cosa."""
+    global THEME
+    t = THEMES.get(name or "imt", THEMES["imt"]); THEME = name if name in THEMES else "imt"
+    g = globals()
+    for k, v in t.items():
+        g[k] = v
 
 # ---------------- font ----------------
 INTER = "/usr/share/fonts/opentype/inter/"
@@ -66,8 +104,8 @@ def background(W, H):
         d = np.sqrt((xx - cx) ** 2 + (yy - cy) ** 2) / R
         g = np.clip(1 - d / 0.65, 0, 1) ** 1.6 * a
         return g[..., None] * (np.array(col, np.float32) - bg)
-    bg += glow(W * 0.08, H * 0.06, W * 1.05, PINK, 0.22)
-    bg += glow(W * 0.95, H * 0.95, W * 1.1, (170, 180, 230), 0.10)
+    bg += glow(W * 0.08, H * 0.06, W * 1.05, GLOW1, GLOW1_A)
+    bg += glow(W * 0.95, H * 0.95, W * 1.1, GLOW2, GLOW2_A)
     # leggero dithering contro il banding
     bg += np.random.default_rng(3).normal(0, 0.6, bg.shape)
     return Image.fromarray(np.clip(bg, 0, 255).astype(np.uint8)).convert("RGBA")
@@ -156,7 +194,7 @@ def sphere(r, kind="pink"):
     sh = Image.new("L", (size, size), 0)
     ImageDraw.Draw(sh).ellipse((pad, pad + r * 0.30, pad + 2 * r, pad + 2 * r + r * 0.30), fill=255)
     sh = sh.filter(ImageFilter.GaussianBlur(max(2, r * 0.22))).point(lambda v: int(v * 0.5))
-    shc = (120, 20, 80) if kind == "pink" else (0, 0, 0)
+    shc = tuple(int(c * 0.7) for c in PINK_D) if kind == "pink" else (0, 0, 0)
     out.paste(Image.new("RGBA", (size, size), shc + (255,)), (0, 0), sh)
     yy, xx = np.mgrid[0:2 * R, 0:2 * R].astype(np.float32)
     d = np.sqrt((xx - 0.32 * 2 * R) ** 2 + (yy - 0.28 * 2 * R) ** 2) / (2 * R * 0.78)
@@ -220,7 +258,7 @@ def logo(size):
     union = ImageChops.lighter(pinkm, whitem)
     yy, xx = np.mgrid[0:Hl, 0:Wl].astype(np.float32)
     tdiag = (xx / Wl * 0.55 + yy / Hl * 0.45)
-    prgb = lerp3([(0, PINK_L), (0.45, PINK), (1.0, PINK_D)], (tdiag - 0.05) / 0.9)
+    prgb = lerp3([(0, LOGO_PINK_L), (0.45, LOGO_PINK), (1.0, LOGO_PINK_D)], (tdiag - 0.05) / 0.9)
     tw = ((xx - 212 * k) / (52 * k) * 0.25 + (yy - 152 * k) / (294 * k) * 0.75)
     wrgb = lerp3([(0, WHITE), (0.45, (243, 246, 250)), (1.0, SILVER_M)], tw)
     pm = np.asarray(pinkm, np.float32)[..., None] / 255
@@ -246,7 +284,7 @@ def logo(size):
     # alone rosa sfocato dietro l'anello
     halo = Image.new("L", canvas.size, 0); halo.paste(ring, (pad, pad))
     halo = halo.filter(ImageFilter.GaussianBlur(30 * k)).point(lambda v: int(v * 0.55))
-    canvas.paste(Image.new("RGBA", canvas.size, PINK + (255,)), (0, 0), halo)
+    canvas.paste(Image.new("RGBA", canvas.size, LOGO_PINK + (255,)), (0, 0), halo)
     canvas.alpha_composite(shape, (pad, pad))
     out = canvas.resize((canvas.width // ss, canvas.height // ss), Image.LANCZOS)
     return out, pad // ss

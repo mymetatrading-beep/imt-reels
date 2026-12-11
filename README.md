@@ -20,7 +20,7 @@ Reel di IMT
 ## Stile v3 Liquid Glass (default dal 28/11/2026)
 - Deciso da Glauco il 28/11/2026: Reel/Shorts, caroselli e storie usano lo stile IMT Liquid Glass con i colori e il logo ORIGINALI di IMT. Default `"version": 3` in `make_reel.py` e `make_static.py`; `"version": 2` = stile v2 (Poppins, bordi magenta), `"version": 1` = vecchio Reel da 16,5 s. Formati, durate, campi delle spec e musica invariati.
 - Codice: `scripts/imt_glass.py` (palette, font, fondo con bagliori, lastre di vetro, sfere, pillole, logo vettoriale, candele cilindriche), `scripts/reel_v3.py` (scene dei Reel), `scripts/static_v3.py` (caroselli e storie).
-- Colori: rosa #FF66C4 (chiaro #FFB8E2, scuro #A8287A), bianco #FFFFFF / argento #E4EAF2 > #8C96A6, fondo #05070D, testo secondario #9AA6B8, oro #FFC24B solo per POC e livelli chiave (linea del livello e pillola dell'etichetta prima dell'impatto). Niente azzurro, arancione, verde o rosso.
+- Colori: rosa #FF66C4 (chiaro #FFB8E2, scuro #A8287A), bianco #FFFFFF / argento #E4EAF2 > #8C96A6, fondo #05070D, testo secondario #9AA6B8, oro #FFC24B solo per POC e livelli chiave (linea del livello e pillola dell'etichetta prima dell'impatto). Niente azzurro, arancione, verde o rosso (SUPERATO dal 11/12/2026 per i contenuti automatici: vedi "Formati e COLORI che ruotano").
 - Fondo: bagliore rosa rgba(255,102,196,0.22) in alto a sinistra, freddo rgba(170,180,230,0.10) in basso a destra.
 - Lastre di vetro: bianco ~6%, angoli 22-30 px, filo di luce sul bordo alto, riflesso diagonale, ombra morbida. Pillole per etichette (rosa = buy/accento, argento = sell/neutro, oro = livello chiave). Numeri e lettere in sfere rosa con riflesso in alto a sinistra.
 - Candele: rialziste bianco-argento, ribassiste rosa, angoli arrotondati e gradiente laterale chiaro > pieno > scuro (effetto cilindro). Bolle opzionali nel grafico: `"bubbles": [{"candle": 8, "y": 61, "r": 26, "buy": true}]` (sfera rosa = buy, argento = sell).
@@ -103,6 +103,18 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Chiusura: invito a condividere o salvare ("Send this to a trader who…", "Save this for your next session") invece del solo "Follow".
 - Storia "nuovo Reel": alle 16:00, rilancia il Reel con la voce delle 15:30 (non più il Reel delle 08:00).
 - Storico dei numeri: foglio Google "IMT – Storico social e progetti" (https://docs.google.com/spreadsheets/d/1Kh9fHCnFJDXvfUr7osbVOD0U6zBmGG36BJs9S2xima8/edit). Alla verifica del martedì si aggiungono i reel della settimana nel foglio "Reel Instagram" e una riga nei fogli settimanali (Instagram, YouTube, Telegram). Il foglio è in locale italiano: nelle formule si usa il punto e virgola.
+
+## Formati e COLORI che ruotano (dal 11/12/2026, deciso da Glauco; ha la precedenza sulle regole di colore del v3)
+- Motivo: Shorts monotoni (stesso schema, stessi colori) -> visualizzazioni basse anche con buona fidelizzazione. Glauco vuole soprattutto un gioco di colori diverso.
+- `python3 scripts/pick_style.py AAAA-MM-GG` -> `{"layout","theme","music","guide"}` per il Reel automatico (con voce) di quel giorno. Cicli 5 formati x 6 colori x 3 musiche: mai lo stesso formato o colore due giorni di fila, stessa combinazione solo dopo 30 giorni. Mettere `"layout"`, `"theme"`, `"music"` nella spec.
+- Temi colore (`imt_glass.THEMES`, campo `"theme"` nelle spec di `make_voice_reel.py`, `make_reel.py` e `make_static.py`): `imt` (rosa originale), `ember` (nero + rosso-arancio, stile Black Friday TradingView), `cyan`, `emerald`, `violet`, `amber`. Il tema cambia accento (candele ribassiste, parole chiave, pillole, sfere), fondo, bagliori e colore dei livelli chiave. Logo IMT e puntino dell'header restano SEMPRE rosa/bianco originali. Per i caroselli usare il tema del giorno di `pick_style.py`.
+- Formati (campi di `make_voice_reel.py`):
+  - `fix` ERRORE -> CORREZIONE: `"stamps"` WRONG (silver) e poi RIGHT (pink), timbro grande che dopo ~1 s si rimpicciolisce nell'angolo del grafico.
+  - `quiz` "Long or short here?": `"quiz": {"seg","reveal","options","answer"}`, conto alla rovescia 3-2-1 tra le due scelte, poi risposta evidenziata e l'altra barrata (lasciare `"keywords"` vuoto nelle frasi del quiz).
+  - `trade` trade reale commentato: livelli ENTRY/STOP/TARGET + `"pnl": {"seg","until","from","to","unit"}` contatore in alto a destra.
+  - `myth` MITO vs REALTA': `"myth": {"myth": [seg, testo], "reality": [seg, testo]}` (testi max ~22 caratteri; keywords vuote).
+  - `list` classifica "3 segnali, il terzo alla fine": `"list": [[seg, testo] x3]` (testi max ~20 caratteri; keywords vuote).
+- Primo esempio: `specs/2026-12-12-1530-stop-liquidity.json` (fix + ember). Anteprime: `PREVIEW=...` come sempre.
 
 ## Recupero reach Instagram dal 11/12/2026 (ha la precedenza sul "Nuovo piano dal 09/12/2026")
 - Analisi Metricool 11/12: views medie per Reel Instagram 65 (17-30/11) > 35 (1-7/12) > ~13 (8-10/12); YouTube invece +60% (1-7/12 contro settimana prima). Il calo e' di tutto l'account Instagram dal 03/12. Reel automatici: 75-90% scorre via nei primi 3 s, 2-3 s di visione; Reel face: 40-55% e 5-28 s. Condivisioni e salvataggi quasi a zero su 80 Reel. Causa probabile: troppi Reel automatici quasi identici (stesso schema, stessa chiusura della caption, stessi hashtag).

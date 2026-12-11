@@ -238,6 +238,8 @@ def main():
     rend = render
     if spec.get("version", 3) >= 3:
         sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+        import imt_glass
+        imt_glass.apply_theme(spec.get("theme", "imt"))   # gioco di colori (dal 11/12/2026)
         import static_v3
         rend = static_v3.render
     for i, s in enumerate(spec["slides"]):

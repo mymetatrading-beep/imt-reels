@@ -15,6 +15,10 @@ SPEC = json.load(open(sys.argv[1]))
 VER = SPEC.get("version", 3)
 V2 = VER >= 2
 V3 = VER >= 3
+if V3:   # gioco di colori (dal 11/12/2026): "theme" nella spec, vedi imt_glass.THEMES
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import imt_glass as _G
+    _G.apply_theme(SPEC.get("theme", "imt"))
 OUT = sys.argv[2] if len(sys.argv) > 2 else "reel.mp4"
 WORK = os.path.dirname(os.path.abspath(OUT))
 FD = "/usr/share/fonts/truetype/google-fonts/"

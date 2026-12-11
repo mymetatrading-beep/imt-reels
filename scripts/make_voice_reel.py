@@ -24,6 +24,14 @@ Grafico: "instrument", "yrange", "ohlc", "pre" (candele gia' visibili al fotogra
   "markers": [{"candle","y","label","kind","seg","at","until","side"}] pillole con punto,
   "bubbles": [{"candle","y","r","buy","seg","at"}],
   "hit": {"seg","at"} lampo + vibrazione + colpo musicale.
+Varieta' (dal 11/12/2026, tutti opzionali):
+  "theme": "imt"|"ember"|"cyan"|"emerald"|"violet"|"amber" (gioco di colori, vedi imt_glass.THEMES)
+  "layout": "fix"|"quiz"|"trade"|"myth"|"list" (solo informativo: il formato lo fanno i campi sotto)
+  "stamps": [{"seg","at","until","text":"WRONG","kind":"silver"|"pink"}] timbro grande inclinato sul grafico (formato fix)
+  "quiz": {"seg": a, "reveal": b, "options": ["LONG","SHORT"], "answer": 1} due scelte + conto alla rovescia, poi risposta
+  "pnl": {"seg": a, "until": b, "from": 0, "to": 2.0, "unit": "R"} contatore del risultato del trade (formato trade)
+  "myth": {"myth": [seg, "testo"], "reality": [seg, "testo"]} scheda MITO barrato -> REALTA' (formato myth)
+  "list": [[seg, "testo"], ...] voci numerate 1/3, 2/3, 3/3 (formato list)
 Unita' "seg" = indice della frase; "at" = frazione della frase (0-1).
 """
 import json, os, subprocess, sys, wave
@@ -37,6 +45,7 @@ import music_v2
 
 SPEC_P, OUT = sys.argv[1], sys.argv[2]
 SPEC = json.load(open(SPEC_P))
+G.apply_theme(SPEC.get("theme", "imt"))
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WORK = os.path.dirname(os.path.abspath(OUT))
 W, H, FPS, SR = 1080, 1920, 30, 44100
@@ -347,12 +356,123 @@ def outro(img, t):
     d.text((W / 2, 1760), "Educational content. Not financial advice.", font=G.font(32, "medium"), fill=G.GREY, anchor="mm")
 
 
+# ---------------- formati vari (dal 11/12/2026) ----------------
+@lru_cache(maxsize=16)
+def stamp_img(txt, kind):
+    f = G.font(150, "black")
+    tw = ImageDraw.Draw(Image.new("RGBA", (4, 4))).textlength(txt, font=f)
+    w, h = int(tw + 140), 230
+    im = Image.new("RGBA", (w + 120, h + 120), (0, 0, 0, 0))
+    G.pill(im, (60, 60, 60 + w, 60 + h), kind)
+    d = ImageDraw.Draw(im)
+    d.rounded_rectangle((72, 72, 48 + w, 48 + h), radius=(h - 24) // 2, outline=G.WHITE if kind == "pink" else G.SILVER_D, width=5)
+    d.text((60 + w / 2, 60 + h / 2 + 4), txt, font=f, fill=G.WHITE, anchor="mm")
+    return im.rotate(-7, resample=Image.BICUBIC, expand=True)
+
+
+def stamps(img, t):
+    for st in SPEC.get("stamps", []):
+        dt = active(st, t)
+        if dt is None: continue
+        im = stamp_img(st["text"], st.get("kind", "pink"))
+        k = 1.6 - 0.6 * ease_out(dt / 0.22)          # entra grande e "batte" sul grafico
+        m = ease_out((dt - 1.1) / 0.4)               # dopo ~1 s si rimpicciolisce nell'angolo: il grafico resta libero
+        cx_ = lerp(W / 2, BOX[2] - 150, m); cy_ = lerp((BOX[1] + BOX[3]) / 2, BOX[1] + 70, m)
+        G.paste(img, im, (cx_ - im.width / 2, cy_ - im.height / 2), k * lerp(1, 0.42, m), clamp(dt / 0.12))
+
+
+def quiz(img, t):
+    q = SPEC.get("quiz")
+    if not q: return
+    t0, tr = T(q["seg"]), T(q["reveal"])
+    if not (t0 - 0.05 <= t < T_OUTRO): return
+    opts = q.get("options", ["LONG", "SHORT"]); ans = q.get("answer", 0)
+    k = ease_back((t - t0 + 0.05) / 0.35)
+    for j, o in enumerate(opts):
+        x = W / 2 + (-215 if j == 0 else 215)
+        if t < tr:
+            pulse = 1 + 0.04 * np.sin((t - t0) * 9 + j * np.pi)
+            put_pill(img, x, 535, o, "glass", "center", scale=k * pulse, size=58)
+        else:
+            kr = ease_back((t - tr) / 0.35)
+            if j == ans:
+                put_pill(img, x, 535, o, "pink", "center", scale=1 + 0.12 * (1 - clamp((t - tr) / 0.5)) * kr, size=58)
+            else:
+                put_pill(img, x, 535, o, "silver", "center", op=0.45, size=58)
+                d = ImageDraw.Draw(img)
+                d.line((x - 120, 535, x + 120, 535), fill=G.WHITE, width=6)
+    if t < tr:   # conto alla rovescia tra le due scelte
+        left = tr - t; n = int(np.ceil(min(left, 3)))
+        if left <= 3 and n > 0:
+            G.paste_sphere(img, int(W / 2), 535, 46, "pink", scale=ease_back(1 - (left - (n - 1))))
+            ImageDraw.Draw(img).text((W / 2, 537), str(n), font=G.font(56, "black"), fill=G.WHITE, anchor="mm")
+        else:
+            ImageDraw.Draw(img).text((W / 2, 537), "OR", font=G.font(40, "black"), fill=G.GREY, anchor="mm")
+
+
+def pnl(img, t):
+    p = SPEC.get("pnl")
+    if not p: return
+    t0 = T(p["seg"]); t1 = T(p.get("until", p["seg"]), 1.0)
+    if t < t0 - 0.05 or t >= T_OUTRO: return
+    k = ease_out((t - t0) / max(t1 - t0, 0.3))
+    v = lerp(p.get("from", 0.0), p["to"], k)
+    u = p.get("unit", "R")
+    txt = (f"{v:+.1f}{u}" if u == "R" else f"{v:+.0f}{u}")
+    put_pill(img, BOX[2] - 30, BOX[1] + 46, "P&L  " + txt, "pink" if v >= 0 else "silver", "right",
+             scale=ease_back((t - t0 + 0.05) / 0.35), size=40)
+
+
+def myth(img, t):
+    m = SPEC.get("myth")
+    if not m: return
+    (s1, t1txt), (s2, t2txt) = m["myth"], m["reality"]
+    if t < T(s1) - 0.05 or t >= T_OUTRO: return
+    im = Image.new("RGBA", (W, 300), (0, 0, 0, 0))
+    G.paste_glass(im, (60, 30, W - 60, 270), 30, tint=G.BG, tint_a=0.8)
+    d = ImageDraw.Draw(im)
+    f = G.font(44, "extrabold")
+    real = t >= T(s2) - 0.05
+    G.pill(im, (100, 62, 290, 118), "silver")
+    d.text((195, 91), "MYTH", font=G.font(32, "black"), fill=G.WHITE, anchor="mm")
+    d.text((320, 91), t1txt, font=f, fill=G.GREY if real else G.WHITE, anchor="lm")
+    if real:
+        ks = ease_out((t - T(s2) + 0.05) / 0.3)
+        tw = d.textlength(t1txt, font=f)
+        d.line((316, 93, 316 + (tw + 8) * ks, 93), fill=G.PINK, width=7)
+        G.pill(im, (100, 168, 330, 224), "pink")
+        d.text((215, 197), "REALITY", font=G.font(32, "black"), fill=G.WHITE, anchor="mm")
+        d.text((360, 197), t2txt, font=f, fill=G.WHITE, anchor="lm")
+    G.paste(img, im, (0, BOX[1] - 20), ease_back((t - T(s1) + 0.05) / 0.35))
+
+
+def list_items(img, t):
+    L = SPEC.get("list")
+    if not L or t >= T_OUTRO: return
+    cur = None
+    for j, (seg, txt) in enumerate(L):
+        if t >= T(seg) - 0.05: cur = j
+    if cur is None: return
+    seg, txt = L[cur]
+    k = ease_back((t - T(seg) + 0.05) / 0.35)
+    put_pill(img, BOX[2] - 30, BOX[1] + 46, f"{cur + 1} / {len(L)}", "glass", "right", size=36)
+    G.paste_sphere(img, 120, 535, 50, "pink", scale=k)
+    d = ImageDraw.Draw(img)
+    d.text((120, 538), str(cur + 1), font=G.font(60, "black"), fill=G.WHITE, anchor="mm")
+    put_pill(img, 192, 535, txt, "glass", "left", scale=k, size=46)
+
+
 def frame(t):
     img = BG_IMG.copy()
     G.paste_header(img, W, 60, opacity=clamp((t - 1.0) / 0.5))
     chart(img, t)
+    stamps(img, t)
     img.alpha_composite(hook_img(), (0, 190))
     keyword(img, t)
+    quiz(img, t)
+    myth(img, t)
+    pnl(img, t)
+    list_items(img, t)
     rule(img, t)
     d = ImageDraw.Draw(img)
     for i, txt in enumerate(CAP):
