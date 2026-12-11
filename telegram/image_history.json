@@ -20,5 +20,15 @@
    "oro-rendimenti",
    "tema-cpi"
   ]
+ },
+ {
+  "date": "2026-12-11",
+  "count": 4,
+  "types": [
+   "barre-seduta",
+   "oro-dollaro",
+   "sweep",
+   "disciplina"
+  ]
  }
 ]
