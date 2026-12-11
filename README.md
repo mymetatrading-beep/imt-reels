@@ -114,7 +114,8 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
   - `trade` trade reale commentato: livelli ENTRY/STOP/TARGET + `"pnl": {"seg","until","from","to","unit"}` contatore in alto a destra.
   - `myth` MITO vs REALTA': `"myth": {"myth": [seg, testo], "reality": [seg, testo]}` (testi max ~22 caratteri; keywords vuote).
   - `list` classifica "3 segnali, il terzo alla fine": `"list": [[seg, testo] x3]` (testi max ~20 caratteri; keywords vuote).
-- Primo esempio: `specs/2026-12-12-1530-stop-liquidity.json` (fix + ember). Anteprime: `PREVIEW=...` come sempre.
+- GRAFICO REALISTICO (default in `make_voice_reel.py`, chiesto da Glauco l'11/12): ~22 candele di storia gia' visibili a sinistra, candele piatte con stoppini sottili, griglia, volumi in basso, linea e etichetta dell'ultimo prezzo, CVD/delta anche sulla storia. Mettere SEMPRE nel "chart" il campo `"axis": {"value": v, "price": p, "per_unit": k}` (v = valore della scala della spec di un livello noto, p = il suo prezzo vero, k = punti per unita') cosi' sull'asse compaiono prezzi veri coerenti con le etichette dei livelli. `"history": 0` / `"volume": false` / `"realistic": false` per tornare indietro.
+- Primo esempio: `specs/2026-12-12-1530-stop-liquidity.json` (fix + ember + grafico realistico). Anteprime: `PREVIEW=...` come sempre.
 
 ## Recupero reach Instagram dal 11/12/2026 (ha la precedenza sul "Nuovo piano dal 09/12/2026")
 - Analisi Metricool 11/12: views medie per Reel Instagram 65 (17-30/11) > 35 (1-7/12) > ~13 (8-10/12); YouTube invece +60% (1-7/12 contro settimana prima). Il calo e' di tutto l'account Instagram dal 03/12. Reel automatici: 75-90% scorre via nei primi 3 s, 2-3 s di visione; Reel face: 40-55% e 5-28 s. Condivisioni e salvataggi quasi a zero su 80 Reel. Causa probabile: troppi Reel automatici quasi identici (stesso schema, stessa chiusura della caption, stessi hashtag).

@@ -24,6 +24,12 @@ Grafico: "instrument", "yrange", "ohlc", "pre" (candele gia' visibili al fotogra
   "markers": [{"candle","y","label","kind","seg","at","until","side"}] pillole con punto,
   "bubbles": [{"candle","y","r","buy","seg","at"}],
   "hit": {"seg","at"} lampo + vibrazione + colpo musicale.
+Grafico realistico (dal 11/12/2026, default): "history": 26 candele di storia gia' visibili a sinistra
+  (random walk coerente che finisce sull'apertura della prima candela; 0 = niente), griglia di prezzo,
+  istogramma dei volumi in basso ("volume": false per toglierlo), candele piatte con stoppini sottili
+  come su una piattaforma vera, etichetta dell'ultimo prezzo. "axis": {"value": v, "price": p, "per_unit": k}
+  aggiunge i prezzi veri sull'asse destro (v = valore della scala della spec che corrisponde al prezzo p,
+  k = punti di prezzo per unita'). "realistic": false = vecchie candele cilindriche.
 Varieta' (dal 11/12/2026, tutti opzionali):
   "theme": "imt"|"ember"|"cyan"|"emerald"|"violet"|"amber" (gioco di colori, vedi imt_glass.THEMES)
   "layout": "fix"|"quiz"|"trade"|"myth"|"list" (solo informativo: il formato lo fanno i campi sotto)
@@ -106,12 +112,45 @@ HAS_LOW = "delta" in C or C.get("cvd")
 BOX = (40, 600, W - 40, 1400 if HAS_LOW else 1560)
 LOWBOX = (40, 1420, W - 40, 1600)
 PROF = C.get("profile")
-CX0 = 330 if PROF else 80
-CX1 = 880
-GY0, GY1 = BOX[1] + 90, BOX[3] - 40
+REAL = C.get("realistic", True)
+VOL = REAL and C.get("volume", True)
+CX0 = 330 if PROF else 70
+CX1 = 900 if REAL else 880
+GY0, GY1 = BOX[1] + 90, BOX[3] - (125 if VOL else 40)
+VY0, VY1 = BOX[3] - 105, BOX[3] - 28          # fascia dei volumi
 def py(v): return GY1 - (v - YMIN) / (YMAX - YMIN) * (GY1 - GY0)
-CW = (CX1 - CX0) / NC
-def cx(i): return CX0 + (i + 0.5) * CW
+
+
+def make_history():
+    """Candele di storia (gia' chiuse) che finiscono sull'apertura della prima candela della spec."""
+    n = int(C.get("history", 22 if REAL else 0))
+    if n <= 0: return []
+    rng = np.random.default_rng(sum(map(ord, os.path.basename(SPEC_P))))
+    rngs = [h - l for o, h, l, c in OHLC]
+    ar = float(np.median(rngs)) or (YMAX - YMIN) / 20
+    lo, hi = YMIN + (YMAX - YMIN) * 0.12, YMAX - (YMAX - YMIN) * 0.12
+    out = []; c = OHLC[0][0]
+    for _ in range(n):                       # all'indietro nel tempo
+        o = c - rng.normal(0, ar * 0.55)
+        if o < lo: o = lo + abs(rng.normal(0, ar * 0.3))
+        if o > hi: o = hi - abs(rng.normal(0, ar * 0.3))
+        top, bot = max(o, c), min(o, c)
+        h_ = top + abs(rng.normal(0, ar * 0.28)); l_ = bot - abs(rng.normal(0, ar * 0.28))
+        out.append([o, min(h_, YMAX), max(l_, YMIN), c]); c = o
+    return out[::-1]
+
+
+HIST = make_history(); NH = len(HIST)
+CW = (CX1 - CX0) / (NC + NH)
+def cx(i): return CX0 + (i + NH + 0.5) * CW
+_vr = np.random.default_rng(7)
+VOLS = [(h - l) * _vr.uniform(0.6, 1.4) + abs(c - o) * 0.8 for o, h, l, c in HIST + OHLC]
+VMAX = max(VOLS) if VOLS else 1
+if "delta" in C and NH:   # delta della storia coerente con il colore delle candele
+    _sc = float(np.median(np.abs(C["delta"]))) or 1.0
+    HDELTA = np.array([(1 if c >= o else -1) * _sc * _vr.uniform(0.3, 1.1) for o, h, l, c in HIST])
+else:
+    HDELTA = np.zeros(NH)
 
 # tempi di comparsa delle candele
 PRE = C.get("pre", 4)
@@ -132,6 +171,13 @@ def candle_state(i, t):
     return o, max(o, cc) + (h - max(o, cc)) * k, min(o, cc) + (l - min(o, cc)) * k, cc
 
 
+AXIS = C.get("axis")
+def AXIS_TXT(v):
+    p = AXIS["price"] + (v - AXIS["value"]) * AXIS.get("per_unit", 1)
+    dec = AXIS.get("decimals", 0)
+    return f"{p:,.{dec}f}"
+
+
 # ---------------- elementi statici (cache) ----------------
 def make_bg():
     img = G.background(W, H).convert("RGBA")
@@ -140,6 +186,20 @@ def make_bg():
     G.paste_glass(img, (40, 1640, W - 40, 1860), 30, fill_a=0.04)
     d = ImageDraw.Draw(img)
     d.text((BOX[0] + 34, BOX[1] + 26), C.get("instrument", ""), font=G.mono(30), fill=G.GREY)
+    if REAL:   # griglia di prezzo e di tempo, molto tenue
+        ov = Image.new("RGBA", (W, H), (0, 0, 0, 0)); g = ImageDraw.Draw(ov)
+        for k in range(1, 6):
+            y = GY0 + (GY1 - GY0) * k / 6
+            g.line((BOX[0] + 20, y, CX1 + 4, y), fill=(255, 255, 255, 14), width=1)
+            if AXIS:
+                v = YMAX - (YMAX - YMIN) * k / 6
+                g.text((CX1 + 14, y), AXIS_TXT(v), font=G.mono(22, False), fill=G.GREY + (170,), anchor="lm")
+        for k in range(1, 6):
+            x = CX0 + (CX1 - CX0) * k / 6
+            g.line((x, GY0 - 20, x, (VY1 if VOL else GY1) + 6), fill=(255, 255, 255, 10), width=1)
+        if VOL:
+            g.line((BOX[0] + 20, VY1 + 1, CX1 + 4, VY1 + 1), fill=(255, 255, 255, 22), width=1)
+        img.alpha_composite(ov)
     return img
 
 
@@ -255,13 +315,46 @@ def chart(img, t):
             pts.append((cx(i), py(v)))
         if len(pts) > 1: d.line(pts, fill=G.PINK_L, width=5, joint="curve")
     # candele
-    for i in range(NC):
-        st = candle_state(i, t)
-        if st is None: break
-        o, h, l, c = st; bull = c >= o; x = cx(i)
-        G.wick(d, x, py(h), py(l), bull, 4)
-        y0, y1 = sorted((py(o), py(c)))
-        G.candle_body(img, x - CW * 0.36, y0, x + CW * 0.36, max(y1, y0 + 4), bull)
+    if REAL:
+        d = ImageDraw.Draw(img)
+        last = None
+        for i in range(-NH, NC):
+            st = tuple(HIST[i + NH]) if i < 0 else candle_state(i, t)
+            if st is None: break
+            o, h, l, c = st; bull = c >= o; x = cx(i); last = (c, bull)
+            col = (236, 240, 246) if bull else G.PINK
+            if i < 0: col = tuple(int(v * 0.82 + 8) for v in col)      # storia un filo piu' spenta
+            d.line((x, py(h), x, py(l)), fill=col, width=2)
+            y0, y1 = sorted((py(o), py(c)))
+            bw = max(3, CW * 0.34)
+            d.rectangle((x - bw, y0, x + bw, max(y1, y0 + 2)), fill=col)
+            if VOL:
+                k = 1.0 if i < 0 else ease_out((t - RT[i]) / CDUR)
+                vh = VOLS[i + NH] / VMAX * (VY1 - VY0) * k
+                vc = (150, 158, 172, 120) if bull else G.PINK_D + (150,)
+                ov = Image.new("RGBA", (int(bw * 2) + 2, max(1, int(vh))), vc)
+                img.alpha_composite(ov, (int(x - bw), int(VY1 - vh)))
+                d = ImageDraw.Draw(img)
+        if last:                                   # etichetta dell'ultimo prezzo, come sulle piattaforme
+            c, bull = last; y = py(c)
+            dashed(d, CX0, CX1 + 6, y, (120, 128, 142), 1, 4, 6)
+            tag = AXIS_TXT(c) if AXIS else ""
+            for lv in C.get("levels", []):       # niente etichetta se c'e' gia' la pillola di un livello li' vicino
+                if active(lv, t) is not None and abs(py(lv["value"]) - y) < 40: tag = ""
+            if tag:
+                f = G.mono(24)
+                tw = d.textlength(tag, font=f)
+                d.rectangle((CX1 + 6, y - 30, BOX[2] - 4, y + 30), fill=(16, 16, 20))   # copre le etichette dell'asse dietro
+                d.rounded_rectangle((CX1 + 8, y - 17, CX1 + 20 + tw, y + 17), radius=6, fill=(236, 240, 246) if bull else G.PINK)
+                d.text((CX1 + 14, y), tag, font=f, fill=G.BG, anchor="lm")
+    else:
+        for i in range(NC):
+            st = candle_state(i, t)
+            if st is None: break
+            o, h, l, c = st; bull = c >= o; x = cx(i)
+            G.wick(d, x, py(h), py(l), bull, 4)
+            y0, y1 = sorted((py(o), py(c)))
+            G.candle_body(img, x - CW * 0.36, y0, x + CW * 0.36, max(y1, y0 + 4), bull)
     # bolle
     for b in C.get("bubbles", []):
         dt = active(b, t)
@@ -287,18 +380,24 @@ def chart(img, t):
         mid = (LOWBOX[1] + LOWBOX[3]) / 2 + 12
         dl = np.array(C["delta"], float)
         if C.get("cvd"):
-            cv = np.cumsum(dl); lo, hi = cv.min(), cv.max()
+            hd = HDELTA
+            cvh = np.cumsum(np.concatenate([hd, dl])); lo, hi = cvh.min(), cvh.max()
+            cv = cvh[NH:]
             def yv(v): return LOWBOX[3] - 22 - (v - lo) / max(hi - lo, 1e-6) * (LOWBOX[3] - LOWBOX[1] - 70)
-            pts = []
+            pts = [(cx(i), yv(cvh[i + NH])) for i in range(-NH, 0)]
             for i in range(NC):
                 st = candle_state(i, t)
                 if st is None: break
-                k = clamp((t - RT[i]) / CDUR); prev = cv[i - 1] if i else 0
+                k = clamp((t - RT[i]) / CDUR); prev = cvh[i + NH - 1] if i + NH else 0
                 pts.append((cx(i), yv(lerp(prev, cv[i], k))))
             if len(pts) > 1: d.line(pts, fill=G.PINK, width=6, joint="curve")
         else:
-            mx = np.abs(dl).max(); hmax = (LOWBOX[3] - LOWBOX[1]) / 2 - 26
+            mx = max(np.abs(dl).max(), np.abs(HDELTA).max() if NH else 0); hmax = (LOWBOX[3] - LOWBOX[1]) / 2 - 26
             dashed(d, CX0, CX1, mid, (90, 98, 112), 2, 8, 8)
+            for i in range(-NH, 0):
+                v = HDELTA[i + NH] / mx * hmax; x = cx(i)
+                col = tuple(int(c * 0.75) for c in (G.PINK if v >= 0 else G.SILVER_M))
+                d.rounded_rectangle((x - CW * 0.3, min(mid, mid - v), x + CW * 0.3, max(mid, mid - v) + 1), radius=2, fill=col)
             for i in range(NC):
                 st = candle_state(i, t)
                 if st is None: break

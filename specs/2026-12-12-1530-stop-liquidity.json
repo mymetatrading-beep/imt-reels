@@ -288,6 +288,11 @@
   "hit": {
    "seg": 3,
    "at": 0.35
+  },
+  "axis": {
+   "value": 40,
+   "price": 25940,
+   "per_unit": 2.667
   }
  },
  "rule": [
