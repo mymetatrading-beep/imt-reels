@@ -1,0 +1,14 @@
+{
+ "format": "story",
+ "theme": "cyan",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "A drop with no sellers is profit taking.",
+   "explain": "Light delta on a big red candle means nobody was hitting the bid hard. If VWAP holds and buyers lift the offer again, the trend is still alive.",
+   "footer": "Full breakdown in today's 15:30 Reel on our profile."
+  }
+ ]
+}

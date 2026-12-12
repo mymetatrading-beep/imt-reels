@@ -1,0 +1,274 @@
+{
+ "format": "voice",
+ "tts": "2026-12-15-1530-last-exit",
+ "voice": "en-US-AndrewNeural",
+ "hook_type": "statement",
+ "layout": "myth",
+ "theme": "emerald",
+ "music": "dark_trap",
+ "captions": [
+  "The stop is your last exit. Not your only one.",
+  "Watch. I'll show you the exit I took before it.",
+  "DAX short under resistance. Stop twenty points above.",
+  "Right after entry, buyers hit the offer, bar after bar.",
+  "Delta flips hard positive. The reason for my short is gone.",
+  "So I'm out. A small loss, about a third of my risk.",
+  "Two candles later, price runs straight through my stop.",
+  "Exit when the idea dies. Not when the stop gets hit.",
+  "Send this to the friend who stares at a losing trade, hoping."
+ ],
+ "gaps": [
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.4,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "The",
+    "stop",
+    "is",
+    "your"
+   ],
+   "size": 112
+  },
+  {
+   "words": [
+    "LAST",
+    "exit."
+   ],
+   "size": 112,
+   "pink": [
+    0
+   ],
+   "underline": 0
+  }
+ ],
+ "keywords": [],
+ "chart": {
+  "instrument": "FDAX \u00b7 3 MIN \u00b7 CANDLES + DELTA",
+  "yrange": [
+   28,
+   86
+  ],
+  "pre": 7,
+  "reveal": [
+   [
+    2,
+    3
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    2,
+    6
+   ],
+   [
+    2,
+    7
+   ]
+  ],
+  "ohlc": [
+   [
+    38,
+    42,
+    37,
+    41
+   ],
+   [
+    41,
+    45,
+    40,
+    44
+   ],
+   [
+    44,
+    47,
+    43,
+    46.5
+   ],
+   [
+    46.5,
+    50,
+    45,
+    49
+   ],
+   [
+    49,
+    54,
+    48.5,
+    53
+   ],
+   [
+    53,
+    55,
+    51,
+    52
+   ],
+   [
+    52,
+    54.5,
+    49.5,
+    50.5
+   ],
+   [
+    50.5,
+    52,
+    49,
+    51.5
+   ],
+   [
+    51.5,
+    53.5,
+    51,
+    53
+   ],
+   [
+    53,
+    54,
+    52,
+    53.5
+   ],
+   [
+    53.5,
+    56,
+    53,
+    55.5
+   ],
+   [
+    55.5,
+    61,
+    55,
+    60.5
+   ],
+   [
+    60.5,
+    65,
+    60,
+    64
+   ],
+   [
+    64,
+    68,
+    63.5,
+    67
+   ]
+  ],
+  "delta": [
+   400,
+   500,
+   300,
+   450,
+   600,
+   -300,
+   -650,
+   700,
+   900,
+   650,
+   800,
+   1300,
+   1000,
+   700
+  ],
+  "levels": [
+   {
+    "value": 55,
+    "label": "RESISTANCE 26,000",
+    "kind": "gold",
+    "seg": 2,
+    "at": 0.1,
+    "until": 5
+   },
+   {
+    "value": 60,
+    "label": "MY STOP 26,010",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.5
+   },
+   {
+    "value": 53,
+    "label": "EXIT -0.3R",
+    "kind": "pink",
+    "seg": 5,
+    "at": 0.3,
+    "until": 7
+   }
+  ],
+  "markers": [
+   {
+    "candle": 6,
+    "y": 50,
+    "label": "SHORT 25,990",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.3,
+    "until": 5,
+    "side": "down"
+   },
+   {
+    "candle": 11,
+    "y": 61,
+    "label": "STOP RUN",
+    "kind": "silver",
+    "seg": 6,
+    "at": 0.4,
+    "side": "up"
+   }
+  ],
+  "bubbles": [
+   {
+    "candle": 7,
+    "y": 49.5,
+    "r": 16,
+    "buy": true,
+    "seg": 3,
+    "at": 0.3
+   },
+   {
+    "candle": 8,
+    "y": 50.5,
+    "r": 20,
+    "buy": true,
+    "seg": 3,
+    "at": 0.7
+   }
+  ],
+  "hit": {
+   "seg": 4,
+   "at": 0.3
+  },
+  "axis": {
+   "value": 50,
+   "price": 25990,
+   "per_unit": 2.0
+  }
+ },
+ "myth": {
+  "myth": [
+   2,
+   "Let the stop decide"
+  ],
+  "reality": [
+   5,
+   "Exit when it's wrong"
+  ]
+ },
+ "rule": [
+  7,
+  "Exit when the IDEA dies.",
+  "Not when the stop gets hit."
+ ],
+ "outro": {
+  "seg": 8,
+  "big": "SEND",
+  "small": "this to the friend who hopes on losers"
+ }
+}

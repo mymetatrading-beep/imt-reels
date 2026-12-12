@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "emerald",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "DAX short. Right after entry, delta flips hard positive bar after bar. Price is 6 points against you.",
+   "options": [
+    "Wait, the stop is still far",
+    "Exit now with a small loss",
+    "Add to get a better average"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

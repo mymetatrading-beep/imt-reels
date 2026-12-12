@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "cyan",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "Gold trends up above a rising VWAP. One big red candle drops into it, but delta barely moves. What now?",
+   "options": [
+    "Short the breakdown",
+    "Long if VWAP holds",
+    "Exit everything, it's a crash"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

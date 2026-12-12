@@ -1,0 +1,14 @@
+{
+ "format": "story",
+ "theme": "imt",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "Add size, never add risk.",
+   "explain": "Move the first stop to your entry before you add, so the whole position still risks one R. Add only after acceptance above value, never on a losing trade.",
+   "footer": "See the full trade in today's 15:30 Reel on our profile."
+  }
+ ]
+}

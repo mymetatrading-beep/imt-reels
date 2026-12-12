@@ -1,0 +1,14 @@
+{
+ "format": "story",
+ "theme": "emerald",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "The idea is dead. Get out.",
+   "explain": "Your stop is for when you can't react. When order flow kills the reason for the trade, a third of your risk beats waiting for the full loss.",
+   "footer": "Watch it happen in today's 15:30 Reel on our profile."
+  }
+ ]
+}

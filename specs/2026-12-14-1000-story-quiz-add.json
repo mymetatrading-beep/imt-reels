@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "imt",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "RISK QUIZ",
+   "question": "Nasdaq long is working and volume builds above value. You want to add. What happens to the first stop?",
+   "options": [
+    "Leave it where it was",
+    "Move it to your first entry",
+    "Remove it, the trade is working"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}
