@@ -229,18 +229,32 @@ def load_teaser(published):
     return None
 
 
-def youtube(cfg, cid):
-    url = f"https://www.youtube.com/feeds/videos.xml?channel_id={cfg['youtube_channel_id']}"
+def read_feed(channel):
+    """Feed RSS dei video del canale. Se quello del canale risponde errore (503 prolungati),
+    usa il feed della playlist "Caricamenti" (stessi video, stesso formato)."""
+    base = "https://www.youtube.com/feeds/videos.xml?"
+    urls = [base + f"channel_id={channel}", base + f"playlist_id=UU{channel[2:]}"]
+    error = None
     for attempt in range(4):               # il feed YouTube a volte risponde 5xx per qualche secondo
-        try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
-                root = ET.fromstring(r.read())
-            break
-        except urllib.error.HTTPError as e:
-            if e.code < 500 or attempt == 3:
-                raise
-            print(f"Feed YouTube: HTTP {e.code}, nuovo tentativo tra {20 * (attempt + 1)}s")
+        for url in urls:
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
+                    root = ET.fromstring(r.read())
+                if url != urls[0]:
+                    print("Feed del canale non disponibile: uso il feed della playlist Caricamenti.")
+                return root
+            except urllib.error.HTTPError as e:
+                if e.code < 500 and e.code != 404:
+                    raise
+                error = e
+                print(f"Feed YouTube ({url.split('?')[1].split('=')[0]}): HTTP {e.code}")
+        if attempt < 3:
             time.sleep(20 * (attempt + 1))
+    raise error
+
+
+def youtube(cfg, cid):
+    root = read_feed(cfg['youtube_channel_id'])
     entries = []
     for e in root.findall("a:entry", NS):
         g = e.find("media:group", NS)
