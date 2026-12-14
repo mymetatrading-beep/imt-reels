@@ -30,5 +30,13 @@
    "sweep",
    "disciplina"
   ]
+ },
+ {
+  "date": "2026-12-14",
+  "count": 2,
+  "types": [
+   "sp500-range",
+   "bias"
+  ]
  }
 ]
