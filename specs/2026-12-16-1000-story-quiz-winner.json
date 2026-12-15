@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "violet",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "Gold long, up 2R. New high in price, but cumulative delta stays below its last peak. What now?",
+   "options": [
+    "Close everything right now",
+    "Hold until the defended low breaks",
+    "Add more, it's a new high"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

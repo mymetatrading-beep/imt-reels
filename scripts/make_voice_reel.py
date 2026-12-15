@@ -115,7 +115,7 @@ PROF = C.get("profile")
 REAL = C.get("realistic", True)
 VOL = REAL and C.get("volume", True)
 CX0 = 330 if PROF else 70
-CX1 = 900 if REAL else 880
+CX1 = C.get("x1", 900 if REAL else 880)   # "x1" piu' basso = piu' spazio per le etichette a destra
 GY0, GY1 = BOX[1] + 90, BOX[3] - (125 if VOL else 40)
 VY0, VY1 = BOX[3] - 105, BOX[3] - 28          # fascia dei volumi
 def py(v): return GY1 - (v - YMIN) / (YMAX - YMIN) * (GY1 - GY0)

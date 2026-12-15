@@ -1,0 +1,335 @@
+{
+ "format": "voice",
+ "tts": "2026-12-17-1530-second-try",
+ "voice": "en-US-AndrewNeural",
+ "hook_type": "mistake",
+ "layout": "fix",
+ "theme": "amber",
+ "music": "synthwave",
+ "captions": [
+  "You quit right before it works. And you call it discipline.",
+  "At the end, I'll show you when a second try is allowed.",
+  "Nasdaq long at the bottom of value. Good idea, tight stop.",
+  "Price dips, takes the stop, and you close the platform.",
+  "Then one candle closes back inside value, with real buyers behind it.",
+  "So the idea was right. Only the timing was wrong.",
+  "I take it again. Same risk, new stop under the new low.",
+  "Price runs to the middle of value, and pays for both tries.",
+  "Two tries, same risk. Never a third.",
+  "Send this to the friend who gives up after one stop."
+ ],
+ "gaps": [
+  0.3,
+  0.3,
+  0.3,
+  0.35,
+  0.3,
+  0.3,
+  0.3,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "You",
+    "quit",
+    "right"
+   ],
+   "size": 112
+  },
+  {
+   "words": [
+    "before",
+    "it",
+    "WORKS."
+   ],
+   "size": 112,
+   "pink": [
+    2
+   ],
+   "underline": 2
+  }
+ ],
+ "keywords": [
+  [
+   2,
+   "LONG AT VALUE LOW",
+   "silver"
+  ],
+  [
+   3,
+   "STOPPED, SCREEN OFF",
+   "silver"
+  ],
+  [
+   4,
+   "BACK INSIDE VALUE",
+   "pink"
+  ],
+  [
+   5,
+   "RIGHT IDEA, EARLY",
+   "pink"
+  ],
+  [
+   6,
+   "SECOND TRY, SAME 1R",
+   "pink"
+  ],
+  [
+   7,
+   "PAYS FOR BOTH",
+   "pink"
+  ]
+ ],
+ "chart": {
+  "instrument": "NQ · 3 MIN · VOLUME PROFILE",
+  "x1": 790,
+  "history": 14,
+  "yrange": [
+   24,
+   76
+  ],
+  "pre": 8,
+  "reveal": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    3,
+    7
+   ]
+  ],
+  "ohlc": [
+   [
+    66,
+    68,
+    62,
+    63
+   ],
+   [
+    63,
+    64,
+    57,
+    58
+   ],
+   [
+    58,
+    61,
+    56,
+    60
+   ],
+   [
+    60,
+    61,
+    52,
+    53
+   ],
+   [
+    53,
+    55,
+    49,
+    50
+   ],
+   [
+    50,
+    54,
+    49,
+    53
+   ],
+   [
+    53,
+    53.5,
+    45,
+    46
+   ],
+   [
+    46,
+    47,
+    41,
+    42.5
+   ],
+   [
+    42.5,
+    46,
+    41,
+    45
+   ],
+   [
+    45,
+    45.5,
+    38,
+    39
+   ],
+   [
+    39,
+    40,
+    33,
+    35.5
+   ],
+   [
+    35.5,
+    38,
+    33.5,
+    37
+   ],
+   [
+    37,
+    45,
+    36.5,
+    44.5
+   ],
+   [
+    44.5,
+    50,
+    42.5,
+    49.5
+   ],
+   [
+    49.5,
+    55,
+    49,
+    54
+   ],
+   [
+    54,
+    59,
+    53,
+    58
+   ],
+   [
+    58,
+    64,
+    57.5,
+    63
+   ]
+  ],
+  "profile": {
+   "poc": 62,
+   "vah": 73,
+   "val": 40
+  },
+  "levels": [
+   {
+    "value": 40,
+    "label": "VAL 25,900",
+    "kind": "gold",
+    "seg": 2,
+    "at": 0.1,
+    "until": 6
+   },
+   {
+    "value": 35,
+    "label": "STOP 25,890",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.6,
+    "until": 4
+   },
+   {
+    "value": 31,
+    "label": "NEW STOP 25,882",
+    "kind": "silver",
+    "seg": 6,
+    "at": 0.6
+   },
+   {
+    "value": 62,
+    "label": "POC 25,944",
+    "kind": "gold",
+    "seg": 7,
+    "at": 0.1
+   }
+  ],
+  "markers": [
+   {
+    "candle": 8,
+    "y": 42,
+    "label": "LONG 1",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.4,
+    "side": "up",
+    "until": 4
+   },
+   {
+    "candle": 10,
+    "y": 35,
+    "label": "STOPPED",
+    "kind": "silver",
+    "seg": 3,
+    "at": 0.35,
+    "side": "down",
+    "until": 5
+   },
+   {
+    "candle": 13,
+    "y": 42.5,
+    "label": "LONG 2",
+    "kind": "pink",
+    "seg": 6,
+    "at": 0.3,
+    "side": "down"
+   }
+  ],
+  "bubbles": [
+   {
+    "candle": 12,
+    "y": 40,
+    "r": 22,
+    "buy": true,
+    "seg": 4,
+    "at": 0.6
+   }
+  ],
+  "hit": {
+   "seg": 3,
+   "at": 0.35
+  },
+  "axis": {
+   "value": 40,
+   "price": 25900,
+   "per_unit": 2.0
+  }
+ },
+ "stamps": [
+  {
+   "seg": 3,
+   "at": 0.65,
+   "until": 5,
+   "text": "WRONG",
+   "kind": "silver"
+  },
+  {
+   "seg": 6,
+   "at": 0.35,
+   "until": 8,
+   "text": "RIGHT",
+   "kind": "pink"
+  }
+ ],
+ "rule": [
+  8,
+  "Two tries, SAME risk.",
+  "Never a third."
+ ],
+ "outro": {
+  "seg": 9,
+  "big": "SEND",
+  "small": "this to the friend who quits after one stop"
+ }
+}

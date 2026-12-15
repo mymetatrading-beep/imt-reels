@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "amber",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "Nasdaq long at the value area low. You get stopped, then a candle closes back inside value with strong buying.",
+   "options": [
+    "Done for the day",
+    "Go long again with double size",
+    "Go long again, same risk"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

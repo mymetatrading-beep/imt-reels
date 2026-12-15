@@ -1,0 +1,14 @@
+{
+ "format": "story",
+ "theme": "amber",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "C",
+   "answer": "Same idea, same risk.",
+   "explain": "The close back inside value confirms the idea. The stop goes under the new low, so use fewer contracts. If it fails again, stop there: no third try.",
+   "footer": "Watch it happen in today's 15:30 Reel on our profile."
+  }
+ ]
+}
