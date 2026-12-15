@@ -187,6 +187,32 @@ def yt_slot(target, taken):
     return None
 
 
+FACE_GAP = timedelta(minutes=75)     # distanza minima dello Short automatico da quello con la faccia
+
+
+def reserve_face(f, post, target, taken):
+    """Dal 15/12/2026: lo Short con la FACCIA ha la precedenza sull'orario (17-19).
+    Prima di assegnare un posto a un altro Short dello stesso giorno, tiene occupato quello
+    del Reel face (anche se e' ancora in queue/) e manda l'altro almeno FACE_GAP dopo."""
+    if post.get("hook_type") == "face":
+        return target, taken
+    for g in sorted(glob.glob("queue/*.json") + glob.glob("scheduled/*.json") + glob.glob("published/*.json")):
+        q = json.load(open(g))
+        if (os.path.basename(g) == os.path.basename(f) or q.get("hook_type") != "face"
+                or not q.get("youtube_at") or q.get("no_youtube") or q.get("youtube_failed")
+                or datetime.fromisoformat(q["youtube_at"]).date() != target.date()):
+            continue
+        if q.get("buffer_id_youtube"):
+            face = yt_time(q)                 # gia' contato in taken
+        else:
+            face = yt_slot(datetime.fromisoformat(q["youtube_at"]), taken)
+            if face is None:
+                continue
+            taken = taken + [face]
+        target = max(target, face + FACE_GAP)
+    return target, taken
+
+
 def youtube_twin(post):
     """Stesso Reel adattato a YouTube Shorts (titolo + descrizione)."""
     cap = post.get("caption", "")
@@ -258,7 +284,8 @@ def add_youtube(f, post, chans):
         json.dump(post, open(f, "w"), indent=2, ensure_ascii=False)
         print(f"YouTube: domenica, niente Short delle 18 per {f} (solo Instagram)")
         return False
-    slot = yt_slot(target, yt_taken(exclude=f))
+    target, taken = reserve_face(f, post, target, yt_taken(exclude=f))
+    slot = yt_slot(target, taken)
     if slot is None:
         post["no_youtube"] = True
         json.dump(post, open(f, "w"), indent=2, ensure_ascii=False)

@@ -209,6 +209,25 @@ def planned_time(title, published):
     return None
 
 
+def face_day_rule(title, published):
+    """Dal 15/12/2026, nei giorni con un Reel face + un altro Short: su Telegram va l'altro
+    (quello col teaser), a qualunque ora esca. True/False = decide qui; None = regola della fascia."""
+    norm = lambda t: re.sub(r"\s*#shorts\b", "", t, flags=re.I).strip()
+    day, mine, face, other = rome_time(published).date(), None, False, False
+    for path in glob.glob("published/*.json") + glob.glob("scheduled/*.json") + glob.glob("queue/*.json"):
+        try:
+            p = json.load(open(path)); at = p.get("youtube_at")
+            if not at or p.get("no_youtube") or rome_time(at).date() != day:
+                continue
+            is_face = p.get("hook_type") == "face"
+            face, other = face or is_face, other or not is_face
+            if norm(title) == (p.get("caption") or "").strip().split("\n")[0].strip()[:88].rstrip():
+                mine = is_face
+        except Exception as e:
+            print(f"Ignoro {path}: {e}")
+    return (not mine) if (face and other and mine is not None) else None
+
+
 def short_allowed(cfg, published, title=""):
     """Su Telegram va solo lo Short delle 18 (fascia in config "shorts_window").
     Conta l'orario previsto: lo Short delle 17 slittato dopo le 17:45 (limite 24 h) non passa."""
@@ -217,6 +236,9 @@ def short_allowed(cfg, published, title=""):
     win = cfg.get("shorts_window")
     if not win:
         return True
+    rule = face_day_rule(title, published)
+    if rule is not None:
+        return rule
     hm = rome_time(planned_time(title, published) or published).strftime("%H:%M")
     return win[0] <= hm <= win[1]
 
