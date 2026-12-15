@@ -5,7 +5,7 @@ Misura il volume ogni 5 ms, trova le pause e le accorcia lasciando solo TAIL dop
 parola e HEAD prima della successiva. I tagli cadono sui fotogrammi (audio e video restano
 in sincrono) e non toccano mai una zona dove c'e' voce. Sottotitoli e grafiche gia' impressi
 si accorciano insieme al video.
-Uso: python3 scripts/tighten.py IN.mp4 OUT.mp4 [--tail 0.03] [--head 0.02] [--dry]
+Uso: python3 scripts/tighten.py IN.mp4 OUT.mp4 [--tail 0.03] [--head 0.02] [--speed 1.07] [--dry]
 """
 import argparse, subprocess, sys
 import numpy as np
@@ -16,6 +16,7 @@ ap.add_argument("--tail", type=float, default=0.03)   # aria dopo la parola
 ap.add_argument("--head", type=float, default=0.02)   # aria prima della parola
 ap.add_argument("--end", type=float, default=0.15)    # aria dopo l'ultima parola del Reel
 ap.add_argument("--depth", type=float, default=24)   # dB sotto la voce: piu' basso = taglia di piu'
+ap.add_argument("--speed", type=float, default=1.07)  # velocita' finale, tono della voce invariato
 ap.add_argument("--crf", default="19"); ap.add_argument("--dry", action="store_true")
 A = ap.parse_args()
 FPS, SR, HOP = 30, 16000, 80
@@ -45,7 +46,7 @@ for i, (a, b) in enumerate(spans):
 tot = sum(e - s for s, e in keep) / FPS
 cut = [(keep[i][1] / FPS, keep[i + 1][0] / FPS) for i in range(len(keep) - 1)]
 mx = max([db[int(a * SR / HOP):int(b * SR / HOP) + 1].max() for a, b in cut] or [-99])
-print(f"{len(x)/SR:.1f}s -> {tot:.1f}s, {len(cut)} tagli | soglia {thr:.0f}, voce {speech:.0f}, "
+print(f"{len(x)/SR:.1f}s -> {tot:.1f}s (a {A.speed}x: {tot/A.speed:.1f}s), {len(cut)} tagli | soglia {thr:.0f}, voce {speech:.0f}, "
       f"volume massimo nelle parti tolte {mx:.0f} dB")
 if A.dry: sys.exit()
 fc = []
@@ -53,7 +54,8 @@ for j, (s, e) in enumerate(keep):
     a, b = s / FPS, e / FPS
     fc.append(f"[0:v]trim=start_frame={s}:end_frame={e},setpts=PTS-STARTPTS[v{j}];"
               f"[0:a]atrim={a:.5f}:{b:.5f},asetpts=PTS-STARTPTS,afade=t=in:d=0.006,afade=t=out:st={b-a-0.008:.4f}:d=0.008[a{j}]")
-fc.append("".join(f"[v{j}][a{j}]" for j in range(len(keep))) + f"concat=n={len(keep)}:v=1:a=1[v][a]")
+fc.append("".join(f"[v{j}][a{j}]" for j in range(len(keep))) + f"concat=n={len(keep)}:v=1:a=1[cv][ca]")
+fc.append(f"[cv]setpts=PTS/{A.speed},fps={FPS}[v];[ca]atempo={A.speed}[a]")
 subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", A.src, "-filter_complex", ";".join(fc), "-map", "[v]", "-map", "[a]",
                 "-c:v", "libx264", "-crf", A.crf, "-preset", "medium", "-pix_fmt", "yuv420p", "-r", str(FPS),
                 "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", A.out], check=True)
