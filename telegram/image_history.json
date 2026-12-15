@@ -38,5 +38,14 @@
    "sp500-range",
    "bias"
   ]
+ },
+ {
+  "date": "2026-12-15",
+  "count": 3,
+  "types": [
+   "vix-zone",
+   "curva-reale",
+   "agenda"
+  ]
  }
 ]
