@@ -122,7 +122,7 @@ def main():
     if not pv:
         ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-i", src, "-f", "rawvideo", "-pix_fmt", "rgb24",
             "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-filter_complex", "[1]format=yuv420p[o];[0][o]overlay=eof_action=pass[v]",
-            "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-crf", "19", "-preset", "medium", "-pix_fmt", "yuv420p",
+            "-map", "[v]", "-map", "0:a", "-c:v", "libx264", "-crf", os.environ.get("CRF", "19"), "-preset", "medium", "-pix_fmt", "yuv420p",
             "-c:a", "copy", "-movflags", "+faststart", out], stdin=subprocess.PIPE)
     for i in range(round(c["end"] * FPS)):
         ok, f = cap.read()
