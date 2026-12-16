@@ -47,5 +47,13 @@
    "curva-reale",
    "agenda"
   ]
+ },
+ {
+  "date": "2026-12-16",
+  "count": 2,
+  "types": [
+   "dax-nasdaq-base100",
+   "barre-variazioni"
+  ]
  }
 ]
