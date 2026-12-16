@@ -270,12 +270,60 @@ def wants_youtube(post):
     return not tech or post["publish_at"] == min(tech)
 
 
+ALERTS = []                          # Short rifiutati o saltati: il workflow fallisce -> mail GitHub
+YT_RETRY = timedelta(hours=2)        # pausa tra un tentativo e l'altro dopo un rifiuto di Buffer
+
+
+def save(f, post):
+    json.dump(post, open(f, "w"), indent=2, ensure_ascii=False)
+
+
+def skip_youtube(f, post, why):
+    """Rinuncia allo Short (resta su Instagram) e lo segnala."""
+    post["no_youtube"] = True
+    post["youtube_missed"] = True
+    post.pop("youtube_waiting", None)
+    save(f, post)
+    ALERTS.append(f"{os.path.basename(f)}: Short NON uscito su YouTube ({why})")
+
+
+def face_first(f, post, chans):
+    """Dal 17/12/2026: lo Short con la FACCIA entra in Buffer PRIMA dell'altro dello stesso
+    giorno. False = la faccia non ha ancora il posto, l'altro Short aspetta."""
+    if post.get("hook_type") == "face":
+        return True
+    day = datetime.fromisoformat(post.get("youtube_at") or post["publish_at"]).date()
+    ready = True
+    for g in sorted(glob.glob("queue/*.json") + glob.glob("scheduled/*.json") + glob.glob("published/*.json")):
+        q = json.load(open(g))
+        if (q.get("hook_type") != "face" or not q.get("youtube_at") or q.get("no_youtube")
+                or q.get("youtube_failed") or q.get("buffer_id_youtube")
+                or datetime.fromisoformat(q["youtube_at"]).date() != day):
+            continue
+        add_youtube(g, q, chans)
+        if not q.get("buffer_id_youtube") and not q.get("no_youtube"):
+            ready = False
+    return ready
+
+
 def add_youtube(f, post, chans):
     """Carica lo Short gemello; in caso di errore non blocca Instagram."""
     if "youtube" not in chans or post.get("buffer_id_youtube") or not wants_youtube(post):
         return False
     target = datetime.fromisoformat(post.get("youtube_at") or post["publish_at"])
-    soon = datetime.now(timezone.utc).replace(microsecond=0) + timedelta(minutes=5)
+    now = datetime.now(timezone.utc)
+    soon = now.replace(microsecond=0) + timedelta(minutes=5)
+    if post.get("youtube_waiting"):
+        if soon > target + YT_MAX_SHIFT:
+            skip_youtube(f, post, "nessun posto in Buffer in tempo utile")
+            return False
+        if now < datetime.fromisoformat(post.get("youtube_retry_at", "2000-01-01T00:00:00+00:00")):
+            return False
+    if not face_first(f, post, chans):
+        post["youtube_waiting"] = True
+        save(f, post)
+        print(f"YouTube: {f} aspetta che entri prima lo Short con la faccia")
+        return False
     target = max(target, soon.astimezone(target.tzinfo))
     if target.weekday() == 6 and target.hour < 20 and not post.get("youtube_at"):
         # (dal 01/12/2026 la domenica esce 1 solo Short alle 17:00 con youtube_at: quello passa)
@@ -287,22 +335,26 @@ def add_youtube(f, post, chans):
     target, taken = reserve_face(f, post, target, yt_taken(exclude=f))
     slot = yt_slot(target, taken)
     if slot is None:
-        post["no_youtube"] = True
-        json.dump(post, open(f, "w"), indent=2, ensure_ascii=False)
+        skip_youtube(f, post, "nessun posto entro le 24 ore mobili")
         print(f"YouTube: nessun posto entro 24h mobili per {f}, solo Instagram")
         return False
     post["youtube_scheduled_at"] = slot.isoformat()
     try:
         post["buffer_id_youtube"] = push(youtube_twin(post), chans)
+        post.pop("youtube_waiting", None)
+        post.pop("youtube_retry_at", None)
         json.dump(post, open(f, "w"), indent=2, ensure_ascii=False)
         print(f"OK YouTube {f} -> Buffer {post['buffer_id_youtube']} alle {slot.isoformat()}")
         return True
     except Exception as e:
         if "maximum number of posts YouTube allows" in str(e):
-            # YouTube via Buffer: max 2 Short al giorno -> questo Reel resta solo su Instagram
-            post["no_youtube"] = True
-            json.dump(post, open(f, "w"), indent=2, ensure_ascii=False)
-            print(f"YouTube: limite 2/giorno raggiunto, {f} solo su Instagram")
+            # rifiutato per il limite: si riprova ogni YT_RETRY fino a YT_MAX_SHIFT oltre l'orario
+            post["youtube_waiting"] = True
+            post["youtube_retry_at"] = (now.replace(microsecond=0) + YT_RETRY).isoformat()
+            print(f"YouTube: limite Buffer raggiunto per {f}, riprovo piu' tardi")
+            if not post.get("youtube_alerted"):
+                post["youtube_alerted"] = True
+                ALERTS.append(f"{os.path.basename(f)}: Short rifiutato da Buffer (limite), riprovo ogni 2 ore")
         else:
             print(f"ERRORE YouTube {f}: {e}", file=sys.stderr)
         post.pop("youtube_scheduled_at", None)
@@ -310,7 +362,7 @@ def add_youtube(f, post, chans):
         return False
 
 
-def main():
+def run():
     now = datetime.now(timezone.utc)
     os.makedirs("scheduled", exist_ok=True)
 
@@ -325,13 +377,19 @@ def main():
             in_buffer += 1
             add_youtube(f, p, chans)
 
+    # 1b) Short in attesa di un posto il cui Reel e' gia' uscito su Instagram
+    for f in sorted(glob.glob("published/*.json")):
+        p = json.load(open(f))
+        if p.get("youtube_waiting"):
+            add_youtube(f, p, chans)
+
     # 2) riempi i posti liberi con i prossimi post della coda
     todo = sorted(glob.glob("queue/*.json"),
                   key=lambda f: json.load(open(f))["publish_at"])
     free = MAX_IN_BUFFER - in_buffer
     print(f"In Buffer: {in_buffer} | posti liberi: {free} | in coda: {len(todo)}")
     if free <= 0 or not todo:
-        return
+        return 0
     errors = 0
     for f in todo[:free]:
         post = json.load(open(f))
@@ -349,7 +407,14 @@ def main():
         except Exception as e:
             errors += 1
             print(f"ERRORE {f}: {e}", file=sys.stderr)
-    sys.exit(1 if errors else 0)
+    return errors
+
+
+def main():
+    errors = run()
+    for a in ALERTS:
+        print(f"::error title=Short YouTube::{a}")
+    sys.exit(1 if errors or ALERTS else 0)
 
 
 if __name__ == "__main__":

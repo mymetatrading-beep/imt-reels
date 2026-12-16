@@ -8,5 +8,6 @@
   "hook_type": "face",
   "youtube_at": "2026-12-17T17:00:00+01:00",
   "buffer_id": "6b22afdb60070559a15b97e9",
-  "no_youtube": true
+  "no_youtube": true,
+  "youtube_via": "metricool"
 }

@@ -147,3 +147,9 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Primi due con la nuova apertura: 16/12 structure-vs-value e 17/12 initial-balance-aaa. Confrontarli alla verifica del 22/12.
 - RITMO (dal 15/12/2026, chiesto da Glauco): ogni Reel face passa SEMPRE da `scripts/tighten.py` come ULTIMO passaggio (dopo montaggio e `face_opening.py`): taglia l'aria fino a pochi centesimi dalle parole. Prima il 16-23% della durata era silenzio; ora le pause sotto 0,2 s. Controllare che la riga stampata dica "volume massimo nelle parti tolte" almeno 20 dB sotto la voce.
 - VELOCITÀ (dal 15/12/2026, approvata da Glauco): `tighten.py` accelera anche il Reel di 1,07x con tono della voce invariato (`--speed`). Applicarlo UNA sola volta, mai su un Reel già passato da tighten. Controllare sempre che nessuna etichetta esca dal bordo del grafico.
+
+## Shorts rifiutati da Buffer: precedenza alla faccia, nuovi tentativi e avviso (dal 17/12/2026, approvato da Glauco)
+- `scripts/buffer_sync.py` carica in Buffer lo Short con la FACCIA PRIMA di quello automatico dello stesso giorno (`face_first`), anche se il Reel face e' ancora in queue/. Finche' la faccia non ha il posto, l'altro aspetta (`youtube_waiting`).
+- Se Buffer rifiuta uno Short per il limite, NON viene piu' messo subito `no_youtube`: riprova ogni 2 ore (`youtube_retry_at`) fino a 3 ore dopo l'orario previsto, poi rinuncia (`no_youtube` + `youtube_missed`).
+- AVVISO: al primo rifiuto e alla rinuncia il workflow "Riempi coda Buffer" finisce in errore apposta, cosi' GitHub manda la mail. Lo stato viene salvato lo stesso.
+- Ripiego: programmare lo Short da Metricool (YouTube collegato, fuori dal limite di Buffer) e scrivere nel file `"no_youtube": true, "youtube_via": "metricool"`. Fatto per 16/12 winner-done (20:15) e 17/12 initial-balance-aaa (17:00).
