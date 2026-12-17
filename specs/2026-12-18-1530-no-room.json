@@ -1,0 +1,341 @@
+{
+ "format": "voice",
+ "tts": "2026-12-18-1530-no-room",
+ "voice": "en-US-AndrewNeural",
+ "hook_type": "quiz",
+ "layout": "quiz",
+ "theme": "ember",
+ "music": "dark_trap",
+ "captions": [
+  "Perfect signal. Long or short here? Careful, it's a trick question.",
+  "At the end, I'll show you the trade I'd actually take.",
+  "DAX bounces, delta turns strong, and buyers are in control.",
+  "But look up. Yesterday's sellers are sitting right above.",
+  "So, what's your call?",
+  "Neither. You'd risk 20 points to make 8.",
+  "Price tags the sellers and drops all the way back.",
+  "Now buyers defend the low. Same long, but you risk 10 to make 22.",
+  "The signal tells you where. The room tells you if.",
+  "Send this to the friend who takes every green signal."
+ ],
+ "gaps": [
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.6,
+  0.35,
+  0.35,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "Perfect",
+    "signal."
+   ],
+   "size": 100
+  },
+  {
+   "words": [
+    "Long",
+    "or",
+    "SHORT?"
+   ],
+   "size": 100,
+   "pink": [
+    2
+   ],
+   "underline": 2
+  }
+ ],
+ "keywords": [
+  [
+   2,
+   "BUYERS IN CONTROL",
+   "silver"
+  ]
+ ],
+ "chart": {
+  "instrument": "DAX · 2 MIN · FOOTPRINT BUBBLES + DELTA",
+  "x1": 790,
+  "history": 16,
+  "yrange": [
+   34,
+   90
+  ],
+  "pre": 7,
+  "reveal": [
+   [
+    3,
+    2
+   ],
+   [
+    4,
+    6
+   ],
+   [
+    4,
+    7
+   ]
+  ],
+  "ohlc": [
+   [
+    50,
+    52,
+    45,
+    46
+   ],
+   [
+    46,
+    48,
+    42,
+    43
+   ],
+   [
+    43,
+    46,
+    41,
+    45
+   ],
+   [
+    45,
+    49,
+    44,
+    48
+   ],
+   [
+    48,
+    50,
+    46,
+    47
+   ],
+   [
+    47,
+    53,
+    46.5,
+    52.5
+   ],
+   [
+    52.5,
+    56,
+    51.5,
+    55
+   ],
+   [
+    55,
+    61,
+    54.5,
+    60.5
+   ],
+   [
+    60.5,
+    67,
+    60,
+    66
+   ],
+   [
+    66,
+    73,
+    65.5,
+    72
+   ],
+   [
+    72,
+    80,
+    71,
+    73.5
+   ],
+   [
+    73.5,
+    75,
+    66,
+    67
+   ],
+   [
+    67,
+    68,
+    58,
+    59
+   ],
+   [
+    59,
+    60,
+    50,
+    53
+   ],
+   [
+    53,
+    58.5,
+    52,
+    58
+   ],
+   [
+    58,
+    65,
+    57.5,
+    64.5
+   ],
+   [
+    64.5,
+    72,
+    64,
+    71.5
+   ],
+   [
+    71.5,
+    81,
+    71,
+    80
+   ]
+  ],
+  "delta": [
+   -300,
+   -420,
+   180,
+   260,
+   -120,
+   480,
+   350,
+   620,
+   780,
+   900,
+   150,
+   -640,
+   -720,
+   -210,
+   560,
+   680,
+   610,
+   720
+  ],
+  "levels": [
+   {
+    "value": 80,
+    "label": "SELLERS 24,880",
+    "kind": "gold",
+    "seg": 3,
+    "at": 0.45
+   },
+   {
+    "value": 52,
+    "label": "STOP 24,852",
+    "kind": "silver",
+    "seg": 5,
+    "at": 0.15,
+    "until": 6
+   },
+   {
+    "value": 48,
+    "label": "STOP 24,848",
+    "kind": "silver",
+    "seg": 7,
+    "at": 0.4
+   }
+  ],
+  "markers": [
+   {
+    "candle": 9,
+    "y": 72,
+    "label": "LONG 24,872?",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.65,
+    "side": "left",
+    "until": 5
+   },
+   {
+    "candle": 9,
+    "y": 72,
+    "label": "RISK 20, MAKE 8",
+    "kind": "pink",
+    "seg": 5,
+    "at": 0.2,
+    "side": "left",
+    "until": 6
+   },
+   {
+    "candle": 10,
+    "y": 80,
+    "label": "SELLERS HIT",
+    "kind": "silver",
+    "seg": 6,
+    "at": 0.25,
+    "side": "up",
+    "until": 7
+   },
+   {
+    "candle": 14,
+    "y": 58,
+    "label": "RISK 10, MAKE 22",
+    "kind": "pink",
+    "seg": 7,
+    "at": 0.55,
+    "side": "left"
+   }
+  ],
+  "bubbles": [
+   {
+    "candle": 8,
+    "y": 65,
+    "r": 20,
+    "buy": true,
+    "seg": 2,
+    "at": 0.4
+   },
+   {
+    "candle": 9,
+    "y": 70,
+    "r": 26,
+    "buy": true,
+    "seg": 2,
+    "at": 0.6
+   },
+   {
+    "candle": 10,
+    "y": 78.5,
+    "r": 30,
+    "buy": false,
+    "seg": 6,
+    "at": 0.2
+   },
+   {
+    "candle": 13,
+    "y": 51,
+    "r": 30,
+    "buy": true,
+    "seg": 7,
+    "at": 0.1
+   }
+  ],
+  "hit": {
+   "seg": 5,
+   "at": 0.05
+  },
+  "axis": {
+   "value": 50,
+   "price": 24850,
+   "per_unit": 1.0
+  }
+ },
+ "quiz": {
+  "seg": 3,
+  "reveal": 5,
+  "options": [
+   "TAKE IT",
+   "SKIP IT"
+  ],
+  "answer": 1
+ },
+ "rule": [
+  8,
+  "Signal = WHERE.",
+  "Room = IF."
+ ],
+ "outro": {
+  "seg": 9,
+  "big": "SEND",
+  "small": "this to the friend who takes every green signal"
+ }
+}

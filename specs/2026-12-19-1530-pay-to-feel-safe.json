@@ -1,0 +1,400 @@
+{
+ "format": "voice",
+ "tts": "2026-12-19-1530-pay-to-feel-safe",
+ "voice": "en-US-AndrewNeural",
+ "hook_type": "mistake",
+ "layout": "trade",
+ "theme": "cyan",
+ "music": "cinematic",
+ "captions": [
+  "Taking profit early feels safe. Let's see what it costs.",
+  "Stay for the last number. It's the one nobody calculates.",
+  "Gold pulls back and buyers defend it. Long, with a $6 stop.",
+  "Plus 1R. Most traders close half right here.",
+  "But check the delta. Buyers are still in charge, and nobody is selling.",
+  "At the old high, big buying and no progress. That's a seller. Now I take half.",
+  "The rest hits the target. 2.5R, instead of 2R.",
+  "Same trade. Same stop. The early exit cost 0.5R.",
+  "Take profit where sellers show up, not where you get nervous.",
+  "Tag the trader who closes every winner too soon."
+ ],
+ "gaps": [
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.35,
+  0.35,
+  0.4,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "You",
+    "pay",
+    "to"
+   ],
+   "size": 106
+  },
+  {
+   "words": [
+    "feel",
+    "SAFE."
+   ],
+   "size": 106,
+   "pink": [
+    1
+   ],
+   "underline": 1
+  }
+ ],
+ "keywords": [
+  [
+   2,
+   "BUYERS DEFEND VWAP",
+   "silver"
+  ],
+  [
+   3,
+   "MOST CLOSE HALF HERE",
+   "silver"
+  ],
+  [
+   4,
+   "NO SELLERS YET",
+   "pink"
+  ],
+  [
+   5,
+   "SELLER FOUND: TAKE HALF",
+   "pink"
+  ],
+  [
+   6,
+   "+2.5R, NOT +2R",
+   "pink"
+  ],
+  [
+   7,
+   "EARLY EXIT = -0.5R",
+   "silver"
+  ]
+ ],
+ "chart": {
+  "instrument": "GOLD · 3 MIN · VWAP + DELTA",
+  "x1": 790,
+  "history": 14,
+  "yrange": [
+   30,
+   92
+  ],
+  "pre": 7,
+  "reveal": [
+   [
+    2,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    3,
+    6
+   ]
+  ],
+  "ohlc": [
+   [
+    62,
+    70,
+    61,
+    69
+   ],
+   [
+    69,
+    74,
+    68,
+    72
+   ],
+   [
+    72,
+    73,
+    66,
+    67
+   ],
+   [
+    67,
+    68,
+    60,
+    61
+   ],
+   [
+    61,
+    63,
+    56,
+    57
+   ],
+   [
+    57,
+    59,
+    53,
+    54
+   ],
+   [
+    54,
+    55.5,
+    50.5,
+    52
+   ],
+   [
+    52,
+    53,
+    47,
+    49
+   ],
+   [
+    49,
+    51.5,
+    46.5,
+    50
+   ],
+   [
+    50,
+    57,
+    49.5,
+    56.5
+   ],
+   [
+    56.5,
+    63,
+    56,
+    62
+   ],
+   [
+    62,
+    64,
+    59.5,
+    63
+   ],
+   [
+    63,
+    69,
+    62.5,
+    68.5
+   ],
+   [
+    68.5,
+    74.5,
+    68,
+    73
+   ],
+   [
+    73,
+    74.8,
+    70.5,
+    72
+   ],
+   [
+    72,
+    79,
+    71,
+    78.5
+   ],
+   [
+    78.5,
+    83,
+    77.5,
+    82
+   ],
+   [
+    82,
+    87,
+    81.5,
+    86
+   ]
+  ],
+  "delta": [
+   500,
+   380,
+   -260,
+   -420,
+   -380,
+   -300,
+   -200,
+   -90,
+   340,
+   620,
+   580,
+   420,
+   700,
+   1250,
+   1100,
+   520,
+   460,
+   480
+  ],
+  "vwap": [
+   47,
+   48,
+   49,
+   49.6,
+   50,
+   50.1,
+   50.2,
+   50.1,
+   50,
+   50.3,
+   51,
+   51.8,
+   52.8,
+   54,
+   55,
+   56.4,
+   58,
+   59.6
+  ],
+  "levels": [
+   {
+    "value": 50,
+    "label": "LONG 3,700",
+    "kind": "gold",
+    "seg": 2,
+    "at": 0.45
+   },
+   {
+    "value": 38,
+    "label": "STOP 3,694",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.7
+   },
+   {
+    "value": 74,
+    "label": "OLD HIGH 3,712",
+    "kind": "gold",
+    "seg": 5,
+    "at": 0.05
+   },
+   {
+    "value": 86,
+    "label": "TARGET 3,718",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.85
+   }
+  ],
+  "markers": [
+   {
+    "candle": 10,
+    "y": 63,
+    "label": "+1R 3,706",
+    "kind": "silver",
+    "seg": 3,
+    "at": 0.25,
+    "side": "up",
+    "until": 5
+   },
+   {
+    "candle": 14,
+    "y": 74.8,
+    "label": "HALF OFF +2R",
+    "kind": "pink",
+    "seg": 5,
+    "at": 0.75,
+    "side": "up",
+    "until": 6
+   },
+   {
+    "candle": 14,
+    "y": 69,
+    "label": "HALF OFF +2R",
+    "kind": "pink",
+    "seg": 6,
+    "at": 0,
+    "side": "left"
+   },
+   {
+    "candle": 17,
+    "y": 82.5,
+    "label": "REST +3R",
+    "kind": "pink",
+    "seg": 6,
+    "at": 0.35,
+    "side": "left"
+   }
+  ],
+  "hit": {
+   "seg": 5,
+   "at": 0.72
+  },
+  "axis": {
+   "value": 50,
+   "price": 3700,
+   "per_unit": 0.5
+  }
+ },
+ "pnl": {
+  "seg": 3,
+  "until": 6,
+  "from": 0,
+  "to": 2.5,
+  "unit": "R",
+  "points": [
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    3,
+    0.5,
+    1.0
+   ],
+   [
+    4,
+    0.1,
+    1.0
+   ],
+   [
+    4,
+    0.9,
+    1.5
+   ],
+   [
+    5,
+    0.3,
+    2.0
+   ],
+   [
+    6,
+    0,
+    2.0
+   ],
+   [
+    6,
+    0.6,
+    2.5
+   ]
+  ]
+ },
+ "rule": [
+  8,
+  "Exit where SELLERS are.",
+  "Not where you get nervous."
+ ],
+ "outro": {
+  "seg": 9,
+  "big": "TAG",
+  "small": "the trader who closes every winner too soon"
+ }
+}

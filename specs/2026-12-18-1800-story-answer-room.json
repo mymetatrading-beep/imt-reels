@@ -1,0 +1,14 @@
+{
+ "format": "story",
+ "theme": "ember",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "Right signal, wrong price.",
+   "explain": "Risking 20 to make 8 needs more than 70% winners just to break even. Wait for the pullback: if buyers defend it, the same long risks 10 to make 22.",
+   "footer": "Watch it happen in today's 15:30 Reel on our profile."
+  }
+ ]
+}

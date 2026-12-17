@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "cyan",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "TRADE MANAGEMENT QUIZ",
+   "question": "Gold long at +1R. Delta is still positive and no seller has shown up. Where do you take half off?",
+   "options": [
+    "Right now, lock it in",
+    "At the old high, if buying stalls",
+    "Nowhere, move the stop to entry"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

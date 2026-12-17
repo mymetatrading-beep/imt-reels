@@ -111,7 +111,7 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Formati (campi di `make_voice_reel.py`):
   - `fix` ERRORE -> CORREZIONE: `"stamps"` WRONG (silver) e poi RIGHT (pink), timbro grande che dopo ~1 s si rimpicciolisce nell'angolo del grafico.
   - `quiz` "Long or short here?": `"quiz": {"seg","reveal","options","answer"}`, conto alla rovescia 3-2-1 tra le due scelte, poi risposta evidenziata e l'altra barrata (lasciare `"keywords"` vuoto nelle frasi del quiz).
-  - `trade` trade reale commentato: livelli ENTRY/STOP/TARGET + `"pnl": {"seg","until","from","to","unit"}` contatore in alto a destra.
+  - `trade` trade reale commentato: livelli ENTRY/STOP/TARGET + `"pnl": {"seg","until","from","to","unit"}` contatore in alto a destra. Opzionale `"points": [[seg, at, valore], ...]` nel `pnl` per far seguire il prezzo al contatore.
   - `myth` MITO vs REALTA': `"myth": {"myth": [seg, testo], "reality": [seg, testo]}` (testi max ~22 caratteri; keywords vuote).
   - `list` classifica "3 segnali, il terzo alla fine": `"list": [[seg, testo] x3]` (testi max ~20 caratteri; keywords vuote).
 - GRAFICO REALISTICO (default in `make_voice_reel.py`, chiesto da Glauco l'11/12): ~22 candele di storia gia' visibili a sinistra, candele piatte con stoppini sottili, griglia, volumi in basso, linea e etichetta dell'ultimo prezzo, CVD/delta anche sulla storia. Mettere SEMPRE nel "chart" il campo `"axis": {"value": v, "price": p, "per_unit": k}` (v = valore della scala della spec di un livello noto, p = il suo prezzo vero, k = punti per unita') cosi' sull'asse compaiono prezzi veri coerenti con le etichette dei livelli. `"history": 0` / `"volume": false` / `"realistic": false` per tornare indietro.

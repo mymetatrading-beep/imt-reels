@@ -35,7 +35,8 @@ Varieta' (dal 11/12/2026, tutti opzionali):
   "layout": "fix"|"quiz"|"trade"|"myth"|"list" (solo informativo: il formato lo fanno i campi sotto)
   "stamps": [{"seg","at","until","text":"WRONG","kind":"silver"|"pink"}] timbro grande inclinato sul grafico (formato fix)
   "quiz": {"seg": a, "reveal": b, "options": ["LONG","SHORT"], "answer": 1} due scelte + conto alla rovescia, poi risposta
-  "pnl": {"seg": a, "until": b, "from": 0, "to": 2.0, "unit": "R"} contatore del risultato del trade (formato trade)
+  "pnl": {"seg": a, "until": b, "from": 0, "to": 2.0, "unit": "R"} contatore del risultato del trade (formato trade);
+         opzionale "points": [[seg, at, valore], ...] per far seguire il prezzo al contatore
   "myth": {"myth": [seg, "testo"], "reality": [seg, "testo"]} scheda MITO barrato -> REALTA' (formato myth)
   "list": [[seg, "testo"], ...] voci numerate 1/3, 2/3, 3/3 (formato list)
 Unita' "seg" = indice della frase; "at" = frazione della frase (0-1).
@@ -516,6 +517,9 @@ def pnl(img, t):
     if t < t0 - 0.05 or t >= T_OUTRO: return
     k = ease_out((t - t0) / max(t1 - t0, 0.3))
     v = lerp(p.get("from", 0.0), p["to"], k)
+    if p.get("points"):      # [[seg, at, valore], ...]: il contatore segue il prezzo a tratti
+        pts = p["points"]
+        v = float(np.interp(t, [T(a, b) for a, b, _ in pts], [x[2] for x in pts]))
     u = p.get("unit", "R")
     txt = (f"{v:+.1f}{u}" if u == "R" else f"{v:+.0f}{u}")
     put_pill(img, BOX[2] - 30, BOX[1] + 46, "P&L  " + txt, "pink" if v >= 0 else "silver", "right",

@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "ember",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "DAX long signal, strong delta. Stop is 20 points away, yesterday's sellers are 8 points above. What do you do?",
+   "options": [
+    "Take it, delta is strong",
+    "Skip it, wait for a better price",
+    "Short it right away"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}
