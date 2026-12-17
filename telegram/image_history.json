@@ -55,5 +55,15 @@
    "dax-nasdaq-base100",
    "barre-variazioni"
   ]
+ },
+ {
+  "date": "2026-12-17",
+  "count": 4,
+  "types": [
+   "btc-nasdaq",
+   "oro-range",
+   "scenari",
+   "disciplina"
+  ]
  }
 ]
