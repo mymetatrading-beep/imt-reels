@@ -258,10 +258,16 @@ def youtube(cfg, cid):
             with urllib.request.urlopen(urllib.request.Request(url, headers=UA), timeout=30) as r:
                 root = ET.fromstring(r.read())
             break
-        except urllib.error.HTTPError as e:
-            if e.code < 500 or attempt == 3:
+        except (urllib.error.HTTPError, urllib.error.URLError, ConnectionError, TimeoutError) as e:
+            code = getattr(e, "code", None)
+            if code is not None and code < 500:
                 raise
-            print(f"Feed YouTube: HTTP {e.code}, nuovo tentativo tra {20 * (attempt + 1)}s")
+            if attempt == 3:
+                # feed YouTube momentaneamente giu' (succede spesso al mattino presto):
+                # non e' un errore del bot, il prossimo giro recupera i video nuovi
+                print(f"AVVISO: feed YouTube non raggiungibile ({e}), riprovo al prossimo giro.")
+                return
+            print(f"Feed YouTube: {code or e}, nuovo tentativo tra {20 * (attempt + 1)}s")
             time.sleep(20 * (attempt + 1))
     entries = []
     for e in root.findall("a:entry", NS):
