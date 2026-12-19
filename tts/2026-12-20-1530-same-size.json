@@ -1,0 +1,18 @@
+{
+ "voices": [
+  "en-US-AndrewNeural"
+ ],
+ "rate": "+6%",
+ "lines": [
+  "Same size, double the risk. And you never changed a thing.",
+  "Stay with me. At the end I'll show you the ten second fix.",
+  "Quiet market, small candles. A fifteen point stop is plenty.",
+  "Then volatility wakes up. I go long, and every candle is twice as big.",
+  "That same stop now sits inside one normal candle. Noise takes it.",
+  "So you widen the stop and keep your size. Now you risk double.",
+  "Here's the fix. Candles double, so the size gets cut in half.",
+  "The wide stop survives the dip. Same dollars at risk, and price takes off.",
+  "Candles double? Size in half.",
+  "Send this to the friend who trades the same size every single day."
+ ]
+}
