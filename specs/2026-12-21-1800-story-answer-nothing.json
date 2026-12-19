@@ -1,0 +1,14 @@
+{
+ "format": "story",
+ "theme": "emerald",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "C",
+   "answer": "Hands off.",
+   "explain": "With nobody in control, both sides get stopped. Wait for a candle that closes outside the range, with volume and delta on the same side.",
+   "footer": "Watch it happen in today's 15:30 Reel on our profile."
+  }
+ ]
+}

@@ -1,0 +1,322 @@
+{
+ "format": "voice",
+ "tts": "2026-12-21-1530-do-nothing",
+ "voice": "en-US-AndrewNeural",
+ "captions": [
+  "Three signs to do nothing. The third one is the expensive one.",
+  "DAX, mid morning. No setup, but your hand is on the mouse.",
+  "One. Candles overlap. Price moves, but it goes nowhere.",
+  "Two. Delta flips every bar. Buyers, sellers, nobody in control.",
+  "Three. Price breaks the high and fails. Then breaks the low, and fails.",
+  "Two breakouts, two stops. Doing nothing was the best trade.",
+  "Then one candle closes outside, with volume and buyers behind it. Now I look.",
+  "Three signs? Hands off, until price closes outside.",
+  "Send this to the friend who trades because he's bored."
+ ],
+ "hook_type": "number",
+ "layout": "list",
+ "theme": "emerald",
+ "music": "dark_trap",
+ "gaps": [
+  0.3,
+  0.3,
+  0.35,
+  0.35,
+  0.35,
+  0.35,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "3",
+    "signs",
+    "to"
+   ],
+   "size": 112
+  },
+  {
+   "words": [
+    "do",
+    "NOTHING."
+   ],
+   "size": 112,
+   "pink": [
+    1
+   ],
+   "underline": 1
+  }
+ ],
+ "keywords": [],
+ "chart": {
+  "instrument": "FDAX · 3 MIN · CANDLES + DELTA",
+  "x1": 790,
+  "history": 14,
+  "yrange": [
+   18,
+   110
+  ],
+  "pre": 7,
+  "reveal": [
+   [
+    1,
+    1
+   ],
+   [
+    2,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    3,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    3,
+    6
+   ]
+  ],
+  "ohlc": [
+   [
+    50,
+    56,
+    47,
+    54
+   ],
+   [
+    54,
+    58,
+    48,
+    50
+   ],
+   [
+    50,
+    57,
+    46,
+    55
+   ],
+   [
+    55,
+    60,
+    49,
+    51
+   ],
+   [
+    51,
+    55,
+    43,
+    46
+   ],
+   [
+    46,
+    54,
+    44,
+    53
+   ],
+   [
+    53,
+    59,
+    50,
+    52
+   ],
+   [
+    52,
+    56,
+    45,
+    47
+   ],
+   [
+    47,
+    55,
+    44,
+    54
+   ],
+   [
+    54,
+    60,
+    48,
+    49
+   ],
+   [
+    49,
+    57,
+    45,
+    55
+   ],
+   [
+    55,
+    58,
+    46,
+    48
+   ],
+   [
+    48,
+    56,
+    45,
+    54
+   ],
+   [
+    54,
+    73,
+    53,
+    59
+   ],
+   [
+    59,
+    61,
+    44,
+    46
+   ],
+   [
+    46,
+    48,
+    27,
+    40
+   ],
+   [
+    40,
+    52,
+    39,
+    50
+   ],
+   [
+    50,
+    60,
+    49,
+    58
+   ],
+   [
+    58,
+    80,
+    57,
+    78
+   ],
+   [
+    78,
+    88,
+    75,
+    85
+   ]
+  ],
+  "delta": [
+   200,
+   -250,
+   300,
+   -280,
+   -350,
+   300,
+   -150,
+   -260,
+   320,
+   -300,
+   280,
+   -310,
+   260,
+   350,
+   -400,
+   -380,
+   300,
+   500,
+   1400,
+   900
+  ],
+  "levels": [
+   {
+    "value": 65,
+    "label": "HIGH 25,195",
+    "kind": "gold",
+    "seg": 2,
+    "at": 0.3
+   },
+   {
+    "value": 35,
+    "label": "LOW 25,165",
+    "kind": "gold",
+    "seg": 2,
+    "at": 0.5
+   }
+  ],
+  "markers": [
+   {
+    "candle": 13,
+    "y": 73,
+    "label": "LONG STOPPED",
+    "kind": "silver",
+    "seg": 4,
+    "at": 0.4,
+    "side": "up",
+    "until": 6
+   },
+   {
+    "candle": 15,
+    "y": 27,
+    "label": "SHORT STOPPED",
+    "kind": "silver",
+    "seg": 4,
+    "at": 0.9,
+    "side": "down",
+    "until": 6
+   },
+   {
+    "candle": 19,
+    "y": 88,
+    "label": "CLOSE OUTSIDE",
+    "kind": "pink",
+    "seg": 6,
+    "at": 0.75,
+    "side": "up"
+   }
+  ],
+  "bubbles": [
+   {
+    "candle": 18,
+    "y": 68,
+    "r": 24,
+    "buy": true,
+    "seg": 6,
+    "at": 0.6
+   }
+  ],
+  "hit": {
+   "seg": 4,
+   "at": 0.4
+  },
+  "axis": {
+   "value": 50,
+   "price": 25180,
+   "per_unit": 1.0
+  }
+ },
+ "list": [
+  [
+   2,
+   "Candles overlap"
+  ],
+  [
+   3,
+   "Delta keeps flipping"
+  ],
+  [
+   4,
+   "Both breaks fail"
+  ]
+ ],
+ "rule": [
+  7,
+  "3 signs? HANDS OFF.",
+  "Wait for a close outside."
+ ],
+ "outro": {
+  "seg": 8,
+  "big": "SEND",
+  "small": "this to the friend who trades out of boredom"
+ }
+}

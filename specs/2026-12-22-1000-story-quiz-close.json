@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "violet",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "PATIENCE QUIZ",
+   "question": "Gold trades below the value area low with heavy selling. The 5 minute candle still has 3 minutes left. You...",
+   "options": [
+    "Sell now, before it runs",
+    "Wait for the close",
+    "Buy, it's cheap"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

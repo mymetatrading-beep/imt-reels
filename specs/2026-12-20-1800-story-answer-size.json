@@ -1,0 +1,14 @@
+{
+ "format": "story",
+ "theme": "imt",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "Wider stop, half the size.",
+   "explain": "2 contracts x 15 points and 1 contract x 30 points cost the same if you're wrong. But only the second stop sits outside the noise.",
+   "footer": "Watch it happen in today's 15:30 Reel on our profile."
+  }
+ ]
+}

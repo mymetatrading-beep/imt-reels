@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "imt",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "RISK QUIZ",
+   "question": "Nasdaq candles are twice their usual size. You normally trade 2 contracts with a 15 point stop. What now?",
+   "options": [
+    "Same stop, same size",
+    "30 point stop, 1 contract",
+    "30 point stop, 2 contracts"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

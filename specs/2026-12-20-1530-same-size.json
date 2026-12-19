@@ -1,0 +1,266 @@
+{
+ "format": "voice",
+ "tts": "2026-12-20-1530-same-size",
+ "voice": "en-US-AndrewNeural",
+ "captions": [
+  "Same size, double the risk. And you never changed a thing.",
+  "Stay with me. At the end I'll show you the ten second fix.",
+  "Quiet market, small candles. A fifteen point stop is plenty.",
+  "Then volatility wakes up. I go long, and every candle is twice as big.",
+  "That same stop now sits inside one normal candle. Noise takes it.",
+  "So you widen the stop and keep your size. Now you risk double.",
+  "Here's the fix. Candles double, so the size gets cut in half.",
+  "The wide stop survives the dip. Same dollars at risk, and price takes off.",
+  "Candles double? Size in half.",
+  "Send this to the friend who trades the same size every single day."
+ ],
+ "hook_type": "statement",
+ "layout": "myth",
+ "theme": "imt",
+ "music": "synthwave",
+ "gaps": [
+  0.3,
+  0.3,
+  0.3,
+  0.35,
+  0.35,
+  0.3,
+  0.35,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "Same",
+    "size."
+   ],
+   "size": 112
+  },
+  {
+   "words": [
+    "DOUBLE",
+    "the",
+    "risk."
+   ],
+   "size": 112,
+   "pink": [
+    0
+   ],
+   "underline": 0
+  }
+ ],
+ "keywords": [],
+ "chart": {
+  "instrument": "NQ · 2 MIN · CANDLES",
+  "x1": 790,
+  "history": 14,
+  "yrange": [
+   14,
+   110
+  ],
+  "pre": 9,
+  "reveal": [
+   [
+    4,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    3,
+    7
+   ]
+  ],
+  "ohlc": [
+   [
+    40,
+    45,
+    38,
+    43
+   ],
+   [
+    43,
+    46,
+    40,
+    41
+   ],
+   [
+    41,
+    46,
+    39,
+    45
+   ],
+   [
+    45,
+    48,
+    42,
+    43
+   ],
+   [
+    43,
+    47,
+    41,
+    46
+   ],
+   [
+    46,
+    49,
+    43,
+    44
+   ],
+   [
+    44,
+    47,
+    40,
+    42
+   ],
+   [
+    42,
+    47,
+    41,
+    46
+   ],
+   [
+    46,
+    50,
+    44,
+    48
+   ],
+   [
+    48,
+    50,
+    32,
+    35
+   ],
+   [
+    35,
+    52,
+    33,
+    50
+   ],
+   [
+    50,
+    58,
+    41,
+    44
+   ],
+   [
+    44,
+    53,
+    42,
+    50
+   ],
+   [
+    50,
+    52,
+    30,
+    37
+   ],
+   [
+    37,
+    45,
+    29,
+    42
+   ],
+   [
+    42,
+    60,
+    40,
+    58
+   ],
+   [
+    58,
+    72,
+    55,
+    70
+   ],
+   [
+    70,
+    82,
+    64,
+    79
+   ]
+  ],
+  "levels": [
+   {
+    "value": 50,
+    "label": "LONG 27,410",
+    "kind": "gold",
+    "seg": 3,
+    "at": 0.75
+   },
+   {
+    "value": 35,
+    "label": "15 PT STOP",
+    "kind": "silver",
+    "seg": 4,
+    "at": 0.05,
+    "until": 6
+   },
+   {
+    "value": 20,
+    "label": "30 PT STOP",
+    "kind": "silver",
+    "seg": 5,
+    "at": 0.2
+   }
+  ],
+  "markers": [
+   {
+    "candle": 13,
+    "y": 35,
+    "label": "STOPPED BY NOISE",
+    "kind": "silver",
+    "seg": 4,
+    "at": 0.6,
+    "side": "down",
+    "until": 5
+   },
+   {
+    "candle": 14,
+    "y": 29,
+    "label": "SURVIVED",
+    "kind": "pink",
+    "seg": 7,
+    "at": 0.15,
+    "side": "down"
+   }
+  ],
+  "hit": {
+   "seg": 4,
+   "at": 0.6
+  },
+  "axis": {
+   "value": 50,
+   "price": 27410,
+   "per_unit": 1.0
+  }
+ },
+ "myth": {
+  "myth": [
+   2,
+   "Same size, same risk"
+  ],
+  "reality": [
+   6,
+   "Same DOLLARS at risk"
+  ]
+ },
+ "rule": [
+  8,
+  "Candles DOUBLE?",
+  "Size in half."
+ ],
+ "outro": {
+  "seg": 9,
+  "big": "SEND",
+  "small": "this to the friend who never changes size"
+ }
+}

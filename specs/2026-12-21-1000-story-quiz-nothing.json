@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "emerald",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "DISCIPLINE QUIZ",
+   "question": "DAX: candles overlap, delta flips every bar, and the break of the high just failed. What do you do?",
+   "options": [
+    "Short the failed break",
+    "Buy the next dip",
+    "Nothing, wait for a close outside"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

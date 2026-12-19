@@ -1,0 +1,334 @@
+{
+ "format": "voice",
+ "tts": "2026-12-22-1530-half-candle",
+ "voice": "en-US-AndrewNeural",
+ "captions": [
+  "You enter one candle too early. And it feels like being fast.",
+  "At the end, you'll see what waiting a few minutes is worth.",
+  "Gold breaks under value. Sellers hit hard, so you sell, right there.",
+  "But the candle isn't finished. It closes back inside, and your stop is next.",
+  "You didn't read the market wrong. You read half a candle.",
+  "So wait. This one closes below value, with real sellers behind it.",
+  "Price comes back to the level, sellers hold it, and that's my short.",
+  "Smaller stop, cleaner entry, and price pays three times the risk.",
+  "Half a candle is a rumor. The close is the signal.",
+  "Send this to the friend who can't wait for the close."
+ ],
+ "hook_type": "mistake",
+ "layout": "fix",
+ "theme": "violet",
+ "music": "cinematic",
+ "gaps": [
+  0.3,
+  0.3,
+  0.3,
+  0.35,
+  0.3,
+  0.3,
+  0.3,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "You",
+    "enter",
+    "one"
+   ],
+   "size": 112
+  },
+  {
+   "words": [
+    "candle",
+    "too",
+    "EARLY."
+   ],
+   "size": 112,
+   "pink": [
+    2
+   ],
+   "underline": 2
+  }
+ ],
+ "keywords": [
+  [
+   2,
+   "SELLING MID-CANDLE",
+   "silver"
+  ],
+  [
+   3,
+   "CLOSED BACK INSIDE",
+   "silver"
+  ],
+  [
+   4,
+   "HALF A CANDLE",
+   "silver"
+  ],
+  [
+   5,
+   "A REAL CLOSE BELOW",
+   "pink"
+  ],
+  [
+   6,
+   "SHORT THE RETEST",
+   "pink"
+  ],
+  [
+   7,
+   "+3R",
+   "pink"
+  ]
+ ],
+ "chart": {
+  "instrument": "GOLD · 5 MIN · VOLUME PROFILE",
+  "x1": 750,
+  "history": 14,
+  "yrange": [
+   6,
+   84
+  ],
+  "pre": 8,
+  "reveal": [
+   [
+    1,
+    2
+   ],
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    3,
+    7
+   ]
+  ],
+  "ohlc": [
+   [
+    74,
+    76,
+    68,
+    69
+   ],
+   [
+    69,
+    72,
+    64,
+    65
+   ],
+   [
+    65,
+    69,
+    63,
+    68
+   ],
+   [
+    68,
+    69,
+    58,
+    59
+   ],
+   [
+    59,
+    62,
+    55,
+    56
+   ],
+   [
+    56,
+    60,
+    54,
+    59
+   ],
+   [
+    59,
+    60,
+    50,
+    51
+   ],
+   [
+    51,
+    53,
+    46,
+    47
+   ],
+   [
+    47,
+    48,
+    29,
+    44
+   ],
+   [
+    44,
+    54,
+    43,
+    53
+   ],
+   [
+    53,
+    58,
+    50,
+    56
+   ],
+   [
+    56,
+    57,
+    47,
+    48
+   ],
+   [
+    48,
+    49,
+    33,
+    35
+   ],
+   [
+    35,
+    40.5,
+    33,
+    37
+   ],
+   [
+    37,
+    38,
+    27,
+    28
+   ],
+   [
+    28,
+    30,
+    18,
+    19
+   ],
+   [
+    19,
+    21,
+    12,
+    14
+   ]
+  ],
+  "profile": {
+   "poc": 60,
+   "vah": 76,
+   "val": 40
+  },
+  "levels": [
+   {
+    "value": 40,
+    "label": "VAL 3,690",
+    "kind": "gold",
+    "seg": 2,
+    "at": 0.1
+   },
+   {
+    "value": 52,
+    "label": "STOP 3,692.4",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.8,
+    "until": 5
+   },
+   {
+    "value": 46,
+    "label": "STOP 3,691.2",
+    "kind": "silver",
+    "seg": 6,
+    "at": 0.7
+   },
+   {
+    "value": 14,
+    "label": "+3R 3,684.8",
+    "kind": "gold",
+    "seg": 7,
+    "at": 0.3
+   }
+  ],
+  "markers": [
+   {
+    "candle": 8,
+    "y": 33,
+    "label": "SOLD 3,688.6",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.65,
+    "side": "down",
+    "until": 4
+   },
+   {
+    "candle": 9,
+    "y": 52,
+    "label": "STOPPED",
+    "kind": "silver",
+    "seg": 3,
+    "at": 0.75,
+    "side": "up",
+    "until": 5
+   },
+   {
+    "candle": 13,
+    "y": 38,
+    "label": "SHORT",
+    "kind": "pink",
+    "seg": 6,
+    "at": 0.6,
+    "side": "up"
+   }
+  ],
+  "bubbles": [
+   {
+    "candle": 12,
+    "y": 38,
+    "r": 22,
+    "buy": false,
+    "seg": 5,
+    "at": 0.6
+   }
+  ],
+  "hit": {
+   "seg": 3,
+   "at": 0.5
+  },
+  "axis": {
+   "value": 40,
+   "price": 3690,
+   "per_unit": 0.2
+  }
+ },
+ "stamps": [
+  {
+   "seg": 3,
+   "at": 0.75,
+   "until": 5,
+   "text": "WRONG",
+   "kind": "silver"
+  },
+  {
+   "seg": 6,
+   "at": 0.4,
+   "until": 8,
+   "text": "RIGHT",
+   "kind": "pink"
+  }
+ ],
+ "rule": [
+  8,
+  "Half a candle is a rumor.",
+  "The CLOSE is the signal."
+ ],
+ "outro": {
+  "seg": 9,
+  "big": "SEND",
+  "small": "this to the friend who can't wait"
+ }
+}
