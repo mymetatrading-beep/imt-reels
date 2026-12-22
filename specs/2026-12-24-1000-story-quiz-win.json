@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "ember",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "DISCIPLINE QUIZ",
+   "question": "You just closed +3R on DAX. Cumulative delta is still climbing. What's your next move?",
+   "options": [
+    "Short the top, it's overextended",
+    "Double size, you're on fire",
+    "Same size, wait for a new signal"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

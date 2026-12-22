@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "amber",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "TRADE MANAGEMENT QUIZ",
+   "question": "Nasdaq long at +1.5R. Price drifts back to your entry on small candles and tiny volume. What do you do?",
+   "options": [
+    "Close at breakeven",
+    "Hold, stop where it was",
+    "Add one more contract"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

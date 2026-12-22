@@ -1,0 +1,14 @@
+{
+ "format": "story",
+ "theme": "amber",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "Hold it.",
+   "explain": "A pullback with no volume and no selling delta means nobody is pushing against you. Exit on sellers, not on fear.",
+   "footer": "Watch the full trade in today's 15:30 Reel on our profile."
+  }
+ ]
+}

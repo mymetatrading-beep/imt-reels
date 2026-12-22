@@ -1,0 +1,14 @@
+{
+ "format": "story",
+ "theme": "ember",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "C",
+   "answer": "Same size, new proof.",
+   "explain": "A big win changes your mood, not the market. With buyers still in control, a short has no edge, and double size turns one mistake into -2R.",
+   "footer": "See what it costs in today's 15:30 Reel on our profile."
+  }
+ ]
+}

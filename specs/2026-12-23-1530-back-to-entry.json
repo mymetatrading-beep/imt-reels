@@ -1,0 +1,312 @@
+{
+ "format": "voice",
+ "tts": "2026-12-23-1530-back-to-entry",
+ "voice": "en-US-AndrewNeural",
+ "hook_type": "quiz",
+ "layout": "quiz",
+ "theme": "amber",
+ "music": "synthwave",
+ "captions": [
+  "Your trade comes back to your entry. Close it, or hold it?",
+  "Watch to the end. One detail on the chart gives the answer.",
+  "Nasdaq. Buyers defend the low, and I go long with a 10 point stop.",
+  "Fast push to +1.5R. Then price drifts all the way back.",
+  "Your gut says: get out at zero. So, what's your call?",
+  "Hold. Look at the pullback. Small candles, tiny volume, almost no selling delta.",
+  "Nobody is selling. The buyers who pushed it up are just resting.",
+  "The next push breaks the high and hits the target. +3R.",
+  "Judge a pullback by its volume, not by your fear.",
+  "Send this to the friend who closes every trade at breakeven."
+ ],
+ "gaps": [
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.6,
+  0.35,
+  0.35,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "Back",
+    "to",
+    "entry."
+   ],
+   "size": 100
+  },
+  {
+   "words": [
+    "Close",
+    "or",
+    "HOLD?"
+   ],
+   "size": 100,
+   "pink": [
+    2
+   ],
+   "underline": 2
+  }
+ ],
+ "keywords": [
+  [
+   2,
+   "BUYERS DEFEND",
+   "silver"
+  ],
+  [
+   6,
+   "NOBODY IS SELLING",
+   "pink"
+  ]
+ ],
+ "chart": {
+  "instrument": "NASDAQ \u00b7 2 MIN \u00b7 CANDLES + DELTA",
+  "x1": 790,
+  "history": 16,
+  "yrange": [
+   34,
+   88
+  ],
+  "pre": 3,
+  "reveal": [
+   [
+    3,
+    2
+   ],
+   [
+    7,
+    3
+   ],
+   [
+    5,
+    7
+   ]
+  ],
+  "ohlc": [
+   [
+    60,
+    61,
+    54,
+    55
+   ],
+   [
+    55,
+    57,
+    50,
+    51
+   ],
+   [
+    51,
+    53,
+    45,
+    46
+   ],
+   [
+    46,
+    48,
+    41,
+    47
+   ],
+   [
+    47,
+    49,
+    43,
+    48
+   ],
+   [
+    48,
+    52,
+    46.5,
+    50
+   ],
+   [
+    50,
+    57,
+    49.5,
+    56.5
+   ],
+   [
+    56.5,
+    64,
+    56,
+    63
+   ],
+   [
+    63,
+    66,
+    62,
+    64.5
+   ],
+   [
+    64.5,
+    65,
+    60,
+    60.5
+   ],
+   [
+    60.5,
+    61.5,
+    56.5,
+    57
+   ],
+   [
+    57,
+    58,
+    53,
+    53.5
+   ],
+   [
+    53.5,
+    54.5,
+    50.5,
+    51.5
+   ],
+   [
+    51.5,
+    58,
+    51,
+    57.5
+   ],
+   [
+    57.5,
+    64,
+    57,
+    63.5
+   ],
+   [
+    63.5,
+    70,
+    63,
+    69.5
+   ],
+   [
+    69.5,
+    76,
+    69,
+    75.5
+   ],
+   [
+    75.5,
+    81,
+    75,
+    80.5
+   ]
+  ],
+  "delta": [
+   -300,
+   -420,
+   -500,
+   120,
+   250,
+   380,
+   700,
+   850,
+   400,
+   -90,
+   -70,
+   -60,
+   -40,
+   520,
+   640,
+   820,
+   760,
+   690
+  ],
+  "levels": [
+   {
+    "value": 50,
+    "label": "LONG 27,420",
+    "kind": "gold",
+    "seg": 2,
+    "at": 0.6
+   },
+   {
+    "value": 40,
+    "label": "STOP 27,410",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.8
+   },
+   {
+    "value": 80,
+    "label": "TARGET 27,450",
+    "kind": "silver",
+    "seg": 7,
+    "at": 0.1
+   }
+  ],
+  "markers": [
+   {
+    "candle": 8,
+    "y": 66,
+    "label": "+1.5R",
+    "kind": "silver",
+    "seg": 3,
+    "at": 0.3,
+    "side": "up",
+    "until": 5
+   },
+   {
+    "candle": 11,
+    "y": 53,
+    "label": "TINY VOLUME",
+    "kind": "pink",
+    "seg": 5,
+    "at": 0.3,
+    "side": "left",
+    "until": 7
+   },
+   {
+    "candle": 17,
+    "y": 80.5,
+    "label": "+3R",
+    "kind": "pink",
+    "seg": 7,
+    "at": 0.75,
+    "side": "left"
+   }
+  ],
+  "bubbles": [
+   {
+    "candle": 3,
+    "y": 42,
+    "r": 26,
+    "buy": true,
+    "seg": 2,
+    "at": 0.3
+   }
+  ],
+  "hit": {
+   "seg": 5,
+   "at": 0.05
+  },
+  "axis": {
+   "value": 50,
+   "price": 27420,
+   "per_unit": 1.0
+  }
+ },
+ "quiz": {
+  "seg": 3,
+  "reveal": 5,
+  "options": [
+   "CLOSE",
+   "HOLD"
+  ],
+  "answer": 1
+ },
+ "rule": [
+  8,
+  "Low-volume pullback",
+  "= HOLD."
+ ],
+ "outro": {
+  "seg": 9,
+  "big": "SEND",
+  "small": "this to the friend who closes every trade at breakeven"
+ }
+}

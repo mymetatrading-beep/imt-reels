@@ -1,0 +1,367 @@
+{
+ "format": "voice",
+ "tts": "2026-12-24-1530-big-win",
+ "voice": "en-US-AndrewNeural",
+ "hook_type": "statement",
+ "layout": "trade",
+ "theme": "ember",
+ "music": "dark_trap",
+ "captions": [
+  "Big win? Careful. That's when you're most dangerous.",
+  "Stay to the end. I'll show you the one check that would have saved it.",
+  "DAX reclaims the VWAP, and sellers get absorbed right below it. Long, 10 point stop.",
+  "Clean push. +3R. You feel unstoppable.",
+  "Two minutes later you short the top. No signal, double size.",
+  "But cumulative delta keeps climbing. Buyers are lifting every offer.",
+  "Stopped. -2R. Most of the win is gone in one click.",
+  "The check: after a win, same size, and the next trade needs the same order flow proof.",
+  "Your size should never know how your last trade went.",
+  "Send this to the friend who doubles his size after a green day."
+ ],
+ "gaps": [
+  0.3,
+  0.3,
+  0.3,
+  0.35,
+  0.3,
+  0.35,
+  0.4,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "Big",
+    "win?"
+   ],
+   "size": 100
+  },
+  {
+   "words": [
+    "Now",
+    "you're",
+    "DANGEROUS."
+   ],
+   "size": 88,
+   "pink": [
+    2
+   ],
+   "underline": 2
+  }
+ ],
+ "keywords": [
+  [
+   3,
+   "UNSTOPPABLE",
+   "silver"
+  ],
+  [
+   5,
+   "BUYERS STILL IN",
+   "pink"
+  ]
+ ],
+ "chart": {
+  "instrument": "DAX \u00b7 2 MIN \u00b7 VWAP + CVD",
+  "x1": 790,
+  "history": 16,
+  "yrange": [
+   32,
+   98
+  ],
+  "pre": 3,
+  "reveal": [
+   [
+    2,
+    2
+   ],
+   [
+    5,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    2,
+    5
+   ],
+   [
+    2,
+    6
+   ]
+  ],
+  "ohlc": [
+   [
+    56,
+    57,
+    50,
+    51
+   ],
+   [
+    51,
+    52,
+    45,
+    46
+   ],
+   [
+    46,
+    47,
+    40.5,
+    42
+   ],
+   [
+    42,
+    46,
+    41,
+    45.5
+   ],
+   [
+    45.5,
+    51,
+    45,
+    50
+   ],
+   [
+    50,
+    57,
+    49.5,
+    56.5
+   ],
+   [
+    56.5,
+    64,
+    56,
+    63.5
+   ],
+   [
+    63.5,
+    71,
+    63,
+    70.5
+   ],
+   [
+    70.5,
+    78,
+    70,
+    77
+   ],
+   [
+    77,
+    81,
+    76,
+    80
+   ],
+   [
+    80,
+    83,
+    78.5,
+    82
+   ],
+   [
+    82,
+    85,
+    80.5,
+    84.5
+   ],
+   [
+    84.5,
+    89,
+    84,
+    88
+   ],
+   [
+    88,
+    93,
+    87.5,
+    92.5
+   ],
+   [
+    92.5,
+    95,
+    91,
+    94
+   ]
+  ],
+  "delta": [
+   -300,
+   -500,
+   -650,
+   400,
+   700,
+   600,
+   700,
+   650,
+   550,
+   300,
+   350,
+   500,
+   600,
+   700,
+   400
+  ],
+  "cvd": true,
+  "vwap": [
+   52,
+   51,
+   50,
+   49.5,
+   49.5,
+   50,
+   51,
+   52,
+   53.5,
+   55,
+   56.5,
+   58,
+   59.5,
+   61,
+   62.5
+  ],
+  "levels": [
+   {
+    "value": 50,
+    "label": "LONG 25,240",
+    "kind": "gold",
+    "seg": 2,
+    "at": 0.6,
+    "until": 4
+   },
+   {
+    "value": 40,
+    "label": "STOP 25,230",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.8,
+    "until": 4
+   },
+   {
+    "value": 80,
+    "label": "EXIT +3R 25,270",
+    "kind": "gold",
+    "seg": 3,
+    "at": 0.4,
+    "until": 4
+   },
+   {
+    "value": 82,
+    "label": "SHORT 2X 25,272",
+    "kind": "silver",
+    "seg": 4,
+    "at": 0.4,
+    "until": 7
+   },
+   {
+    "value": 92,
+    "label": "STOP 25,282",
+    "kind": "silver",
+    "seg": 4,
+    "at": 0.6,
+    "until": 7
+   }
+  ],
+  "markers": [
+   {
+    "candle": 2,
+    "y": 40.5,
+    "label": "SELLERS ABSORBED",
+    "kind": "pink",
+    "seg": 2,
+    "at": 0.3,
+    "side": "left",
+    "until": 4
+   },
+   {
+    "candle": 10,
+    "y": 83,
+    "label": "NO SIGNAL",
+    "kind": "silver",
+    "seg": 4,
+    "at": 0.5,
+    "side": "left",
+    "until": 6
+   }
+  ],
+  "bubbles": [
+   {
+    "candle": 2,
+    "y": 42,
+    "r": 28,
+    "buy": false,
+    "seg": 2,
+    "at": 0.2
+   },
+   {
+    "candle": 11,
+    "y": 84,
+    "r": 24,
+    "buy": true,
+    "seg": 5,
+    "at": 0.3
+   },
+   {
+    "candle": 12,
+    "y": 88,
+    "r": 26,
+    "buy": true,
+    "seg": 5,
+    "at": 0.6
+   }
+  ],
+  "hit": {
+   "seg": 6,
+   "at": 0.05
+  },
+  "axis": {
+   "value": 50,
+   "price": 25240,
+   "per_unit": 1.0
+  }
+ },
+ "pnl": {
+  "seg": 3,
+  "until": 7,
+  "from": 0,
+  "to": 1.0,
+  "unit": "R",
+  "points": [
+   [
+    3,
+    0,
+    0
+   ],
+   [
+    3,
+    0.8,
+    3.0
+   ],
+   [
+    4,
+    0.5,
+    3.0
+   ],
+   [
+    5,
+    0.5,
+    2.0
+   ],
+   [
+    6,
+    0.3,
+    1.0
+   ]
+  ]
+ },
+ "rule": [
+  7,
+  "After a win:",
+  "SAME size. SAME proof."
+ ],
+ "outro": {
+  "seg": 9,
+  "big": "SEND",
+  "small": "this to the friend who doubles his size after a green day"
+ }
+}
