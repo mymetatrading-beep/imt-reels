@@ -386,6 +386,57 @@ def move_to_metricool(f, post):
     print(f"OK {f}: Short tolto da Buffer, esce da Metricool")
 
 
+CHECK_FROM = "2026-12-07"            # controllo degli esiti da questa data
+CHECK_AFTER = timedelta(minutes=20)  # Buffer pubblica qualche minuto dopo l'orario
+
+
+def check_results():
+    """Dal 22/12/2026: "caricato in Buffer" non vuol dire "uscito". Dopo l'orario previsto chiede
+    a Buffer lo stato vero di ogni Reel (Instagram) e del gemello YouTube e avvisa se e' fallito."""
+    now = datetime.now(timezone.utc)
+    for f in sorted(glob.glob("published/*.json") + glob.glob("scheduled/*.json")):
+        if os.path.basename(f)[:10] < CHECK_FROM:
+            continue
+        p = json.load(open(f))
+        changed = False
+        for key, field, when in (("instagram", "buffer_id", datetime.fromisoformat(p["publish_at"])),
+                                 ("youtube", "buffer_id_youtube", yt_time(p))):
+            if not p.get(field) or p.get(f"{key}_result") or when + CHECK_AFTER > now:
+                continue
+            try:
+                r = gql("query($input: PostInput!) { post(input: $input) "
+                        "{ status sentAt externalLink error { message rawError } } }",
+                        {"input": {"id": p[field]}})["post"]
+            except Exception as e:
+                print(f"ESITO {key} {os.path.basename(f)}: non leggibile ({e})")
+                continue
+            st = str(r["status"]).lower()
+            err = r.get("error") or {}
+            print(f"ESITO {key} {os.path.basename(f)}: {st} sentAt={r.get('sentAt')} "
+                  f"link={r.get('externalLink')} errore={json.dumps(err, ensure_ascii=False)}")
+            if st == "sent":
+                p[f"{key}_result"] = "sent"
+                if r.get("externalLink"):
+                    p[f"{key}_link"] = r["externalLink"]
+            elif st in ("error", "failed"):
+                p[f"{key}_result"] = "error"
+                p[f"{key}_error"] = err.get("message") or "errore non specificato"
+                if key == "youtube":
+                    p["youtube_failed"] = True
+                ALERTS.append(f"{os.path.basename(f)}: NON uscito su {key} ({p[f'{key}_error']})")
+            elif now - when > timedelta(hours=2):
+                if not p.get(f"{key}_late"):
+                    p[f"{key}_late"] = st
+                    changed = True
+                    ALERTS.append(f"{os.path.basename(f)}: {key} ancora '{st}' 2 ore dopo l'orario")
+                continue
+            else:
+                continue
+            changed = True
+        if changed:
+            save(f, p)
+
+
 def run():
     now = datetime.now(timezone.utc)
     os.makedirs("scheduled", exist_ok=True)
@@ -437,6 +488,7 @@ def run():
 
 def main():
     errors = run()
+    check_results()
     for a in ALERTS:
         print(f"::error title=Short YouTube::{a}")
     sys.exit(1 if errors or ALERTS else 0)
