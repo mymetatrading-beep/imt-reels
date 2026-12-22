@@ -362,6 +362,30 @@ def add_youtube(f, post, chans):
         return False
 
 
+def move_to_metricool(f, post):
+    """"youtube_via": "metricool" su uno Short gia' in Buffer: toglie da Buffer SOLO il gemello
+    YouTube (Instagram non si tocca). Se Buffer non conferma, lo Short resta in Buffer."""
+    bid = post.get("buffer_id_youtube")
+    if post.get("youtube_via") != "metricool" or not bid:
+        return
+    if yt_time(post) <= datetime.now(timezone.utc):
+        return
+    try:
+        res = gql("mutation($input: DeletePostInput!) { deletePost(input: $input) { __typename } }",
+                  {"input": {"id": bid}})["deletePost"]
+        if "Success" not in res["__typename"]:
+            raise RuntimeError(res["__typename"])
+    except Exception as e:
+        print(f"ERRORE rimozione Short {f}: {e}", file=sys.stderr)
+        ALERTS.append(f"{os.path.basename(f)}: Short NON tolto da Buffer ({e})")
+        return
+    post["buffer_id_youtube_removed"] = post.pop("buffer_id_youtube")
+    post.pop("youtube_scheduled_at", None)
+    post["no_youtube"] = True
+    save(f, post)
+    print(f"OK {f}: Short tolto da Buffer, esce da Metricool")
+
+
 def run():
     now = datetime.now(timezone.utc)
     os.makedirs("scheduled", exist_ok=True)
@@ -375,6 +399,7 @@ def run():
             shutil.move(f, os.path.join("published", os.path.basename(f)))
         else:
             in_buffer += 1
+            move_to_metricool(f, p)
             add_youtube(f, p, chans)
 
     # 1b) Short in attesa di un posto il cui Reel e' gia' uscito su Instagram
