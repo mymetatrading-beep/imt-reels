@@ -1,0 +1,18 @@
+{
+ "voices": [
+  "en-US-AndrewNeural"
+ ],
+ "rate": "+6%",
+ "lines": [
+  "Your trade comes back to your entry. Close it, or hold it?",
+  "Watch to the end. One detail on the chart gives the answer.",
+  "Nasdaq. Buyers defend the low, and I go long with a ten point stop.",
+  "Fast push to plus one and a half R. Then price drifts all the way back.",
+  "Your gut says: get out at zero. So, what's your call?",
+  "Hold. Look at the pullback. Small candles, tiny volume, almost no selling delta.",
+  "Nobody is selling. The buyers who pushed it up are just resting.",
+  "The next push breaks the high and hits the target. Plus three R.",
+  "Judge a pullback by its volume, not by your fear.",
+  "Send this to the friend who closes every trade at breakeven."
+ ]
+}
