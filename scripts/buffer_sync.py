@@ -148,7 +148,8 @@ def footer(italian, skip_book):
     return "\n\n━━━━━━━━━━━━━━━\n" + "\n".join(rows)
 
 
-YT_WINDOW = timedelta(hours=24)      # Buffer gratuito: max 2 Shorts in 24 ore MOBILI
+YT_MAX = 1                           # Buffer gratuito: max 1 Short in 24 ore MOBILI (era 2 fino al 14/12/2026)
+YT_WINDOW = timedelta(hours=24)
 YT_MARGIN = timedelta(minutes=15)    # margine: Buffer registra lo Short a fine caricamento,
                                      # qualche minuto dopo l'orario (26/11: 4 min non bastavano)
 YT_MAX_SHIFT = timedelta(hours=3)   # oltre questo spostamento lo Short si salta (resta su IG)
@@ -156,7 +157,7 @@ YT_MAX_SHIFT = timedelta(hours=3)   # oltre questo spostamento lo Short si salta
 
 def yt_time(post):
     """Orario a cui lo Short e' (o sara') pubblicato su YouTube."""
-    return datetime.fromisoformat(post.get("youtube_scheduled_at") or post.get("youtube_at")
+    return datetime.fromisoformat(post.get("youtube_sent_at") or post.get("youtube_scheduled_at") or post.get("youtube_at")
                                   or post["publish_at"])
 
 
@@ -174,14 +175,14 @@ def yt_taken(exclude=None):
 
 def yt_slot(target, taken):
     """Primo orario >= target per cui, contando anche questo Short, in qualunque
-    finestra di 24 ore (+ margine) ci sono al massimo 2 Shorts. None se servirebbe
+    finestra di 24 ore (+ margine) ci sono al massimo YT_MAX Shorts. None se servirebbe
     spostarlo di piu' di YT_MAX_SHIFT: in quel caso lo Short si salta e il ritardo
     accumulato giorno dopo giorno si azzera."""
     c = target
     while c - target <= YT_MAX_SHIFT:
         s = sorted(taken + [c])
-        if all(s[i + 2] - s[i] >= YT_WINDOW + YT_MARGIN
-               for i in range(len(s) - 2) if c in s[i:i + 3]):
+        if all(s[i + YT_MAX] - s[i] >= YT_WINDOW + YT_MARGIN
+               for i in range(len(s) - YT_MAX) if c in s[i:i + YT_MAX + 1]):
             return c
         c += timedelta(minutes=1)
     return None
@@ -362,6 +363,36 @@ def add_youtube(f, post, chans):
         return False
 
 
+def delete_short(bid):
+    """Toglie da Buffer il solo gemello YouTube. Solleva un errore se Buffer non conferma."""
+    res = gql("mutation($input: DeletePostInput!) { deletePost(input: $input) { __typename } }",
+              {"input": {"id": bid}})["deletePost"]
+    if "Success" not in res["__typename"]:
+        raise RuntimeError(res["__typename"])
+
+
+def reslot(f, post):
+    """Short gia' in Buffer ma a meno di 24 ore dal precedente (verrebbe rifiutato all'ora di
+    pubblicare): lo toglie, cosi' add_youtube lo ricarica al primo orario valido."""
+    bid = post.get("buffer_id_youtube")
+    now = datetime.now(timezone.utc)
+    if not bid or yt_time(post) <= now + timedelta(minutes=10):
+        return
+    earlier = [t for t in yt_taken(exclude=f) if t <= yt_time(post)]
+    if sum(yt_time(post) - t < YT_WINDOW + YT_MARGIN for t in earlier) < YT_MAX:
+        return
+    try:
+        delete_short(bid)
+    except Exception as e:
+        print(f"ERRORE spostamento Short {f}: {e}", file=sys.stderr)
+        ALERTS.append(f"{os.path.basename(f)}: Short a rischio rifiuto, non sono riuscito a spostarlo ({e})")
+        return
+    print(f"YouTube: {f} tolto dalle {yt_time(post).isoformat()}, cerco un orario valido")
+    post.pop("buffer_id_youtube")
+    post.pop("youtube_scheduled_at", None)
+    save(f, post)
+
+
 def move_to_metricool(f, post):
     """"youtube_via": "metricool" su uno Short gia' in Buffer: toglie da Buffer SOLO il gemello
     YouTube (Instagram non si tocca). Se Buffer non conferma, lo Short resta in Buffer."""
@@ -371,10 +402,7 @@ def move_to_metricool(f, post):
     if yt_time(post) <= datetime.now(timezone.utc):
         return
     try:
-        res = gql("mutation($input: DeletePostInput!) { deletePost(input: $input) { __typename } }",
-                  {"input": {"id": bid}})["deletePost"]
-        if "Success" not in res["__typename"]:
-            raise RuntimeError(res["__typename"])
+        delete_short(bid)
     except Exception as e:
         print(f"ERRORE rimozione Short {f}: {e}", file=sys.stderr)
         ALERTS.append(f"{os.path.basename(f)}: Short NON tolto da Buffer ({e})")
@@ -416,6 +444,8 @@ def check_results():
                   f"link={r.get('externalLink')} errore={json.dumps(err, ensure_ascii=False)}")
             if st == "sent":
                 p[f"{key}_result"] = "sent"
+                if key == "youtube" and r.get("sentAt"):
+                    p["youtube_sent_at"] = r["sentAt"].replace("Z", "+00:00")
                 if r.get("externalLink"):
                     p[f"{key}_link"] = r["externalLink"]
             elif st in ("error", "failed"):
@@ -451,6 +481,7 @@ def run():
         else:
             in_buffer += 1
             move_to_metricool(f, p)
+            reslot(f, p)
             add_youtube(f, p, chans)
 
     # 1b) Short in attesa di un posto il cui Reel e' gia' uscito su Instagram
@@ -487,8 +518,8 @@ def run():
 
 
 def main():
+    check_results()                  # prima gli esiti: gli Short falliti non occupano posto
     errors = run()
-    check_results()
     for a in ALERTS:
         print(f"::error title=Short YouTube::{a}")
     sys.exit(1 if errors or ALERTS else 0)
