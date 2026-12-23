@@ -90,5 +90,13 @@
    "oro-vs-rendimento10y",
    "sp500-range"
   ]
+ },
+ {
+  "date": "2026-12-23",
+  "count": 2,
+  "types": [
+   "vix-zone",
+   "dax-vs-nasdaq"
+  ]
  }
 ]
