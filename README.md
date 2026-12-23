@@ -166,3 +166,8 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Reel con la faccia: montarli direttamente cosi': titolo 440-590, grafico 600-1140, sottotitoli 1145-1290, faccia da 1300 con il mento sopra 1590; a faccia grande: viso 600-1375, sottotitoli 1390-1575; "FULL VIDEO ON YOUTUBE" piccolo nell'angolo in alto a destra del grafico. Per i Reel gia' montati col layout dei ritagli del video lungo: `python3 scripts/feed_safe.py IN.mp4 OUT.mp4` (una sola volta, per ultimo).
 - DA FARE: `reel_v3.py` (Reel senza voce) e `make_book_reel.py` (promo) hanno ancora le misure vecchie: adattarli prima di usarli.
 - Cambiare il video di un Reel gia' in Buffer: nel file in scheduled/ scrivere `"replace_media": ["reels/nuovo.mp4"]` e avviare il workflow. Cambia solo Instagram; prima carica il nuovo, poi toglie il vecchio.
+
+## TRE FORMATI NUOVI (23/12/2026, chiesti da Glauco sul modello di dariusfxtrading) - IN PROVA, non ancora in programma
+- Si prende la STRUTTURA, mai testi, grafiche o frasi sue. `scripts/formati.py`: `face` (faccia fissa in alto, grafico sotto), `list` (lista scritta sulla trading room, senza voce), `versus` (confronto in due riquadri con voce TTS). Esempi: `specs/fmt-list-lies.json`, `specs/fmt-versus-breakout-trap.json`.
+- Visualizzazioni dei suoi Reel viste il 23/12: liste scritte 46,8K e 40,9K (altre 4,6-16,7K), confronto 28,9K, schema "2 best zones" 15,7K, faccia in alto + grafico 3-12K.
+- L'attivita' giornaliera NON li usa finche' Glauco non approva.
