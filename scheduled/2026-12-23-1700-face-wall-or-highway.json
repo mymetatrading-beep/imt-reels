@@ -2,17 +2,14 @@
   "publish_at": "2026-12-23T17:00:00+01:00",
   "type": "REELS",
   "media": [
-    "reels/2026-12-23-1700-face-wall-or-highway-feed.mp4"
+    "reels/2026-12-23-1700-face-wall-or-highway-top.mp4"
   ],
   "caption": "Wall or highway? 🧱🛣️\n\nSame zone, two outcomes. At the edge it can stop price. Inside, nothing slows it down.\n\nFull video on YouTube: IMT · Order Flow SMC.\n\nSave this for your next session.\n\nEducational content. Not financial advice.\n\n#volumeimbalance #NQ #nasdaq100 #orderflowtrading #priceaction #futurestrading #tradingeducation",
   "hook_type": "face",
   "youtube_at": "2026-12-23T17:00:00+01:00",
-  "buffer_id": "6b2b708c69204c2f72033ca4",
+  "buffer_id": "6b2b801bf7116d9760730541",
   "youtube_via": "metricool",
   "buffer_id_youtube_removed": "6b29ae57a5fa4d02e3a90b7b",
   "no_youtube": true,
-  "buffer_id_replaced": "6b29ae570c4260396de09d50",
-  "replace_media": [
-    "reels/2026-12-23-1700-face-wall-or-highway-top.mp4"
-  ]
+  "buffer_id_replaced": "6b2b708c69204c2f72033ca4"
 }
