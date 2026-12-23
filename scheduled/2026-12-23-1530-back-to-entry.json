@@ -9,5 +9,8 @@
   "youtube_at": "2026-12-23T18:30:00+01:00",
   "buffer_id": "6b2abcbeebb2a1830b5dcd4a",
   "youtube_scheduled_at": "2026-12-23T19:01:00+01:00",
-  "buffer_id_youtube": "6b2abcbfc97acf3c10c7e46f"
+  "buffer_id_youtube": "6b2abcbfc97acf3c10c7e46f",
+  "replace_media": [
+    "reels/2026-12-23-1530-back-to-entry-feed.mp4"
+  ]
 }

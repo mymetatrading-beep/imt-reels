@@ -364,7 +364,7 @@ def add_youtube(f, post, chans):
 
 
 def delete_short(bid):
-    """Toglie da Buffer il solo gemello YouTube. Solleva un errore se Buffer non conferma."""
+    """Toglie da Buffer un singolo post (di solito il gemello YouTube). Solleva un errore se Buffer non conferma."""
     res = gql("mutation($input: DeletePostInput!) { deletePost(input: $input) { __typename } }",
               {"input": {"id": bid}})["deletePost"]
     if "Success" not in res["__typename"]:
@@ -412,6 +412,43 @@ def move_to_metricool(f, post):
     post["no_youtube"] = True
     save(f, post)
     print(f"OK {f}: Short tolto da Buffer, esce da Metricool")
+
+
+def replace_media(f, post, chans):
+    """"replace_media": ["reels/nuovo.mp4"] su un post gia' in Buffer: cambia il video SOLO su
+    Instagram (il gemello YouTube resta com'e'). Prima carica il nuovo, poi toglie il vecchio:
+    se qualcosa va storto resta in Buffer il vecchio, mai zero e mai due."""
+    new = post.get("replace_media")
+    if not new or not post.get("buffer_id"):
+        return
+    name = os.path.basename(f)
+    if datetime.fromisoformat(post["publish_at"]) <= datetime.now(timezone.utc) + timedelta(minutes=10):
+        post.pop("replace_media")
+        save(f, post)
+        ALERTS.append(f"{name}: troppo tardi per sostituire il video, esce quello vecchio")
+        return
+    old = post["buffer_id"]
+    try:
+        bid = push({**post, "media": new}, chans)
+    except Exception as e:
+        ALERTS.append(f"{name}: video NON sostituito, resta il vecchio ({e})")
+        return
+    try:
+        delete_short(old)
+    except Exception as e:
+        try:
+            delete_short(bid)
+            ALERTS.append(f"{name}: video NON sostituito, resta il vecchio ({e})")
+        except Exception as e2:
+            post.pop("replace_media")
+            post["buffer_id_duplicate"] = bid
+            save(f, post)
+            ALERTS.append(f"{name}: ATTENZIONE, il Reel e' DOPPIO in Buffer, togline uno a mano ({e2})")
+        return
+    post["buffer_id_replaced"], post["buffer_id"] = old, bid
+    post["media"] = post.pop("replace_media")
+    save(f, post)
+    print(f"OK {f}: video sostituito in Buffer ({old} -> {bid})")
 
 
 CHECK_FROM = "2026-12-07"            # controllo degli esiti da questa data
@@ -480,6 +517,7 @@ def run():
             shutil.move(f, os.path.join("published", os.path.basename(f)))
         else:
             in_buffer += 1
+            replace_media(f, p, chans)
             move_to_metricool(f, p)
             reslot(f, p)
             add_youtube(f, p, chans)

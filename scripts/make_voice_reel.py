@@ -110,14 +110,19 @@ C = SPEC["chart"]
 OHLC = C["ohlc"]; NC = len(OHLC)
 YMIN, YMAX = C["yrange"]
 HAS_LOW = "delta" in C or C.get("cvd")
-BOX = (40, 600, W - 40, 1400 if HAS_LOW else 1560)
-LOWBOX = (40, 1420, W - 40, 1600)
+# ZONA SICURA del feed Instagram (23/12/2026): il feed mostra solo y 325-1595 e il nome del
+# profilo copre fino a 433. Gancio, grafico e sottotitoli devono stare tra 440 e 1590.
+HOOK_Y, HOOK_H = 428, 230
+KEY_Y = 700
+BOX = (40, 748, W - 40, 1262 if HAS_LOW else 1392)
+LOWBOX = (40, 1272, W - 40, 1394)
+CAPBOX = (40, 1404, W - 40, 1588)
 PROF = C.get("profile")
 REAL = C.get("realistic", True)
-VOL = REAL and C.get("volume", True)
+VOL = REAL and C.get("volume", True) and not HAS_LOW   # col pannello delta/CVD lo spazio serve al prezzo
 CX0 = 330 if PROF else 70
 CX1 = C.get("x1", 900 if REAL else 880)   # "x1" piu' basso = piu' spazio per le etichette a destra
-GY0, GY1 = BOX[1] + 90, BOX[3] - (125 if VOL else 40)
+GY0, GY1 = BOX[1] + 80, BOX[3] - (125 if VOL else 40)
 VY0, VY1 = BOX[3] - 105, BOX[3] - 28          # fascia dei volumi
 def py(v): return GY1 - (v - YMIN) / (YMAX - YMIN) * (GY1 - GY0)
 
@@ -184,7 +189,7 @@ def make_bg():
     img = G.background(W, H).convert("RGBA")
     G.paste_glass(img, BOX, 30)
     if HAS_LOW: G.paste_glass(img, LOWBOX, 26)
-    G.paste_glass(img, (40, 1640, W - 40, 1860), 30, fill_a=0.04)
+    G.paste_glass(img, CAPBOX, 30, fill_a=0.04)
     d = ImageDraw.Draw(img)
     d.text((BOX[0] + 34, BOX[1] + 26), C.get("instrument", ""), font=G.mono(30), fill=G.GREY)
     if REAL:   # griglia di prezzo e di tempo, molto tenue
@@ -237,17 +242,17 @@ KCOL = {"pink": G.PINK, "silver": G.SILVER, "gold": G.GOLD}
 @lru_cache(maxsize=4)
 def hook_img():
     rows = SPEC["hook"]
-    im = Image.new("RGBA", (W, 330), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
+    im = Image.new("RGBA", (W, HOOK_H), (0, 0, 0, 0)); d = ImageDraw.Draw(im)
     sizes = []
     for row in rows:
-        sz = row.get("size", 96)
+        sz = min(row.get("size", 96), 88 if len(rows) < 3 else 60)
         while sz > 50:
             f = G.font(sz, "extrabold")
             if sum(d.textlength(w_, font=f) for w_ in row["words"]) + sz * 0.26 * (len(row["words"]) - 1) <= W - 120: break
             sz -= 4
         sizes.append(sz)
     lh = [int(s * 1.25) for s in sizes]
-    y = max(0, (330 - sum(lh)) // 2)
+    y = max(0, (HOOK_H - sum(lh)) // 2)
     for row, sz, l in zip(rows, sizes, lh):
         f = G.font(sz, "extrabold"); sp = sz * 0.26
         ws = [d.textlength(w_, font=f) for w_ in row["words"]]
@@ -377,14 +382,14 @@ def chart(img, t):
     # pannello basso
     if HAS_LOW:
         d = ImageDraw.Draw(img)
-        d.text((70, LOWBOX[1] + 18), "CVD" if C.get("cvd") else "DELTA", font=G.font(30, "bold"), fill=G.GREY)
-        mid = (LOWBOX[1] + LOWBOX[3]) / 2 + 12
+        d.text((70, LOWBOX[1] + 10), "CVD" if C.get("cvd") else "DELTA", font=G.font(24, "bold"), fill=G.GREY)
+        mid = (LOWBOX[1] + LOWBOX[3]) / 2
         dl = np.array(C["delta"], float)
         if C.get("cvd"):
             hd = HDELTA
             cvh = np.cumsum(np.concatenate([hd, dl])); lo, hi = cvh.min(), cvh.max()
             cv = cvh[NH:]
-            def yv(v): return LOWBOX[3] - 22 - (v - lo) / max(hi - lo, 1e-6) * (LOWBOX[3] - LOWBOX[1] - 70)
+            def yv(v): return LOWBOX[3] - 14 - (v - lo) / max(hi - lo, 1e-6) * (LOWBOX[3] - LOWBOX[1] - 34)
             pts = [(cx(i), yv(cvh[i + NH])) for i in range(-NH, 0)]
             for i in range(NC):
                 st = candle_state(i, t)
@@ -393,7 +398,7 @@ def chart(img, t):
                 pts.append((cx(i), yv(lerp(prev, cv[i], k))))
             if len(pts) > 1: d.line(pts, fill=G.PINK, width=6, joint="curve")
         else:
-            mx = max(np.abs(dl).max(), np.abs(HDELTA).max() if NH else 0); hmax = (LOWBOX[3] - LOWBOX[1]) / 2 - 26
+            mx = max(np.abs(dl).max(), np.abs(HDELTA).max() if NH else 0); hmax = (LOWBOX[3] - LOWBOX[1]) / 2 - 12
             dashed(d, CX0, CX1, mid, (90, 98, 112), 2, 8, 8)
             for i in range(-NH, 0):
                 v = HDELTA[i + NH] / mx * hmax; x = cx(i)
@@ -418,7 +423,7 @@ def keyword(img, t):
         end = T(seg + 1) if seg + 1 < len(S) else DUR
         if T(seg) - 0.05 <= t < end - 0.08:
             k = ease_back((t - T(seg) + 0.05) / 0.35)
-            put_pill(img, W / 2, 535, txt, kind if kind != "silver" else "glass", "center", scale=k, size=46)
+            put_pill(img, W / 2, KEY_Y, txt, kind if kind != "silver" else "glass", "center", scale=k, size=42)
 
 
 def rule(img, t):
@@ -453,7 +458,7 @@ def outro(img, t):
         d.text((W / 2, 1050 + j * 70), ln, font=G.font(54, "bold"), fill=G.WHITE, anchor="mm")
     G.paste_header(img, W, 1330)
     d = ImageDraw.Draw(img)
-    d.text((W / 2, 1760), "Educational content. Not financial advice.", font=G.font(32, "medium"), fill=G.GREY, anchor="mm")
+    d.text((W / 2, 1540), "Educational content. Not financial advice.", font=G.font(32, "medium"), fill=G.GREY, anchor="mm")
 
 
 # ---------------- formati vari (dal 11/12/2026) ----------------
@@ -492,22 +497,22 @@ def quiz(img, t):
         x = W / 2 + (-215 if j == 0 else 215)
         if t < tr:
             pulse = 1 + 0.04 * np.sin((t - t0) * 9 + j * np.pi)
-            put_pill(img, x, 535, o, "glass", "center", scale=k * pulse, size=58)
+            put_pill(img, x, KEY_Y, o, "glass", "center", scale=k * pulse, size=46)
         else:
             kr = ease_back((t - tr) / 0.35)
             if j == ans:
-                put_pill(img, x, 535, o, "pink", "center", scale=1 + 0.12 * (1 - clamp((t - tr) / 0.5)) * kr, size=58)
+                put_pill(img, x, KEY_Y, o, "pink", "center", scale=1 + 0.12 * (1 - clamp((t - tr) / 0.5)) * kr, size=46)
             else:
-                put_pill(img, x, 535, o, "silver", "center", op=0.45, size=58)
+                put_pill(img, x, KEY_Y, o, "silver", "center", op=0.45, size=46)
                 d = ImageDraw.Draw(img)
-                d.line((x - 120, 535, x + 120, 535), fill=G.WHITE, width=6)
+                d.line((x - 120, KEY_Y, x + 120, KEY_Y), fill=G.WHITE, width=6)
     if t < tr:   # conto alla rovescia tra le due scelte
         left = tr - t; n = int(np.ceil(min(left, 3)))
         if left <= 3 and n > 0:
-            G.paste_sphere(img, int(W / 2), 535, 46, "pink", scale=ease_back(1 - (left - (n - 1))))
-            ImageDraw.Draw(img).text((W / 2, 537), str(n), font=G.font(56, "black"), fill=G.WHITE, anchor="mm")
+            G.paste_sphere(img, int(W / 2), KEY_Y, 46, "pink", scale=ease_back(1 - (left - (n - 1))))
+            ImageDraw.Draw(img).text((W / 2, KEY_Y + 2), str(n), font=G.font(56, "black"), fill=G.WHITE, anchor="mm")
         else:
-            ImageDraw.Draw(img).text((W / 2, 537), "OR", font=G.font(40, "black"), fill=G.GREY, anchor="mm")
+            ImageDraw.Draw(img).text((W / 2, KEY_Y + 2), "OR", font=G.font(40, "black"), fill=G.GREY, anchor="mm")
 
 
 def pnl(img, t):
@@ -559,18 +564,18 @@ def list_items(img, t):
     seg, txt = L[cur]
     k = ease_back((t - T(seg) + 0.05) / 0.35)
     put_pill(img, BOX[2] - 30, BOX[1] + 46, f"{cur + 1} / {len(L)}", "glass", "right", size=36)
-    G.paste_sphere(img, 120, 535, 50, "pink", scale=k)
+    G.paste_sphere(img, 120, KEY_Y, 50, "pink", scale=k)
     d = ImageDraw.Draw(img)
-    d.text((120, 538), str(cur + 1), font=G.font(60, "black"), fill=G.WHITE, anchor="mm")
-    put_pill(img, 192, 535, txt, "glass", "left", scale=k, size=46)
+    d.text((120, KEY_Y + 3), str(cur + 1), font=G.font(60, "black"), fill=G.WHITE, anchor="mm")
+    put_pill(img, 192, KEY_Y, txt, "glass", "left", scale=k, size=46)
 
 
 def frame(t):
     img = BG_IMG.copy()
-    G.paste_header(img, W, 60, opacity=clamp((t - 1.0) / 0.5))
+    G.paste_header(img, W, 215, opacity=clamp((t - 1.0) / 0.5))
     chart(img, t)
     stamps(img, t)
-    img.alpha_composite(hook_img(), (0, 190))
+    img.alpha_composite(hook_img(), (0, HOOK_Y))
     keyword(img, t)
     quiz(img, t)
     myth(img, t)
@@ -582,11 +587,11 @@ def frame(t):
         if i >= OUTRO["seg"]: break
         nxt = T(i + 1) if i + 1 < len(S) else DUR
         if T(i) - 0.05 <= t < nxt - 0.05:
-            f = G.font(50, "extrabold"); a = int(255 * clamp((t - T(i) + 0.05) / 0.15))
+            f = G.font(46, "extrabold"); a = int(255 * clamp((t - T(i) + 0.05) / 0.15))
             lines = wrap(d, txt, f, 940)
-            y0 = 1750 - (len(lines) - 1) * 33
+            y0 = (CAPBOX[1] + CAPBOX[3]) / 2 - (len(lines) - 1) * 27
             for j, ln in enumerate(lines):
-                d.text((W / 2, y0 + j * 66), ln, font=f, fill=(255, 255, 255, a), anchor="mm")
+                d.text((W / 2, y0 + j * 54), ln, font=f, fill=(255, 255, 255, a), anchor="mm")
     if t >= T_OUTRO: outro(img, t)
     if HIT and T_HIT <= t < T_HIT + 0.3:
         k = 1 - (t - T_HIT) / 0.3

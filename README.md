@@ -159,3 +159,10 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Ripiego: programmare lo Short da Metricool (YouTube collegato, fuori dal limite di Buffer) e scrivere nel file `"no_youtube": true, "youtube_via": "metricool"`. Fatto per 16/12 winner-done (20:15) e 17/12 initial-balance-aaa (17:00).
 - DAL 22 AL 28/12/2026 (approvato da Glauco alla verifica del 22/12): TUTTI gli Short con la faccia escono da Metricool alle 17:00, non da Buffer. Se lo Short e' gia' in Buffer basta scrivere `"youtube_via": "metricool"` nel file: `buffer_sync.py` toglie da Buffer solo il gemello YouTube (Instagram resta) e lo conferma con `buffer_id_youtube_removed`; solo DOPO va creato in Metricool, per non pubblicarlo due volte.
 - Dal 29/12/2026: 1 Reel con la faccia al giorno alle 17:00 (12 Reel, fino al 09/01/2027).
+
+## ZONA SICURA DEL FEED INSTAGRAM (dal 23/12/2026, deciso da Glauco; ha la precedenza sulle misure precedenti)
+- Nel feed Instagram il 9:16 viene tagliato: si vede solo y 325-1595 circa (su 1920) e il nome del profilo copre fino a 433. In OGNI Reel gancio, grafico, sottotitoli e viso (occhi e bocca) stanno tra y=440 e y=1590. Fuori solo sfondo, marchio (y 215-325) e disclaimer.
+- Reel automatici con voce: `make_voice_reel.py` ha gia' le misure nuove (HOOK_Y, KEY_Y, BOX, LOWBOX, CAPBOX). Tenere i sottotitoli entro 3 righe.
+- Reel con la faccia: montarli direttamente cosi': titolo 440-590, grafico 600-1140, sottotitoli 1145-1290, faccia da 1300 con il mento sopra 1590; a faccia grande: viso 600-1375, sottotitoli 1390-1575; "FULL VIDEO ON YOUTUBE" piccolo nell'angolo in alto a destra del grafico. Per i Reel gia' montati col layout dei ritagli del video lungo: `python3 scripts/feed_safe.py IN.mp4 OUT.mp4` (una sola volta, per ultimo).
+- DA FARE: `reel_v3.py` (Reel senza voce) e `make_book_reel.py` (promo) hanno ancora le misure vecchie: adattarli prima di usarli.
+- Cambiare il video di un Reel gia' in Buffer: nel file in scheduled/ scrivere `"replace_media": ["reels/nuovo.mp4"]` e avviare il workflow. Cambia solo Instagram; prima carica il nuovo, poi toglie il vecchio.
