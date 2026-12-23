@@ -214,7 +214,8 @@ def main():
                 cv2.imwrite(f"{base}_{i:04d}.png", o) if want else ff.stdin.write(o.tobytes())
             i += 1
     else:
-        R = {"list": List, "versus": Versus}[mode](json.load(open(a)))
+        spec = json.load(open(a)); g.apply_theme(spec.get("theme", "imt"))
+        R = {"list": List, "versus": Versus}[mode](spec)
         if pv:
             for x in pv.split(","): R.frame(float(x)).save(f"{base}_{int(float(x) * 30):04d}.png")
             print("dur", R.dur); return

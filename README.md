@@ -167,7 +167,13 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - DA FARE: `reel_v3.py` (Reel senza voce) e `make_book_reel.py` (promo) hanno ancora le misure vecchie: adattarli prima di usarli.
 - Cambiare il video di un Reel gia' in Buffer: nel file in scheduled/ scrivere `"replace_media": ["reels/nuovo.mp4"]` e avviare il workflow. Cambia solo Instagram; prima carica il nuovo, poi toglie il vecchio.
 
-## TRE FORMATI NUOVI (23/12/2026, chiesti da Glauco sul modello di dariusfxtrading) - IN PROVA, non ancora in programma
-- Si prende la STRUTTURA, mai testi, grafiche o frasi sue. `scripts/formati.py`: `face` (faccia fissa in alto, grafico sotto), `list` (lista scritta sulla trading room, senza voce), `versus` (confronto in due riquadri con voce TTS). Esempi: `specs/fmt-list-lies.json`, `specs/fmt-versus-breakout-trap.json`.
-- Visualizzazioni dei suoi Reel viste il 23/12: liste scritte 46,8K e 40,9K (altre 4,6-16,7K), confronto 28,9K, schema "2 best zones" 15,7K, faccia in alto + grafico 3-12K.
-- L'attivita' giornaliera NON li usa finche' Glauco non approva.
+## ROTAZIONE DEI 3 FORMATI (dal 23/12/2026, approvata da Glauco; ha la precedenza sulle regole precedenti di formato)
+- Modello: dariusfxtrading. Si prende la STRUTTURA, MAI testi, grafiche o frasi sue. Script unico `scripts/formati.py`, tutto gia' nella zona sicura del feed.
+- **17:00 = FACCIA IN ALTO** (`face`): faccia fissa in alto sfumata, sottotitoli a cavallo, grafico sotto. Vale per TUTTI i Reel con la faccia, anche i 12 dal 29/12. Per quelli col layout dei ritagli del video lungo: `python3 scripts/formati.py face IN.mp4 OUT.mp4` partendo dal file ORIGINALE (non da -feed), una volta sola.
+- **15:30 = rotazione di 3 giorni**: LISTA scritta > CONFRONTO animato > Reel con VOCE classico. Lo decide `pick_style.py` (campo `formato_1530` e `guide`): seguirlo sempre. Resta 1 solo Reel automatico al giorno; `theme` e `music` del giorno vanno nella spec.
+- LISTA (`specs/fmt-list-lies.json`), 12 s, senza voce: titolo di 2 righe (max ~24 caratteri l'una) con numero e parola chiave a colori `[testo, 1]`; 4-5 voci: riga a colori max ~26 caratteri + battuta bianca max ~34. Tono ironico e riconoscibile, l'ultima voce e' quella che riporta a volumi/order flow. Temi: errori, bugie, scuse, regole, prima/dopo. Non attribuire a Glauco fatti o risultati non veri. `photo`: assets/trading_room_dark.jpg (quando arrivano i clip di Glauco alla scrivania usare quelli); cambiare `pan`.
+- CONFRONTO (`specs/fmt-versus-breakout-trap.json`), 20-28 s: due concetti che sul grafico sembrano uguali; `common` = candele identiche nei due riquadri, `after`/`vol` = come proseguono, `labels` = pillole (max ~14 caratteri, una alla volta per riquadro), `at`/`from`/`to` = [frase, frazione], `focus` = quale riquadro resta acceso, `range` deve contenere tutti i valori. Voce in 8 frasi: gancio, sembrano uguali, promessa "at the end", sinistra, destra, esito, regola, condivisione. Controllare che le candele raccontino davvero quello che dice la voce.
+- Anteprime: `FRAMES=0,6,11 python3 scripts/formati.py ...` (PNG da cancellare prima del commit).
+- Visualizzazioni dei suoi Reel viste il 23/12: liste 46,8K e 40,9K (altre 4,6-16,7K), confronto 28,9K, faccia in alto + grafico 3-12K.
+- `ready/`: Reel delle 15:30 gia' pronti e approvati, da spostare in queue/ nel loro giorno.
+- Verifica del martedi': confrontare i 3 formati (views, % che resta dopo 3 s, condivisioni) e dare piu' spazio al migliore.

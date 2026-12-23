@@ -172,3 +172,5 @@
 - 2026-12-24 10:00 STORIA quiz: dopo +3R sul DAX con CVD ancora in salita, prossima mossa (risposta 18:00: stessa size, aspetta un nuovo segnale) [tema ember]
 - 2026-12-24 15:30 — REEL CON VOCE (Andrew), formato TRADE: psicologia, il trade dopo una grande vincita (DAX long 25,240 su recupero VWAP con venditori assorbiti, stop 25,230, uscita 25,270 = +3R; short in cima a 25,272 senza segnale e size doppia con CVD in salita, stop 25,282 = -2R; giornata +1R; dopo una vincita stessa size e stessa prova di order flow) [strumento: DAX] [grafica: VWAP + CVD + bolle] [formato: trade, contatore P&L 0 > +3R > +1R] [colore: ember] [musica: dark_trap] [gancio: statement]: "Big win? Now you're DANGEROUS." (reels/2026-12-24-1530-big-win.mp4) [con voce] [YouTube Short 18:30, dopo il face (Metricool) + teaser Telegram]
 - 2026-12-24 16:00 STORIA video "NEW REEL" (rilancio del Reel con voce big-win)
+- 2026-12-25 15:30 five lies traders tell themselves (lista scritta, rosa IMT, senza voce) - gia' pronto in ready/
+- 2026-12-26 15:30 breakout vs trap, volume senza progresso = assorbimento (confronto animato, rosa IMT, con voce) - gia' pronto in ready/

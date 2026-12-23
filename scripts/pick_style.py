@@ -24,7 +24,33 @@ GUIDE = {
 }
 
 
+# Dal 25/12/2026 (Glauco: "mi piacciono molto tutti e 3, li farei ruotare") il Reel delle 15:30 ruota:
+# lista scritta -> confronto animato -> Reel con voce classico. La faccia in alto e' il formato delle 17:00.
+START3 = date(2026, 12, 25)
+KIND = ["lista", "confronto", "voce"]
+NEW = {
+    "lista": "NON usare make_voice_reel.py. LISTA SCRITTA senza voce: spec come specs/fmt-list-lies.json (theme e music di oggi), "
+             "poi python3 scripts/formati.py list SPEC reels/AAAA-MM-GG-1530-tema.mp4. Niente TTS.",
+    "confronto": "NON usare make_voice_reel.py. CONFRONTO ANIMATO 'X vs Y' con voce: tts/ come tts/fmt-breakout-vs-trap.json e spec come "
+                 "specs/fmt-versus-breakout-trap.json (theme e music di oggi), poi python3 scripts/formati.py versus SPEC reels/AAAA-MM-GG-1530-tema.mp4.",
+}
+READY = {"2026-12-25": "2026-12-25-1530-five-lies", "2026-12-26": "2026-12-26-1530-breakout-vs-trap"}
+
+
 def pick(d):
+    if d >= START3:
+        i = (d - START3).days; k = KIND[i % 3]; j = (d - START).days
+        out = {"formato_1530": k, "layout": k, "theme": THEMES[j % len(THEMES)], "music": MUSIC[(j // 3) % len(MUSIC)]}
+        if k == "voce":
+            out["layout"] = LAYOUTS[(i // 3) % len(LAYOUTS)]; out["guide"] = GUIDE[out["layout"]]
+        else:
+            out["guide"] = NEW[k] + " Regole e campi: README, sezione 'ROTAZIONE DEI 3 FORMATI'."
+        n = READY.get(d.isoformat())
+        if n:
+            out["theme"] = "imt"
+            out["guide"] = (f"REEL DELLE 15:30 GIA' PRONTO E APPROVATO: non crearne un altro, sposta ready/{n}.json in queue/. "
+                            "Crea come sempre il resto della giornata (storie, teaser, topics.md, eventuale carosello).")
+        return out
     i = (d - START).days
     lay = LAYOUTS[i % len(LAYOUTS)]
     return {"layout": lay, "theme": THEMES[i % len(THEMES)], "music": MUSIC[i % len(MUSIC)],
