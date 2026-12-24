@@ -1,0 +1,125 @@
+{
+ "format": "carousel",
+ "theme": "imt",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "QUIZ · PATIENCE",
+   "title": [
+    "3 setups.",
+    "Only ONE",
+    "is a trade."
+   ],
+   "pink": [
+    1
+   ],
+   "sub": "A choppy DAX morning. Pick yours before you read the answer."
+  },
+  {
+   "kind": "point",
+   "num": 1,
+   "title": "Setup A: the breakout buy",
+   "body": "DAX pokes above 25,195, the top of a range that held all morning. Delta turns green on the poke, then red again on the next candle. Buyers above the high get stopped within minutes.",
+   "tip": "SIT OUT. One green bar isn't control."
+  },
+  {
+   "kind": "point",
+   "num": 2,
+   "title": "Setup B: the perfect short",
+   "body": "Back at 25,182, the middle of the box. Two stacked sell imbalances, heavy bid. A textbook print, but the next candle overlaps the last three.",
+   "footprint": {
+    "rows": [
+     [
+      25183,
+      40,
+      12
+     ],
+     [
+      25182,
+      180,
+      60
+     ],
+     [
+      25181,
+      420,
+      520
+     ],
+     [
+      25180,
+      380,
+      300
+     ],
+     [
+      25179,
+      260,
+      240
+     ],
+     [
+      25178,
+      150,
+      170
+     ],
+     [
+      25177,
+      120,
+      140
+     ],
+     [
+      25176,
+      60,
+      90
+     ]
+    ],
+    "sell_imb": [
+     1,
+     2
+    ],
+    "buy_imb": [],
+    "poc": 2,
+    "label": "Two sell imbalances, right in the middle"
+   },
+   "tip": "SIT OUT. Middle of the range = no edge."
+  },
+  {
+   "kind": "point",
+   "num": 3,
+   "title": "Setup C: the close outside",
+   "body": "A candle finally closes at 25,204, above the range, with volume twice the morning average and positive delta into the close. The retest of 25,195 holds with buyers.",
+   "tip": "TRADE IT. Long the retest, stop back inside."
+  },
+  {
+   "kind": "point",
+   "num": 4,
+   "title": "Why A and B fail",
+   "body": "Overlapping candles and a delta that changes sign every bar mean both sides are trading the same prices. Any signal inside that box pays the spread for a coin flip.",
+   "tip": "Flat is a decision, not a missed chance."
+  },
+  {
+   "kind": "rule",
+   "title": "THE RULE",
+   "items": [
+    [
+     "Flipping delta = ",
+     "SIT OUT",
+     ""
+    ],
+    [
+     "Middle of the box = ",
+     "NO EDGE",
+     ""
+    ],
+    [
+     "Close outside + volume = ",
+     "TRADE",
+     ""
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "SAVE IT",
+   "sub": "For the next morning the market goes nowhere."
+  }
+ ],
+ "caption": "Three setups on one choppy DAX morning. Only one of them was a trade. 🧭\n\nDAX spends the morning between 25,165 and 25,195. A breakout buy above the high gets stopped within minutes, a footprint short in the middle of the box looks perfect and goes nowhere. The trade only shows up when a candle closes outside the range with real volume and the retest holds.\n\n1️⃣ Overlapping candles and a delta that flips every bar: nobody is in control\n2️⃣ A clean footprint signal in the middle of a range is still a coin flip\n3️⃣ Close outside + volume + a retest that holds = back to work\n\nWhich one would you have taken? Send this to the friend who trades out of boredom.\n\nEducational content. Not financial advice.\n\n#rangetrading #daxfutures #sitonyourhands #footprintchart #orderflowtrader #tradeplanning #ger40trader #disciplinedtrader"
+}

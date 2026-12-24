@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "imt",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "Nasdaq breaks the high. Volume doubles, but price moves only 2 ticks. Buy it?",
+   "options": [
+    "Yes, volume confirms it",
+    "No, big effort, no result",
+    "Yes, with double size"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "imt",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "DISCIPLINE QUIZ",
+   "question": "Nasdaq long. Price is 3 points from your stop and sellers keep hitting the bid. Your move?",
+   "options": [
+    "Move the stop, it will come back",
+    "Add more, better average price",
+    "Let the stop do its job"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

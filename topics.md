@@ -174,3 +174,10 @@
 - 2026-12-24 16:00 STORIA video "NEW REEL" (rilancio del Reel con voce big-win)
 - 2026-12-25 15:30 five lies traders tell themselves (lista scritta, rosa IMT, senza voce) - gia' pronto in ready/
 - 2026-12-26 15:30 breakout vs trap, volume senza progresso = assorbimento (confronto animato, rosa IMT, con voce) - gia' pronto in ready/
+- 2026-12-25 10:00 STORIA quiz: Nasdaq long a 3 punti dallo stop con venditori aggressivi (risposta 18:00: lascia lavorare lo stop) [tema imt]
+- 2026-12-25 15:30 — REEL LISTA (five-lies, da ready/, senza voce) [colore: imt] [gancio: statement] [YouTube Short 18:30 + teaser Telegram, nessun Reel face]
+- 2026-12-25 16:00 STORIA video "NEW REEL" (rilancio five-lies)
+- 2026-12-26 10:00 STORIA quiz: rottura del massimo Nasdaq con volume doppio e 2 tick di progresso (risposta 18:00: no, sforzo senza risultato) [tema imt]
+- 2026-12-26 12:30 CAROSELLO QUIZ "3 setups. Only ONE is a trade." (rifacimento del Reel più visto degli ultimi 7 giorni, 21/12 do-nothing: DAX range 25,165-25,195, A breakout buy con delta che si gira = sit out, B short con 2 stacked sell imbalances a 25,181-25,182 a metà range = no edge, C chiusura a 25,204 con volume doppio e retest 25,195 = trade) [strumento: DAX] [grafica: footprint] [colore: imt]
+- 2026-12-26 15:30 — REEL CONFRONTO (breakout-vs-trap, da ready/, con voce) [colore: imt] [gancio: contrarian] [YouTube Short 18:30 dopo il face (Metricool 17:00) + teaser Telegram]
+- 2026-12-26 16:00 STORIA video "NEW REEL" (rilancio breakout-vs-trap)
