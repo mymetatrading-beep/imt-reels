@@ -1,0 +1,743 @@
+1
+00:00:00,000 --> 00:00:01,113
+Right zone.
+
+2
+00:00:01,133 --> 00:00:01,913
+Wrong click.
+
+3
+00:00:01,933 --> 00:00:04,247
+Price came back exactly where it should.
+
+4
+00:00:04,267 --> 00:00:05,613
+Everybody who bought the touch
+
+5
+00:00:05,633 --> 00:00:06,547
+gets stopped out.
+
+6
+00:00:06,567 --> 00:00:07,913
+Now look at this one.
+
+7
+00:00:07,933 --> 00:00:10,313
+Same kind of zone, same market.
+
+8
+00:00:10,333 --> 00:00:12,713
+This time it holds, and price takes off.
+
+9
+00:00:12,733 --> 00:00:15,713
+The zone didn't tell you which one was which.
+
+10
+00:00:15,733 --> 00:00:17,580
+What happened inside it did.
+
+11
+00:00:17,600 --> 00:00:20,313
+In the last video I showed you where to look:
+
+12
+00:00:20,333 --> 00:00:21,747
+the volume imbalance,
+
+13
+00:00:21,767 --> 00:00:23,680
+the empty zone in the profile.
+
+14
+00:00:23,700 --> 00:00:25,680
+I promised you my exact signal.
+
+15
+00:00:25,700 --> 00:00:26,880
+I'll be straight with you:
+
+16
+00:00:26,900 --> 00:00:29,980
+the exact entry rules are what I teach my students,
+
+17
+00:00:30,000 --> 00:00:31,447
+so they stay there.
+
+18
+00:00:31,467 --> 00:00:34,347
+What you get today comes before every entry:
+
+19
+00:00:34,367 --> 00:00:37,680
+how to read if a zone is holding or breaking.
+
+20
+00:00:37,700 --> 00:00:39,947
+I'm Glauco, I trade Nasdaq and DAX
+
+21
+00:00:39,967 --> 00:00:40,780
+with order flow.
+
+22
+00:00:40,800 --> 00:00:43,080
+You get the two things I look for,
+
+23
+00:00:43,100 --> 00:00:44,513
+three real examples,
+
+24
+00:00:44,533 --> 00:00:47,247
+and at the very end, the most important part:
+
+25
+00:00:47,267 --> 00:00:50,280
+the one sentence I check before every click.
+
+26
+00:00:50,300 --> 00:00:51,613
+Stay for that one.
+
+27
+00:00:51,633 --> 00:00:53,513
+Quick recap if you're new here.
+
+28
+00:00:53,533 --> 00:00:57,013
+A volume imbalance is a thin area in the volume profile,
+
+29
+00:00:57,033 --> 00:00:58,913
+between two areas where the market
+
+30
+00:00:58,933 --> 00:01:00,080
+traded a lot.
+
+31
+00:01:00,100 --> 00:01:01,713
+Price ran through it,
+
+32
+00:01:01,733 --> 00:01:03,913
+and price often comes back to it.
+
+33
+00:01:03,933 --> 00:01:05,647
+When it does, it either reacts,
+
+34
+00:01:05,667 --> 00:01:07,280
+or it goes straight through.
+
+35
+00:01:07,300 --> 00:01:09,880
+So the question is never "is this a good zone?"
+
+36
+00:01:09,900 --> 00:01:10,780
+The question is:
+
+37
+00:01:10,800 --> 00:01:13,380
+who is winning inside it, right now?
+
+38
+00:01:13,400 --> 00:01:15,913
+And to answer that, you compare two things:
+
+39
+00:01:15,933 --> 00:01:17,680
+effort and result.
+
+40
+00:01:17,700 --> 00:01:19,080
+Effort is volume.
+
+41
+00:01:19,100 --> 00:01:21,213
+Result is how far price moves.
+
+42
+00:01:21,233 --> 00:01:22,047
+Look here.
+
+43
+00:01:22,067 --> 00:01:24,413
+Sellers push into the zone with a lot of volume,
+
+44
+00:01:24,433 --> 00:01:26,013
+and price barely moves.
+
+45
+00:01:26,033 --> 00:01:27,780
+Big effort, no result.
+
+46
+00:01:27,800 --> 00:01:30,280
+Somebody is absorbing everything they sell.
+
+47
+00:01:30,300 --> 00:01:31,813
+That's absorption.
+
+48
+00:01:31,833 --> 00:01:33,713
+Then you need the second thing.
+
+49
+00:01:33,733 --> 00:01:37,013
+Buyers have to show up and actually push price away.
+
+50
+00:01:37,033 --> 00:01:40,380
+And when sellers are done, price moves easily.
+
+51
+00:01:40,400 --> 00:01:41,213
+That's initiative.
+
+52
+00:01:41,233 --> 00:01:42,413
+Absorption first:
+
+53
+00:01:42,433 --> 00:01:43,513
+the push dies.
+
+54
+00:01:43,533 --> 00:01:46,480
+Then initiative: the other side takes over.
+
+55
+00:01:46,500 --> 00:01:48,413
+One without the other isn't enough.
+
+56
+00:01:48,433 --> 00:01:50,413
+For a short, just flip it.
+
+57
+00:01:50,433 --> 00:01:52,147
+Most traders see the first part
+
+58
+00:01:52,167 --> 00:01:53,180
+and stop there.
+
+59
+00:01:53,200 --> 00:01:55,213
+Price stops falling, so they buy.
+
+60
+00:01:55,233 --> 00:01:57,147
+But a pause isn't a reversal.
+
+61
+00:01:57,167 --> 00:01:59,213
+Sellers can rest for a moment
+
+62
+00:01:59,233 --> 00:02:00,547
+and come right back.
+
+63
+00:02:00,567 --> 00:02:02,580
+How I turn this into an entry,
+
+64
+00:02:02,600 --> 00:02:03,913
+step by step,
+
+65
+00:02:03,933 --> 00:02:05,880
+is what I work on with my students.
+
+66
+00:02:05,900 --> 00:02:08,680
+But this reading already does a big job for you:
+
+67
+00:02:08,700 --> 00:02:11,647
+it shows you which zones to leave alone.
+
+68
+00:02:11,667 --> 00:02:12,713
+One honest note:
+
+69
+00:02:12,733 --> 00:02:14,047
+on a CFD, this is
+
+70
+00:02:14,067 --> 00:02:14,947
+tick volume,
+
+71
+00:02:14,967 --> 00:02:16,447
+not exchange volume.
+
+72
+00:02:16,467 --> 00:02:18,213
+On liquid markets like Nasdaq,
+
+73
+00:02:18,233 --> 00:02:19,813
+it still gives you
+
+74
+00:02:19,833 --> 00:02:21,580
+a good picture of the effort.
+
+75
+00:02:21,600 --> 00:02:23,213
+Just know what you're looking at.
+
+76
+00:02:23,233 --> 00:02:25,013
+Now let's see it on real charts.
+
+77
+00:02:25,033 --> 00:02:27,147
+Example two is the one that hurts,
+
+78
+00:02:27,167 --> 00:02:29,147
+and it's the reason for the sentence
+
+79
+00:02:29,167 --> 00:02:30,347
+I'll give you at the end.
+
+80
+00:02:30,367 --> 00:02:31,913
+Example one, Nasdaq.
+
+81
+00:02:31,933 --> 00:02:32,780
+Here's the zone,
+
+82
+00:02:32,800 --> 00:02:34,713
+and price comes back into it.
+
+83
+00:02:34,733 --> 00:02:36,480
+I do nothing. I just watch.
+
+84
+00:02:36,500 --> 00:02:38,513
+First, absorption: heavy volume,
+
+85
+00:02:38,533 --> 00:02:40,080
+and price stops going down.
+
+86
+00:02:40,100 --> 00:02:42,313
+Then buyers step in and push it away.
+
+87
+00:02:42,333 --> 00:02:43,413
+Both things are there.
+
+88
+00:02:43,433 --> 00:02:46,347
+And price travels to the next high volume area,
+
+89
+00:02:46,367 --> 00:02:48,580
+where the market agreed on price last time.
+
+90
+00:02:48,600 --> 00:02:49,747
+The zone held,
+
+91
+00:02:49,767 --> 00:02:51,513
+and you could see who was winning
+
+92
+00:02:51,533 --> 00:02:52,813
+before it took off.
+
+93
+00:02:52,833 --> 00:02:53,480
+Clean. But
+
+94
+00:02:53,500 --> 00:02:55,447
+if I only showed you this one,
+
+95
+00:02:55,467 --> 00:02:56,880
+I'd be lying to you.
+
+96
+00:02:56,900 --> 00:02:58,847
+Example two, Nasdaq again.
+
+97
+00:02:58,867 --> 00:03:01,447
+Price comes into the zone, and there it is:
+
+98
+00:03:01,467 --> 00:03:03,180
+high volume, and price stops.
+
+99
+00:03:03,200 --> 00:03:03,713
+Absorption.
+
+100
+00:03:03,733 --> 00:03:05,513
+Most traders click here.
+
+101
+00:03:05,533 --> 00:03:07,913
+Now look at the very next candle.
+
+102
+00:03:07,933 --> 00:03:09,213
+Where are the buyers?
+
+103
+00:03:09,233 --> 00:03:10,547
+They never showed up.
+
+104
+00:03:10,567 --> 00:03:12,680
+Somebody stopped the fall for one candle,
+
+105
+00:03:12,700 --> 00:03:14,013
+but nobody took over,
+
+106
+00:03:14,033 --> 00:03:15,880
+and sellers came right in.
+
+107
+00:03:15,900 --> 00:03:17,380
+And then the zone breaks.
+
+108
+00:03:17,400 --> 00:03:18,913
+If you bought the absorption,
+
+109
+00:03:18,933 --> 00:03:20,213
+you're stopped out.
+
+110
+00:03:20,233 --> 00:03:21,447
+If you waited for the initiative,
+
+111
+00:03:21,467 --> 00:03:22,913
+you never had a trade.
+
+112
+00:03:22,933 --> 00:03:24,847
+That's a loss you never took.
+
+113
+00:03:24,867 --> 00:03:26,180
+Nobody posts those,
+
+114
+00:03:26,200 --> 00:03:28,347
+but they're what keeps an account alive.
+
+115
+00:03:28,367 --> 00:03:29,380
+Example three.
+
+116
+00:03:29,400 --> 00:03:32,013
+Price enters the zone with big candles
+
+117
+00:03:32,033 --> 00:03:33,413
+and goes straight through.
+
+118
+00:03:33,433 --> 00:03:34,680
+Where's the absorption?
+
+119
+00:03:34,700 --> 00:03:35,613
+There isn't any.
+
+120
+00:03:35,633 --> 00:03:37,147
+High effort, big result:
+
+121
+00:03:37,167 --> 00:03:38,247
+sellers are winning.
+
+122
+00:03:38,267 --> 00:03:40,013
+So there's nothing to do here.
+
+123
+00:03:40,033 --> 00:03:42,047
+Three zones that looked the same,
+
+124
+00:03:42,067 --> 00:03:44,247
+and only one was worth my money.
+
+125
+00:03:44,267 --> 00:03:46,047
+Three mistakes ruin this reading.
+
+126
+00:03:46,067 --> 00:03:47,047
+Mistake one:
+
+127
+00:03:47,067 --> 00:03:48,580
+looking for it everywhere.
+
+128
+00:03:48,600 --> 00:03:50,780
+You'll find absorption all over the chart.
+
+129
+00:03:50,800 --> 00:03:53,347
+In the middle of a range, it means very little.
+
+130
+00:03:53,367 --> 00:03:55,013
+The zone comes first.
+
+131
+00:03:55,033 --> 00:03:56,280
+The reading, second.
+
+132
+00:03:56,300 --> 00:03:57,147
+Mistake two:
+
+133
+00:03:57,167 --> 00:03:59,247
+trusting a candle that's still open.
+
+134
+00:03:59,267 --> 00:04:00,613
+The candle looks strong,
+
+135
+00:04:00,633 --> 00:04:01,280
+you click,
+
+136
+00:04:01,300 --> 00:04:03,947
+and in the last seconds it gives everything back.
+
+137
+00:04:03,967 --> 00:04:05,547
+An open candle is a promise.
+
+138
+00:04:05,567 --> 00:04:07,280
+A closed candle is a fact.
+
+139
+00:04:07,300 --> 00:04:08,547
+Mistake three:
+
+140
+00:04:08,567 --> 00:04:10,847
+thinking more volume is always better.
+
+141
+00:04:10,867 --> 00:04:11,947
+Look at this one.
+
+142
+00:04:11,967 --> 00:04:13,913
+Huge volume, and price barely moved.
+
+143
+00:04:13,933 --> 00:04:15,280
+That isn't strength.
+
+144
+00:04:15,300 --> 00:04:16,947
+That's effort without result.
+
+145
+00:04:16,967 --> 00:04:18,680
+And now, the sentence I promised you.
+
+146
+00:04:18,700 --> 00:04:20,613
+I say it before every click.
+
+147
+00:04:20,633 --> 00:04:21,680
+No absorption,
+
+148
+00:04:21,700 --> 00:04:22,680
+no initiative,
+
+149
+00:04:22,700 --> 00:04:23,613
+no trade.
+
+150
+00:04:23,633 --> 00:04:25,147
+Go back to example two.
+
+151
+00:04:25,167 --> 00:04:26,647
+Absorption, yes.
+
+152
+00:04:26,667 --> 00:04:27,780
+Initiative, no.
+
+153
+00:04:27,800 --> 00:04:29,113
+So, no trade.
+
+154
+00:04:29,133 --> 00:04:30,147
+Example one.
+
+155
+00:04:30,167 --> 00:04:31,847
+Absorption, yes.
+
+156
+00:04:31,867 --> 00:04:32,547
+Initiative,
+
+157
+00:04:32,567 --> 00:04:33,280
+yes.
+
+158
+00:04:33,300 --> 00:04:34,647
+Now I can click.
+
+159
+00:04:34,667 --> 00:04:36,080
+It sounds simple.
+
+160
+00:04:36,100 --> 00:04:37,880
+The hard part is sitting there
+
+161
+00:04:37,900 --> 00:04:39,513
+while price is in your zone
+
+162
+00:04:39,533 --> 00:04:41,180
+and doing nothing.
+
+163
+00:04:41,200 --> 00:04:42,880
+I've clicked too early
+
+164
+00:04:42,900 --> 00:04:45,080
+more times than I want to admit.
+
+165
+00:04:45,100 --> 00:04:47,280
+This sentence is what stops me.
+
+166
+00:04:47,300 --> 00:04:48,347
+Do this today.
+
+167
+00:04:48,367 --> 00:04:49,313
+Open your chart,
+
+168
+00:04:49,333 --> 00:04:52,213
+find five zones where price came back,
+
+169
+00:04:52,233 --> 00:04:53,480
+and check each one.
+
+170
+00:04:53,500 --> 00:04:54,847
+Was there absorption?
+
+171
+00:04:54,867 --> 00:04:56,113
+Was there initiative?
+
+172
+00:04:56,133 --> 00:04:57,780
+Write down what happened next,
+
+173
+00:04:57,800 --> 00:04:58,947
+and tell me in the comments
+
+174
+00:04:58,967 --> 00:05:00,213
+how many had both.
+
+175
+00:05:00,233 --> 00:05:02,280
+If you're not sure how to find the zone,
+
+176
+00:05:02,300 --> 00:05:04,647
+start from my video on volume imbalances.
+
+177
+00:05:04,667 --> 00:05:05,513
+It's right here.
+
+178
+00:05:05,533 --> 00:05:07,613
+Without the zone, none of this matters.
+
+179
+00:05:07,633 --> 00:05:09,213
+And if you want the full method,
+
+180
+00:05:09,233 --> 00:05:11,413
+volume, liquidity and structure together,
+
+181
+00:05:11,433 --> 00:05:12,280
+it's in my book.
+
+182
+00:05:12,300 --> 00:05:13,613
+Link in the description.
+
+183
+00:05:13,633 --> 00:05:16,380
+So next time price touches the zone, remember:
+
+184
+00:05:16,400 --> 00:05:18,113
+right zone, wrong click.
+
+185
+00:05:18,133 --> 00:05:19,813
+First, see who's winning.
+
+186
+00:05:19,833 --> 00:05:21,147
+See you in the next one.
