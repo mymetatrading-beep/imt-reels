@@ -107,5 +107,13 @@
    "barre-variazioni",
    "agenda"
   ]
+ },
+ {
+  "date": "2026-12-25",
+  "count": 2,
+  "types": [
+   "nasdaq-vs-10y",
+   "bitcoin-rischio"
+  ]
  }
 ]
