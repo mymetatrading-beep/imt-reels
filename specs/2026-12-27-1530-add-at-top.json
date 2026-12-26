@@ -1,0 +1,361 @@
+{
+ "format": "voice",
+ "tts": "2026-12-27-1530-add-at-top",
+ "voice": "en-US-AndrewNeural",
+ "captions": [
+  "You add size at the worst spot. Right where it feels the best.",
+  "At the end, I'll show you where the second entry belongs.",
+  "Gold, long from a defended low. Two R in your pocket, fast.",
+  "So you add, at the new high. Buyers are already spending everything they have.",
+  "Price pulls back, and the new piece turns your winner into a scratch.",
+  "Instead, wait for the pullback. Sellers hit it hard, and price doesn't drop.",
+  "That's where I add. Tight stop under the pullback, and the whole trade runs.",
+  "Add where sellers fail. Not where buyers celebrate.",
+  "Send this to the friend who doubles up at the top."
+ ],
+ "hook_type": "mistake",
+ "layout": "fix",
+ "theme": "emerald",
+ "music": "synthwave",
+ "gaps": [
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.35,
+  0.3,
+  0.3,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "You",
+    "add",
+    "size"
+   ],
+   "size": 112
+  },
+  {
+   "words": [
+    "at",
+    "the",
+    "WORST",
+    "spot."
+   ],
+   "size": 112,
+   "pink": [
+    2
+   ],
+   "underline": 2
+  }
+ ],
+ "keywords": [
+  [
+   2,
+   "+2R IN YOUR POCKET",
+   "silver"
+  ],
+  [
+   3,
+   "ADDING AT THE HIGH",
+   "silver"
+  ],
+  [
+   4,
+   "WINNER > SCRATCH",
+   "silver"
+  ],
+  [
+   5,
+   "SELLERS ABSORBED",
+   "pink"
+  ],
+  [
+   6,
+   "ADD ON THE PULLBACK",
+   "pink"
+  ]
+ ],
+ "chart": {
+  "instrument": "GOLD · 5 MIN · CANDLES + DELTA",
+  "x1": 750,
+  "history": 14,
+  "yrange": [
+   6,
+   86
+  ],
+  "pre": 8,
+  "reveal": [
+   [
+    2,
+    2
+   ],
+   [
+    1,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    3,
+    6
+   ]
+  ],
+  "ohlc": [
+   [
+    44,
+    46,
+    36,
+    38
+   ],
+   [
+    38,
+    40,
+    30,
+    32
+   ],
+   [
+    32,
+    35,
+    24,
+    26
+   ],
+   [
+    26,
+    30,
+    20,
+    28
+   ],
+   [
+    28,
+    30,
+    21,
+    27
+   ],
+   [
+    27,
+    33,
+    25,
+    32
+   ],
+   [
+    32,
+    42,
+    31,
+    41
+   ],
+   [
+    41,
+    48,
+    40,
+    47
+   ],
+   [
+    47,
+    54,
+    45,
+    53
+   ],
+   [
+    53,
+    57,
+    51,
+    55
+   ],
+   [
+    55,
+    58,
+    54,
+    56
+   ],
+   [
+    56,
+    57,
+    46,
+    47
+   ],
+   [
+    47,
+    48,
+    38,
+    40
+   ],
+   [
+    40,
+    43,
+    38.5,
+    42
+   ],
+   [
+    42,
+    52,
+    41,
+    51
+   ],
+   [
+    51,
+    66,
+    50,
+    65
+   ],
+   [
+    65,
+    79,
+    64,
+    78
+   ]
+  ],
+  "delta": [
+   -120,
+   -150,
+   -180,
+   60,
+   90,
+   140,
+   260,
+   220,
+   300,
+   240,
+   420,
+   -260,
+   -340,
+   -310,
+   280,
+   360,
+   330
+  ],
+  "levels": [
+   {
+    "value": 18,
+    "label": "STOP 3,699",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.2,
+    "until": 3
+   },
+   {
+    "value": 42,
+    "label": "BE STOP 3,711",
+    "kind": "silver",
+    "seg": 3,
+    "at": 0.7,
+    "until": 5
+   },
+   {
+    "value": 36,
+    "label": "STOP 3,708",
+    "kind": "silver",
+    "seg": 6,
+    "at": 0.4
+   },
+   {
+    "value": 78,
+    "label": "+4R 3,729",
+    "kind": "gold",
+    "seg": 6,
+    "at": 0.85
+   }
+  ],
+  "markers": [
+   {
+    "candle": 5,
+    "y": 30,
+    "label": "LONG 3,705",
+    "kind": "pink",
+    "seg": 2,
+    "at": 0.1,
+    "side": "down",
+    "until": 4
+   },
+   {
+    "candle": 10,
+    "y": 56,
+    "label": "ADD 3,717",
+    "kind": "silver",
+    "seg": 3,
+    "at": 0.4,
+    "side": "up",
+    "until": 5
+   },
+   {
+    "candle": 12,
+    "y": 37,
+    "label": "SCRATCH",
+    "kind": "silver",
+    "seg": 4,
+    "at": 0.6,
+    "side": "down",
+    "until": 5
+   },
+   {
+    "candle": 14,
+    "y": 44,
+    "label": "ADD 3,712",
+    "kind": "pink",
+    "seg": 6,
+    "at": 0.2,
+    "side": "down"
+   }
+  ],
+  "bubbles": [
+   {
+    "candle": 10,
+    "y": 57,
+    "r": 24,
+    "buy": true,
+    "seg": 3,
+    "at": 0.6
+   },
+   {
+    "candle": 13,
+    "y": 39,
+    "r": 24,
+    "buy": false,
+    "seg": 5,
+    "at": 0.5
+   }
+  ],
+  "hit": {
+   "seg": 4,
+   "at": 0.5
+  },
+  "axis": {
+   "value": 20,
+   "price": 3700,
+   "per_unit": 0.5
+  }
+ },
+ "stamps": [
+  {
+   "seg": 4,
+   "at": 0.7,
+   "until": 5,
+   "text": "WRONG",
+   "kind": "silver"
+  },
+  {
+   "seg": 6,
+   "at": 0.3,
+   "until": 8,
+   "text": "RIGHT",
+   "kind": "pink"
+  }
+ ],
+ "rule": [
+  7,
+  "Add where sellers FAIL.",
+  "Not where buyers celebrate."
+ ],
+ "outro": {
+  "seg": 8,
+  "big": "SEND",
+  "small": "this to the friend who adds at the top"
+ }
+}

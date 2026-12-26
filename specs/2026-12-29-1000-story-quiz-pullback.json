@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "amber",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "DAX drops from the high. Three red candles, each on smaller volume than the last. What is it?",
+   "options": [
+    "A reversal: go short",
+    "A quiet pullback: look for the long",
+    "No idea: close everything"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

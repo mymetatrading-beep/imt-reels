@@ -1,0 +1,14 @@
+{
+ "format": "story",
+ "theme": "violet",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "Big move, small participation.",
+   "explain": "A large candle with almost no net buying is usually stops and thin liquidity, not new buyers. Without aggressive buying behind it, the move has no one to carry it further.",
+   "footer": "5 trades that look smart and aren't: today's 15:30 Reel on our profile."
+  }
+ ]
+}

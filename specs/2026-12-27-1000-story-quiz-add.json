@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "emerald",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "RISK QUIZ",
+   "question": "Gold long at +2R. Buyers push a new high with huge buy delta. Where do you add size?",
+   "options": [
+    "Right here, at the new high",
+    "On a pullback where sellers fail",
+    "Add double, it's running"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

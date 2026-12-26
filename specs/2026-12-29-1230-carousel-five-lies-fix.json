@@ -1,0 +1,126 @@
+{
+ "format": "carousel",
+ "theme": "amber",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "TRADING PSYCHOLOGY",
+   "title": [
+    "5 lies you tell",
+    "yourself.",
+    "And the FIX."
+   ],
+   "pink": [
+    2
+   ],
+   "sub": "Your most-watched Reel this week, slide by slide. Be honest: how many did you say?"
+  },
+  {
+   "kind": "point",
+   "num": 1,
+   "title": "\"It will come back.\"",
+   "body": "It might. Usually after your stop, or after you moved it. Hope isn't a level: the stop goes where the idea is wrong, before the entry, and it stays there.",
+   "tip": "FIX: write the stop before you click."
+  },
+  {
+   "kind": "point",
+   "num": 2,
+   "title": "\"Just one more trade.\"",
+   "body": "One more trade is how a -1R morning becomes -4R. After two losses in a row your read gets worse, not better, and your size usually grows.",
+   "tip": "FIX: a daily stop in R, set the night before."
+  },
+  {
+   "kind": "point",
+   "num": 3,
+   "title": "\"I'll move the stop once.\"",
+   "body": "Every move of the stop is a bigger loss you never agreed to. The first time feels flexible. The third time it's your worst trade of the week.",
+   "tip": "FIX: the stop only moves toward profit."
+  },
+  {
+   "kind": "point",
+   "num": 4,
+   "title": "\"The setup was perfect.\"",
+   "body": "If you can only explain it after the entry, it wasn't there before. Hindsight draws perfect setups on every chart.",
+   "tip": "FIX: screenshot the setup before you enter."
+  },
+  {
+   "kind": "point",
+   "num": 5,
+   "title": "\"I don't need volume.\"",
+   "body": "The breakout candle looks strong. But 1,150 contracts lifted the offer at 25,304-25,305 and price never printed 25,307. Effort with no result is a seller absorbing.",
+   "footprint": {
+    "rows": [
+     [
+      25306,
+      20,
+      15
+     ],
+     [
+      25305,
+      140,
+      610
+     ],
+     [
+      25304,
+      160,
+      540
+     ],
+     [
+      25303,
+      150,
+      380
+     ],
+     [
+      25302,
+      210,
+      260
+     ],
+     [
+      25301,
+      180,
+      200
+     ],
+     [
+      25300,
+      120,
+      140
+     ]
+    ],
+    "sell_imb": [],
+    "buy_imb": [
+     1,
+     2
+    ],
+    "poc": 1,
+    "label": "Heavy buying, no new high"
+   },
+   "tip": "FIX: heavy buying, no progress = no long."
+  },
+  {
+   "kind": "rule",
+   "title": "THE FIX",
+   "items": [
+    [
+     "Stop: ",
+     "BEFORE",
+     " the entry"
+    ],
+    [
+     "Daily limit: ",
+     "IN R",
+     ""
+    ],
+    [
+     "Effort, no result = ",
+     "NO TRADE",
+     ""
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "SEND IT",
+   "sub": "To the friend who said all five this week."
+  }
+ ]
+}

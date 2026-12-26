@@ -1,0 +1,14 @@
+{
+ "format": "story",
+ "theme": "amber",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "Quiet means pullback.",
+   "explain": "Shrinking volume on the red candles says sellers aren't really there. A reversal gets louder on the way down: volume expands and sellers take the low.",
+   "footer": "Pullback vs reversal, side by side: today's 15:30 Reel on our profile."
+  }
+ ]
+}
