@@ -115,5 +115,14 @@
    "nasdaq-vs-10y",
    "bitcoin-rischio"
   ]
+ },
+ {
+  "date": "2026-12-28",
+  "count": 3,
+  "types": [
+   "oro-vs-dollaro",
+   "vix-zone-reale",
+   "scenari"
+  ]
  }
 ]
