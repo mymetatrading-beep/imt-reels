@@ -1,0 +1,16 @@
+{
+ "voices": ["en-US-AndrewNeural"],
+ "rate": "+6%",
+ "lines": [
+  "Two losses today. Do you skip the next setup, or take it?",
+  "Stay to the end. The chart decides, not your mood.",
+  "Nasdaq. Two longs this morning, two stops. Minus two R.",
+  "Price drops into the low again. Sellers hit it hard, with big selling delta.",
+  "But price stops falling. Your gut says: not again. So, skip or take?",
+  "Take it. Heavy selling, and no new low. Someone is absorbing every sell order.",
+  "It's the same setup as your best trades. Only the size changes. Half risk.",
+  "Buyers take over and price runs two R. On half size, that's plus one.",
+  "After a loss, cut the size. Not the setup.",
+  "Send this to the friend who quits right before the good trade."
+ ]
+}
