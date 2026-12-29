@@ -1,0 +1,346 @@
+{
+ "format": "voice",
+ "tts": "2026-12-30-1530-third-setup",
+ "voice": "en-US-AndrewNeural",
+ "hook_type": "quiz",
+ "layout": "quiz",
+ "theme": "ember",
+ "music": "dark_trap",
+ "captions": [
+  "Two losses today. Do you skip the next setup, or take it?",
+  "Stay to the end. The chart decides, not your mood.",
+  "Nasdaq. Two longs this morning, two stops. -2R.",
+  "Price drops into the low again. Sellers hit it hard, with big selling delta.",
+  "But price stops falling. Your gut says: not again. So, skip or take?",
+  "Take it. Heavy selling, and no new low. Someone is absorbing every sell order.",
+  "It's the same setup as your best trades. Only the size changes. Half risk.",
+  "Buyers take over and price runs 2R. On half size, that's +1R.",
+  "After a loss, cut the size. Not the setup.",
+  "Send this to the friend who quits right before the good trade."
+ ],
+ "gaps": [
+  0.3,
+  0.3,
+  0.3,
+  0.3,
+  0.6,
+  0.35,
+  0.35,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "Two",
+    "losses",
+    "today."
+   ],
+   "size": 100
+  },
+  {
+   "words": [
+    "Skip",
+    "or",
+    "TAKE?"
+   ],
+   "size": 100,
+   "pink": [
+    2
+   ],
+   "underline": 2
+  }
+ ],
+ "keywords": [
+  [
+   2,
+   "TWO STOPS",
+   "silver"
+  ],
+  [
+   6,
+   "HALF RISK",
+   "pink"
+  ]
+ ],
+ "chart": {
+  "instrument": "NASDAQ · 2 MIN · CANDLES + DELTA",
+  "x1": 790,
+  "history": 16,
+  "yrange": [
+   24,
+   66
+  ],
+  "pre": 3,
+  "reveal": [
+   [
+    5,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    6
+   ],
+   [
+    5,
+    7
+   ]
+  ],
+  "ohlc": [
+   [
+    62,
+    63,
+    57,
+    58
+   ],
+   [
+    58,
+    59,
+    52,
+    53
+   ],
+   [
+    53,
+    55,
+    47,
+    48
+   ],
+   [
+    48,
+    52,
+    46,
+    51
+   ],
+   [
+    51,
+    52,
+    43,
+    44
+   ],
+   [
+    44,
+    49,
+    43,
+    48
+   ],
+   [
+    48,
+    49,
+    39,
+    40
+   ],
+   [
+    40,
+    44,
+    38,
+    43
+   ],
+   [
+    43,
+    44,
+    37,
+    38
+   ],
+   [
+    38,
+    39,
+    34,
+    36
+   ],
+   [
+    36,
+    37.5,
+    34.2,
+    35
+   ],
+   [
+    35,
+    37,
+    34.5,
+    36.5
+   ],
+   [
+    36.5,
+    40,
+    36,
+    39.5
+   ],
+   [
+    39.5,
+    45,
+    39,
+    44.5
+   ],
+   [
+    44.5,
+    49,
+    44,
+    48.5
+   ],
+   [
+    48.5,
+    53,
+    48,
+    52.5
+   ],
+   [
+    52.5,
+    57.5,
+    52,
+    57
+   ],
+   [
+    57,
+    58,
+    55,
+    56
+   ]
+  ],
+  "delta": [
+   -300,
+   -420,
+   -500,
+   200,
+   -380,
+   220,
+   -450,
+   150,
+   -520,
+   -900,
+   -950,
+   120,
+   600,
+   700,
+   650,
+   580,
+   520,
+   200
+  ],
+  "levels": [
+   {
+    "value": 34,
+    "label": "LOW 27,864",
+    "kind": "gold",
+    "seg": 3,
+    "at": 0.2,
+    "until": 6
+   },
+   {
+    "value": 37,
+    "label": "LONG 27,867",
+    "kind": "gold",
+    "seg": 6,
+    "at": 0.2
+   },
+   {
+    "value": 27,
+    "label": "STOP 27,857",
+    "kind": "silver",
+    "seg": 6,
+    "at": 0.5
+   },
+   {
+    "value": 57,
+    "label": "TARGET 27,887",
+    "kind": "silver",
+    "seg": 7,
+    "at": 0.1
+   }
+  ],
+  "markers": [
+   {
+    "candle": 4,
+    "y": 43,
+    "label": "-1R",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.5,
+    "side": "left",
+    "until": 4
+   },
+   {
+    "candle": 6,
+    "y": 39,
+    "label": "-2R",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.85,
+    "side": "left",
+    "until": 4
+   },
+   {
+    "candle": 10,
+    "y": 34.2,
+    "label": "NO NEW LOW",
+    "kind": "pink",
+    "seg": 5,
+    "at": 0.3,
+    "side": "left",
+    "until": 7
+   },
+   {
+    "candle": 16,
+    "y": 57.5,
+    "label": "+2R MOVE",
+    "kind": "pink",
+    "seg": 7,
+    "at": 0.8,
+    "side": "left"
+   }
+  ],
+  "bubbles": [
+   {
+    "candle": 9,
+    "y": 35,
+    "r": 26,
+    "buy": false,
+    "seg": 3,
+    "at": 0.6
+   },
+   {
+    "candle": 10,
+    "y": 34.6,
+    "r": 30,
+    "buy": false,
+    "seg": 3,
+    "at": 0.9
+   }
+  ],
+  "hit": {
+   "seg": 5,
+   "at": 0.05
+  },
+  "axis": {
+   "value": 50,
+   "price": 27880,
+   "per_unit": 1.0
+  }
+ },
+ "quiz": {
+  "seg": 3,
+  "reveal": 5,
+  "options": [
+   "SKIP",
+   "TAKE"
+  ],
+  "answer": 1
+ },
+ "rule": [
+  8,
+  "Cut the size,",
+  "not the setup."
+ ],
+ "outro": {
+  "seg": 9,
+  "big": "SEND",
+  "small": "this to the friend who quits right before the good trade"
+ }
+}

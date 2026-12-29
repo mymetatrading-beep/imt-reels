@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "ember",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "ORDER FLOW QUIZ",
+   "question": "Holiday session. Nasdaq breaks the high on a big candle, but volume is half of a normal day. What do you do?",
+   "options": [
+    "Buy it: big candle, strong move",
+    "Half size, or no trade",
+    "Double size: it's moving fast"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

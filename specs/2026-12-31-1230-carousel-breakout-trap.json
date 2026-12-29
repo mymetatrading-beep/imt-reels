@@ -1,0 +1,166 @@
+{
+ "format": "carousel",
+ "theme": "cyan",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "BREAKOUT OR TRAP",
+   "title": [
+    "The candle looks",
+    "the same.",
+    "The VOLUME doesn't."
+   ],
+   "pink": [
+    2
+   ],
+   "sub": "This week's most-watched Reel, slide by slide. Same break of the high, two endings."
+  },
+  {
+   "kind": "point",
+   "num": 1,
+   "title": "Wait for the close.",
+   "body": "A wick above the high is a question, not an answer. Most failed breakouts never close outside the range: they poke, grab the stops and fall back.",
+   "tip": "Step 1: the candle closes above the high."
+  },
+  {
+   "kind": "point",
+   "num": 2,
+   "title": "Real: effort AND result.",
+   "body": "DAX breaks 26,460. Buyers lift the offer row after row and every tick of buying pays: new prices keep trading above.",
+   "footprint": {
+    "rows": [
+     [
+      26466,
+      40,
+      180
+     ],
+     [
+      26465,
+      120,
+      520
+     ],
+     [
+      26464,
+      110,
+      470
+     ],
+     [
+      26463,
+      100,
+      420
+     ],
+     [
+      26462,
+      140,
+      300
+     ],
+     [
+      26461,
+      160,
+      220
+     ],
+     [
+      26460,
+      150,
+      190
+     ]
+    ],
+    "sell_imb": [],
+    "buy_imb": [
+     1,
+     2,
+     3
+    ],
+    "poc": 1,
+    "label": "Buyers lift it, price follows"
+   },
+   "tip": "Volume up, price keeps moving = go."
+  },
+  {
+   "kind": "point",
+   "num": 3,
+   "title": "Trap: effort, NO result.",
+   "body": "Same break of 26,460. Then 1,330 contracts lift the offer at 26,462-26,463 and 26,464 barely trades. A seller is absorbing every buyer.",
+   "footprint": {
+    "rows": [
+     [
+      26464,
+      15,
+      10
+     ],
+     [
+      26463,
+      220,
+      680
+     ],
+     [
+      26462,
+      210,
+      650
+     ],
+     [
+      26461,
+      200,
+      300
+     ],
+     [
+      26460,
+      180,
+      240
+     ],
+     [
+      26459,
+      160,
+      200
+     ],
+     [
+      26458,
+      140,
+      170
+     ]
+    ],
+    "sell_imb": [],
+    "buy_imb": [
+     1,
+     2
+    ],
+    "poc": 1,
+    "label": "1,330 lifted. Nothing above."
+   },
+   "tip": "Big volume, no progress = stay out."
+  },
+  {
+   "kind": "point",
+   "num": 4,
+   "title": "Then the trap closes.",
+   "body": "Price closes back inside the range and every buyer above the high is offside. Their stops sit just under the breakout candle: that is the fuel for the move down.",
+   "tip": "Back inside the range: no long. Wait."
+  },
+  {
+   "kind": "rule",
+   "title": "THE RULE",
+   "items": [
+    [
+     "Close ",
+     "ABOVE",
+     " the high"
+    ],
+    [
+     "Volume with ",
+     "PROGRESS",
+     ""
+    ],
+    [
+     "Effort, no result = ",
+     "NO TRADE",
+     ""
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "SEND IT",
+   "sub": "To the friend who chased the last breakout."
+  }
+ ]
+}

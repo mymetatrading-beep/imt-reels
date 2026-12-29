@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "cyan",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "RISK QUIZ",
+   "question": "Last trading day of the year. You are +4R for the week. A setup shows up at lunch, on thin volume. What do you do?",
+   "options": [
+    "Take it, full size",
+    "Skip it: protect the week",
+    "Take it with double size"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

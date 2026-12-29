@@ -1,0 +1,14 @@
+{
+ "format": "story",
+ "theme": "ember",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "Thin market, small size.",
+   "explain": "With half the usual volume, a few orders move price a lot. Candles look strong, slippage grows and stops get run. Less liquidity means less size, or no trade at all.",
+   "footer": "After two losses, take the third? Today's 15:30 Reel on our profile."
+  }
+ ]
+}
