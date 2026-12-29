@@ -124,5 +124,13 @@
    "vix-zone-reale",
    "scenari"
   ]
+ },
+ {
+  "date": "2026-12-29",
+  "count": 2,
+  "types": [
+   "dax-vs-nasdaq",
+   "wti-energia"
+  ]
  }
 ]
