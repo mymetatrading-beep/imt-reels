@@ -10,5 +10,10 @@
   "buffer_id": "6b3141cc463a1e367875f6b3",
   "youtube_alerted": true,
   "youtube_scheduled_at": "2026-12-29T18:48:00+01:00",
-  "buffer_id_youtube": "6b338c1828d87333060183c8"
+  "buffer_id_youtube": "6b338c1828d87333060183c8",
+  "instagram_result": "sent",
+  "instagram_link": "https://www.instagram.com/reel/DhiTLweOWHo/",
+  "youtube_result": "error",
+  "youtube_error": "This post would go over this channel's daily posting limit, so it wasn't published. To publish it, retry it on another day, or schedule fewer posts a day for this channel.",
+  "youtube_failed": true
 }
