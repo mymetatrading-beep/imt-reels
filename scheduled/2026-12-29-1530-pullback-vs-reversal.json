@@ -8,7 +8,7 @@
   "hook_type": "contrarian",
   "youtube_at": "2026-12-29T18:30:00+01:00",
   "buffer_id": "6b3141cc463a1e367875f6b3",
-  "youtube_waiting": true,
-  "youtube_retry_at": "2026-12-29T04:48:54+00:00",
-  "youtube_alerted": true
+  "youtube_alerted": true,
+  "youtube_scheduled_at": "2026-12-29T18:48:00+01:00",
+  "buffer_id_youtube": "6b338c1828d87333060183c8"
 }
