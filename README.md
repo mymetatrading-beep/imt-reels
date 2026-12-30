@@ -177,3 +177,10 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Visualizzazioni dei suoi Reel viste il 23/12: liste 46,8K e 40,9K (altre 4,6-16,7K), confronto 28,9K, faccia in alto + grafico 3-12K.
 - `ready/`: Reel delle 15:30 gia' pronti e approvati, da spostare in queue/ nel loro giorno.
 - Verifica del martedi': confrontare i 3 formati (views, % che resta dopo 3 s, condivisioni) e dare piu' spazio al migliore.
+
+## YOUTUBE MAI VUOTO (dal 31/12/2026, approvato da Glauco; ha la precedenza sulle regole precedenti)
+- Ogni giorno deve uscire almeno 1 Short. Il 29/12 Buffer l'ha rifiutato per il limite, il 30/12 non e' mai entrato in Buffer e nessuno e' stato avvisato.
+- `buffer_sync.py`: QUALSIASI rifiuto di Buffer ora fa riprovare ogni 2 ore e manda l'avviso (`youtube_last_error`). Con un errore di rete non riprova (rischio doppioni) ma avvisa.
+- L'attivita' "Controllo Telegram IMT" (8:00) controlla anche YouTube: se per oggi non c'e' uno Short sicuro lo programma da Metricool alle 17:00. PRIMA scrive nel file del Reel `"no_youtube": true, "youtube_via": "metricool", "youtube_at": "..."` e fa push, POI crea il post in Metricool, e infine aggiunge `"metricool_id"`.
+- Metricool gratuito: max 20 post al mese, quindi e' la riserva, non il canale fisso.
+- Recuperati cosi' il 31/12: resolutions (31/12), pullback-vs-reversal (01/01), third-setup (02/01), tutti alle 17:00.

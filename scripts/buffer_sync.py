@@ -357,7 +357,20 @@ def add_youtube(f, post, chans):
                 post["youtube_alerted"] = True
                 ALERTS.append(f"{os.path.basename(f)}: Short rifiutato da Buffer (limite), riprovo ogni 2 ore")
         else:
+            # dal 31/12/2026: nessun rifiuto resta muto (il 30/12 lo Short era sparito senza avviso)
             print(f"ERRORE YouTube {f}: {e}", file=sys.stderr)
+            post["youtube_last_error"] = str(e)[:300]
+            if isinstance(e, OSError):
+                # rete/timeout: Buffer potrebbe averlo preso lo stesso, quindi niente nuovo tentativo (doppioni)
+                post["no_youtube"] = True
+                post["youtube_missed"] = True
+                ALERTS.append(f"{os.path.basename(f)}: Short, esito incerto per errore di rete ({e}): controllare in Buffer")
+            else:
+                post["youtube_waiting"] = True
+                post["youtube_retry_at"] = (now.replace(microsecond=0) + YT_RETRY).isoformat()
+                if not post.get("youtube_alerted"):
+                    post["youtube_alerted"] = True
+                    ALERTS.append(f"{os.path.basename(f)}: Short rifiutato da Buffer ({e}), riprovo ogni 2 ore")
         post.pop("youtube_scheduled_at", None)
         json.dump(post, open(f, "w"), indent=2, ensure_ascii=False)
         return False
