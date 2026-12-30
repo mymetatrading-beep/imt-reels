@@ -132,5 +132,14 @@
    "dax-vs-nasdaq",
    "wti-energia"
   ]
+ },
+ {
+  "date": "2026-12-30",
+  "count": 3,
+  "types": [
+   "sp500-range",
+   "oro-vs-rendimento10y",
+   "verbali-fed-didattico"
+  ]
  }
 ]
