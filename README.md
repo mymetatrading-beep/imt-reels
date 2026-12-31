@@ -188,4 +188,5 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 ## 6 REEL DAL VIDEO LUNGO 2 (31/12/2026 - 05/01/2027, approvati da Glauco)
 - Fonte: "Right Zone, Wrong Click" (lLUZNqUfVHs). 31/12 dont-buy-yet, 01/01 effort-result, 02/01 three-mistakes, 03/01 pause-reversal, 04/01 leave-zone, 05/01 before-click. Instagram 17:00 da Buffer; YouTube da Metricool alle 19:00 fino al 02/01, poi alle 17:00. Gia' montati e stretti: non ripassarli da `tighten.py`, `feed_safe.py` o `formati.py`.
 - Telegram: nei giorni con la faccia va sul canale lo Short automatico col suo teaser, anche se esce da Metricool. `"no_telegram": true` = Short recuperato, senza teaser suo: non va su Telegram.
-- Dopo il 05/01 servono i nuovi reel con la faccia (copioni 9-15 dicembre: 1, 2, 3, 4, 6, 7 + Footprint), ancora da girare.
+- Aggiunti il 31/12: 06/01 right-zone, 07/01 just-watch (17:00 su entrambi).
+- Dopo il 07/01 servono i nuovi reel con la faccia (copioni 9-15 dicembre: 1, 2, 3, 4, 6, 7 + Footprint), ancora da girare.
