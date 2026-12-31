@@ -218,7 +218,7 @@ def face_day_rule(title, published):
         try:
             p = json.load(open(path)); at = p.get("youtube_at")
             # dal 31/12/2026 contano anche gli Short usciti da Metricool (hanno "no_youtube" solo per Buffer)
-            if not at or (p.get("no_youtube") and p.get("youtube_via") != "metricool") or rome_time(at).date() != day:
+            if not at or (p.get("no_youtube") and p.get("youtube_via") not in ("metricool", "studio")) or rome_time(at).date() != day:
                 continue
             if p.get("no_telegram"):       # Short senza teaser suo: mai su Telegram
                 if norm(title) == (p.get("caption") or "").strip().split("\n")[0].strip()[:88].rstrip():

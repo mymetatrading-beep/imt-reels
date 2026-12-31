@@ -190,3 +190,10 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - Telegram: nei giorni con la faccia va sul canale lo Short automatico col suo teaser, anche se esce da Metricool. `"no_telegram": true` = Short recuperato, senza teaser suo: non va su Telegram.
 - Aggiunti il 31/12: 06/01 right-zone, 07/01 just-watch (17:00 su entrambi).
 - Dopo il 07/01 servono i nuovi reel con la faccia (copioni 9-15 dicembre: 1, 2, 3, 4, 6, 7 + Footprint), ancora da girare.
+
+## SHORT SU YOUTUBE DAL 31/12/2026: SI PROGRAMMANO DA YOUTUBE STUDIO (ha la precedenza su TUTTE le regole precedenti per YouTube)
+- Buffer gratuito NON pubblica piu' in automatico su YouTube (errore del 31/12: "Automatic publishing to YouTube is not available on the Free plan right now"). Instagram da Buffer continua normalmente.
+- Metricool gratuito fa pubblicare solo 4 video YouTube al mese (errore del 31/12), non 20: e' solo una riserva.
+- Gli Short si caricano e programmano in YouTube Studio dal browser integrato del computer di Glauco. Nel file del Reel: `"no_youtube": true, "youtube_via": "studio", "youtube_at": "...", "youtube_id": "..."`. Quando esce, l'id compare in `telegram/youtube_seen.json`: e' la prova che e' uscito davvero.
+- Gia' programmati e confermati da Studio: con la faccia dal 31/12 al 07/01 alle 19:00; recuperi pullback-vs-reversal 01/01 17:00 e third-setup 02/01 17:00. I post YouTube rimasti in Metricool per quei giorni sono BOZZE: non riattivarli (doppioni).
+- Dall'08/01 YouTube e' scoperto finche' non si caricano altri Short in Studio.

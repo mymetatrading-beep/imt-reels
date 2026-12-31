@@ -13,5 +13,6 @@
   "youtube_last_error": "Buffer ha rifiutato il post: Automatic publishing to YouTube is not available on the Free plan right now. Use notification scheduling (Notify Me) instead, or upgrade your plan.",
   "youtube_alerted": true,
   "no_youtube": true,
-  "youtube_via": "studio"
+  "youtube_via": "studio",
+  "youtube_id": "W9I4_Y1iPHw"
 }
