@@ -217,7 +217,12 @@ def face_day_rule(title, published):
     for path in glob.glob("published/*.json") + glob.glob("scheduled/*.json") + glob.glob("queue/*.json"):
         try:
             p = json.load(open(path)); at = p.get("youtube_at")
-            if not at or p.get("no_youtube") or rome_time(at).date() != day:
+            # dal 31/12/2026 contano anche gli Short usciti da Metricool (hanno "no_youtube" solo per Buffer)
+            if not at or (p.get("no_youtube") and p.get("youtube_via") != "metricool") or rome_time(at).date() != day:
+                continue
+            if p.get("no_telegram"):       # Short senza teaser suo: mai su Telegram
+                if norm(title) == (p.get("caption") or "").strip().split("\n")[0].strip()[:88].rstrip():
+                    return False
                 continue
             is_face = p.get("hook_type") == "face"
             face, other = face or is_face, other or not is_face

@@ -11,5 +11,6 @@
   "instagram_result": "sent",
   "instagram_link": "https://www.instagram.com/reel/Dhk3-tqPlKs/",
   "no_youtube": true,
-  "youtube_via": "metricool"
+  "youtube_via": "metricool",
+  "no_telegram": true
 }

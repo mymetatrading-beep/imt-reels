@@ -184,3 +184,8 @@ Esempio: `{"send_at": "2026-11-25T12:30:00+01:00", "text": "<b>Titolo</b>\nTesto
 - L'attivita' "Controllo Telegram IMT" (8:00) controlla anche YouTube: se per oggi non c'e' uno Short sicuro lo programma da Metricool alle 17:00. PRIMA scrive nel file del Reel `"no_youtube": true, "youtube_via": "metricool", "youtube_at": "..."` e fa push, POI crea il post in Metricool, e infine aggiunge `"metricool_id"`.
 - Metricool gratuito: max 20 post al mese, quindi e' la riserva, non il canale fisso.
 - Recuperati cosi' il 31/12: resolutions (31/12), pullback-vs-reversal (01/01), third-setup (02/01), tutti alle 17:00.
+
+## 6 REEL DAL VIDEO LUNGO 2 (31/12/2026 - 05/01/2027, approvati da Glauco)
+- Fonte: "Right Zone, Wrong Click" (lLUZNqUfVHs). 31/12 dont-buy-yet, 01/01 effort-result, 02/01 three-mistakes, 03/01 pause-reversal, 04/01 leave-zone, 05/01 before-click. Instagram 17:00 da Buffer; YouTube da Metricool alle 19:00 fino al 02/01, poi alle 17:00. Gia' montati e stretti: non ripassarli da `tighten.py`, `feed_safe.py` o `formati.py`.
+- Telegram: nei giorni con la faccia va sul canale lo Short automatico col suo teaser, anche se esce da Metricool. `"no_telegram": true` = Short recuperato, senza teaser suo: non va su Telegram.
+- Dopo il 05/01 servono i nuovi reel con la faccia (copioni 9-15 dicembre: 1, 2, 3, 4, 6, 7 + Footprint), ancora da girare.
