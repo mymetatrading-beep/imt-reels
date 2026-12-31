@@ -1,0 +1,163 @@
+{
+ "format": "carousel",
+ "theme": "emerald",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "PULLBACK OR REVERSAL",
+   "title": [
+    "Same red candles.",
+    "Opposite trade.",
+    "Read the VOLUME."
+   ],
+   "pink": [
+    2
+   ],
+   "sub": "One of this week's most-watched Reels, now with the footprint. Save it for the next dip."
+  },
+  {
+   "kind": "point",
+   "num": 1,
+   "title": "Same drop. Two stories.",
+   "body": "Three red candles from the high. On a candle chart a pullback and a reversal look identical. The volume underneath them doesn't.",
+   "tip": "Never judge the drop by candle size."
+  },
+  {
+   "kind": "point",
+   "num": 2,
+   "title": "Pullback: the drop goes QUIET.",
+   "body": "DAX slips from 26,566 to 26,560 and sellers barely show up. Volume shrinks tick after tick, no imbalance anywhere: nobody is pressing.",
+   "footprint": {
+    "rows": [
+     [
+      26566,
+      60,
+      40
+     ],
+     [
+      26565,
+      70,
+      48
+     ],
+     [
+      26564,
+      65,
+      50
+     ],
+     [
+      26563,
+      55,
+      40
+     ],
+     [
+      26562,
+      40,
+      30
+     ],
+     [
+      26561,
+      25,
+      20
+     ],
+     [
+      26560,
+      10,
+      15
+     ]
+    ],
+    "sell_imb": [],
+    "buy_imb": [],
+    "poc": 1,
+    "label": "Volume dries up into the low"
+   },
+   "tip": "Quiet drop = look for the long."
+  },
+  {
+   "kind": "point",
+   "num": 3,
+   "title": "Reversal: the drop gets LOUD.",
+   "body": "Same move, same prices. This time sellers hit the bid at 26,562-26,564 with 3 stacked sell imbalances, and the heaviest row sits low in the bar.",
+   "footprint": {
+    "rows": [
+     [
+      26566,
+      180,
+      90
+     ],
+     [
+      26565,
+      250,
+      110
+     ],
+     [
+      26564,
+      510,
+      120
+     ],
+     [
+      26563,
+      560,
+      100
+     ],
+     [
+      26562,
+      600,
+      130
+     ],
+     [
+      26561,
+      330,
+      120
+     ],
+     [
+      26560,
+      300,
+      60
+     ]
+    ],
+    "sell_imb": [
+     2,
+     3,
+     4
+    ],
+    "buy_imb": [],
+    "poc": 4,
+    "label": "3 stacked sell imbalances"
+   },
+   "tip": "Expanding sell volume = sellers in control."
+  },
+  {
+   "kind": "point",
+   "num": 4,
+   "title": "The tell: the last low.",
+   "body": "On the pullback, price turns before the last low and the first green candle has more volume than the red ones. On the reversal, the last low breaks on the loudest bar of the drop.",
+   "tip": "Last low breaks on volume = stay out."
+  },
+  {
+   "kind": "rule",
+   "title": "THE RULE",
+   "items": [
+    [
+     "Quiet drop = ",
+     "PULLBACK",
+     ""
+    ],
+    [
+     "Loud drop = ",
+     "REVERSAL",
+     ""
+    ],
+    [
+     "Judge the ",
+     "VOLUME",
+     ", not the candle"
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "SEND IT",
+   "sub": "To the friend who calls every red candle a reversal."
+  }
+ ]
+}

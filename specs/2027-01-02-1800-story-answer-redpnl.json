@@ -1,0 +1,14 @@
+{
+ "format": "story",
+ "theme": "emerald",
+ "slides": [
+  {
+   "kind": "answer",
+   "kicker": "QUIZ ANSWER",
+   "correct": "B",
+   "answer": "Let the chart decide.",
+   "explain": "Sellers are fading and the stop is untouched. Closing on a red number and widening the stop are both feelings. The stop you already set is the exit.",
+   "footer": "Your PnL is not your stop: today's 15:30 Reel on our profile."
+  }
+ ]
+}

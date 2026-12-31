@@ -1,0 +1,294 @@
+{
+ "format": "voice",
+ "tts": "2027-01-02-1530-pnl-not-stop",
+ "voice": "en-US-AndrewNeural",
+ "hook_type": "contrarian",
+ "layout": "trade",
+ "theme": "emerald",
+ "music": "cinematic",
+ "captions": [
+  "The number turns red, and you close. That's not a stop. That's fear.",
+  "Stay to the end. I'll show you what the chart was saying while you panicked.",
+  "Nasdaq drops back into the morning low, and the selling slows down. Long, 20 point stop.",
+  "First it goes against you. -12 points. Your heart is racing.",
+  "But look at the volume. Every red candle is smaller and quieter. Sellers are running out.",
+  "You close anyway. -0.6R. The stop was never touched.",
+  "Ten minutes later it hits the target. +2R, without you.",
+  "The rule: exit when the chart breaks your idea, not when the number scares you.",
+  "Your stop lives on the chart. Not on your PnL.",
+  "Send this to the friend who closes every trade at the first red tick."
+ ],
+ "gaps": [
+  0.3,
+  0.3,
+  0.35,
+  0.35,
+  0.35,
+  0.4,
+  0.4,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "Red",
+    "number?"
+   ],
+   "size": 100
+  },
+  {
+   "words": [
+    "It's",
+    "NOT",
+    "your",
+    "STOP."
+   ],
+   "size": 88,
+   "pink": [
+    3
+   ],
+   "underline": 3
+  }
+ ],
+ "keywords": [
+  [
+   3,
+   "HEART RACING",
+   "silver"
+  ],
+  [
+   4,
+   "SELLERS FADING",
+   "pink"
+  ],
+  [
+   6,
+   "+2R WITHOUT YOU",
+   "silver"
+  ]
+ ],
+ "chart": {
+  "instrument": "NASDAQ · 1 MIN · VOLUME",
+  "x1": 690,
+  "history": 16,
+  "yrange": [
+   26,
+   96
+  ],
+  "pre": 3,
+  "reveal": [
+   [
+    1,
+    2
+   ],
+   [
+    3,
+    3
+   ],
+   [
+    1,
+    4
+   ],
+   [
+    1,
+    5
+   ],
+   [
+    6,
+    6
+   ]
+  ],
+  "ohlc": [
+   [
+    70,
+    71,
+    64,
+    65
+   ],
+   [
+    65,
+    66,
+    58,
+    59
+   ],
+   [
+    59,
+    60,
+    52,
+    53
+   ],
+   [
+    53,
+    54,
+    48,
+    51
+   ],
+   [
+    51,
+    52,
+    44,
+    45
+   ],
+   [
+    45,
+    46,
+    40,
+    41
+   ],
+   [
+    41,
+    42,
+    38.5,
+    39.5
+   ],
+   [
+    39.5,
+    40.5,
+    38,
+    38.5
+   ],
+   [
+    38.5,
+    47,
+    38,
+    46.5
+   ],
+   [
+    46.5,
+    56,
+    46,
+    55
+   ],
+   [
+    55,
+    63,
+    54,
+    62
+   ],
+   [
+    62,
+    72,
+    61,
+    71
+   ],
+   [
+    71,
+    80,
+    70,
+    79
+   ],
+   [
+    79,
+    90,
+    78,
+    89
+   ],
+   [
+    89,
+    92,
+    87,
+    90.5
+   ]
+  ],
+  "levels": [
+   {
+    "value": 50,
+    "label": "LONG 27,520",
+    "kind": "gold",
+    "seg": 2,
+    "at": 0.6,
+    "until": 7
+   },
+   {
+    "value": 30,
+    "label": "STOP 27,500",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.8,
+    "until": 7
+   },
+   {
+    "value": 90,
+    "label": "TARGET +2R 27,560",
+    "kind": "gold",
+    "seg": 2,
+    "at": 0.95,
+    "until": 7
+   },
+   {
+    "value": 38,
+    "label": "YOU CLOSE 27,508",
+    "kind": "silver",
+    "seg": 5,
+    "at": 0.2,
+    "until": 7
+   }
+  ],
+  "markers": [
+   {
+    "candle": 7,
+    "y": 38,
+    "label": "SELLERS FADING",
+    "kind": "pink",
+    "seg": 4,
+    "at": 0.4,
+    "side": "left",
+    "until": 5
+   }
+  ],
+  "hit": {
+   "seg": 6,
+   "at": 0.7
+  },
+  "axis": {
+   "value": 50,
+   "price": 27520,
+   "per_unit": 1.0
+  }
+ },
+ "pnl": {
+  "seg": 2,
+  "until": 8,
+  "from": 0,
+  "to": 2.0,
+  "unit": "R",
+  "points": [
+   [
+    2,
+    0.9,
+    0
+   ],
+   [
+    3,
+    0.9,
+    -0.6
+   ],
+   [
+    4,
+    0.9,
+    -0.5
+   ],
+   [
+    5,
+    0.5,
+    -0.6
+   ],
+   [
+    6,
+    0.95,
+    2.0
+   ]
+  ]
+ },
+ "rule": [
+  7,
+  "Exit on the CHART.",
+  "Not on the NUMBER."
+ ],
+ "outro": {
+  "seg": 9,
+  "big": "SEND",
+  "small": "this to the friend who closes every trade at the first red tick"
+ }
+}

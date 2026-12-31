@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "emerald",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "RISK QUIZ",
+   "question": "Nasdaq long, 20 point stop. You are 12 points red, but every red candle is smaller and quieter. What do you do?",
+   "options": [
+    "Close it: it's red",
+    "Hold: stop and idea intact",
+    "Move the stop lower"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

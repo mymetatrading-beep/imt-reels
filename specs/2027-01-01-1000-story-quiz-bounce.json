@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "imt",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "BOUNCE QUIZ",
+   "question": "Gold drops for an hour, then bounces off the low. The green candles look strong, but volume is half of the drop. What do you do?",
+   "options": [
+    "Buy the bounce now",
+    "Wait: nobody is paying for it",
+    "Short it at market"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

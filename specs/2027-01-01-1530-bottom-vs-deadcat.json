@@ -1,0 +1,275 @@
+{
+ "format": "versus",
+ "tts": "2027-01-01-1530-bottom-vs-deadcat",
+ "a": "BOTTOM",
+ "b": "DEAD CAT",
+ "music": "dark_trap",
+ "theme": "imt",
+ "hook_type": "contrarian",
+ "level": 34,
+ "level_label": "LOW",
+ "range": [
+  20,
+  92
+ ],
+ "captions": [
+  "Real bottom, versus dead cat bounce. Same bounce, opposite trade.",
+  "Both bounce hard off the low. On the chart, they look the same.",
+  "At the end, the one detail that tells them apart.",
+  "Left side: volume grows on the green candles, and the next dip holds higher.",
+  "Right side: the bounce comes on thin volume. Just sellers taking profit.",
+  "So the left one turns into a trend. And the right one makes a new low.",
+  "The rule: a bounce nobody pays for, is not a bottom. Don't catch it.",
+  "Send this to the friend who always catches the falling knife."
+ ],
+ "keys": [
+  "bottom",
+  "bounce",
+  "volume",
+  "grows",
+  "higher",
+  "thin",
+  "profit",
+  "trend",
+  "low",
+  "knife"
+ ],
+ "common": [
+  [
+   82,
+   84,
+   74,
+   76
+  ],
+  [
+   76,
+   77,
+   66,
+   68
+  ],
+  [
+   68,
+   70,
+   56,
+   58
+  ],
+  [
+   58,
+   60,
+   46,
+   48
+  ],
+  [
+   48,
+   49,
+   34,
+   37
+  ],
+  [
+   37,
+   46,
+   35,
+   44
+  ],
+  [
+   44,
+   48,
+   42,
+   47
+  ]
+ ],
+ "common_vol": [
+  42,
+  48,
+  55,
+  62,
+  84,
+  58,
+  50
+ ],
+ "vol_at": [
+  3,
+  0
+ ],
+ "focus": [
+  [
+   3,
+   4,
+   0
+  ],
+  [
+   4,
+   5,
+   1
+  ]
+ ],
+ "panels": [
+  {
+   "from": [
+    3,
+    0.2
+   ],
+   "to": [
+    5,
+    0.4
+   ],
+   "after": [
+    [
+     47,
+     55,
+     46,
+     54
+    ],
+    [
+     54,
+     61,
+     53,
+     60
+    ],
+    [
+     60,
+     61,
+     54,
+     56
+    ],
+    [
+     56,
+     58,
+     53,
+     57
+    ],
+    [
+     57,
+     66,
+     56,
+     65
+    ],
+    [
+     65,
+     74,
+     64,
+     73
+    ]
+   ],
+   "vol": [
+    70,
+    78,
+    40,
+    34,
+    82,
+    88
+   ],
+   "hot": [
+    7,
+    8,
+    11
+   ],
+   "labels": [
+    {
+     "t": "BUYERS STEP IN",
+     "at": [
+      3,
+      0.5
+     ],
+     "until": [
+      5,
+      0
+     ],
+     "y": 735
+    },
+    {
+     "t": "BOTTOM",
+     "pink": true,
+     "at": [
+      5,
+      0.2
+     ],
+     "y": 735
+    }
+   ]
+  },
+  {
+   "from": [
+    4,
+    0.1
+   ],
+   "to": [
+    5,
+    1.0
+   ],
+   "after": [
+    [
+     47,
+     52,
+     46,
+     51
+    ],
+    [
+     51,
+     54,
+     50,
+     52
+    ],
+    [
+     52,
+     53,
+     47,
+     48
+    ],
+    [
+     48,
+     49,
+     38,
+     40
+    ],
+    [
+     40,
+     41,
+     30,
+     32
+    ],
+    [
+     32,
+     33,
+     24,
+     26
+    ]
+   ],
+   "vol": [
+    22,
+    18,
+    30,
+    66,
+    80,
+    86
+   ],
+   "hot": [
+    7,
+    8
+   ],
+   "labels": [
+    {
+     "t": "THIN VOLUME",
+     "at": [
+      4,
+      0.4
+     ],
+     "until": [
+      5,
+      0.5
+     ],
+     "y": 735
+    },
+    {
+     "t": "DEAD CAT",
+     "pink": true,
+     "at": [
+      5,
+      0.6
+     ],
+     "y": 735
+    }
+   ]
+  }
+ ]
+}
