@@ -141,5 +141,13 @@
    "oro-vs-rendimento10y",
    "verbali-fed-didattico"
   ]
+ },
+ {
+  "date": "2026-12-31",
+  "count": 2,
+  "types": [
+   "nasdaq-vs-10y",
+   "barre-variazioni"
+  ]
  }
 ]
