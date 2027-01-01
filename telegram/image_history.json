@@ -149,5 +149,13 @@
    "nasdaq-vs-10y",
    "barre-variazioni"
   ]
+ },
+ {
+  "date": "2027-01-01",
+  "count": 2,
+  "types": [
+   "vix-zone",
+   "oro-vs-dollaro"
+  ]
  }
 ]
