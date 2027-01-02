@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "ember",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "RISK QUIZ",
+   "question": "DAX long, 20 point stop, target 60 points away. You're +10 and want to take half off. Where does the partial go?",
+   "options": [
+    "Right now, at +10",
+    "Where order flow changes",
+    "Never take partials"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

@@ -1,0 +1,294 @@
+{
+ "format": "voice",
+ "tts": "2027-01-05-1530-early-partial-v2",
+ "voice": "en-US-AndrewNeural",
+ "captions": [
+  "Taking profit early isn't safe. It kills your best trades.",
+  "At the end, where the partial really belongs.",
+  "DAX long off the morning low. 20 point stop, target 60 higher.",
+  "10 points in, I panic. Half off, stop to entry.",
+  "Price dips to the entry. The rest is stopped at zero.",
+  "But sellers hit that dip hard, and price makes no new low. Absorption.",
+  "Then it runs all the way to the target. Without me.",
+  "The fix: take the partial where order flow changes. At a level, never at a feeling.",
+  "Send this to the friend who takes half off at +10, every time."
+ ],
+ "hook_type": "contrarian",
+ "layout": "myth",
+ "theme": "ember",
+ "music": "synthwave",
+ "gaps": [
+  0.3,
+  0.3,
+  0.3,
+  0.35,
+  0.35,
+  0.3,
+  0.4,
+  0.4
+ ],
+ "hook": [
+  {
+   "words": [
+    "Taking",
+    "profit",
+    "early"
+   ],
+   "size": 104
+  },
+  {
+   "words": [
+    "isn't",
+    "SAFE."
+   ],
+   "size": 112,
+   "pink": [
+    1
+   ],
+   "underline": 1
+  }
+ ],
+ "keywords": [],
+ "chart": {
+  "instrument": "DAX \u00b7 2 MIN \u00b7 CANDLES + DELTA",
+  "x1": 790,
+  "history": 14,
+  "yrange": [
+   12,
+   160
+  ],
+  "pre": 5,
+  "reveal": [
+   [
+    2,
+    3
+   ],
+   [
+    2,
+    4
+   ],
+   [
+    7,
+    6
+   ]
+  ],
+  "ohlc": [
+   [
+    62,
+    64,
+    55,
+    57
+   ],
+   [
+    57,
+    59,
+    48,
+    50
+   ],
+   [
+    50,
+    52,
+    36,
+    39
+   ],
+   [
+    39,
+    44,
+    37,
+    42
+   ],
+   [
+    42,
+    43,
+    38,
+    40
+   ],
+   [
+    40,
+    46,
+    39,
+    45
+   ],
+   [
+    45,
+    51,
+    44,
+    50
+   ],
+   [
+    50,
+    51,
+    43,
+    44
+   ],
+   [
+    44,
+    45,
+    37,
+    39
+   ],
+   [
+    39,
+    47,
+    38,
+    46
+   ],
+   [
+    46,
+    55,
+    45,
+    54
+   ],
+   [
+    54,
+    63,
+    52,
+    62
+   ],
+   [
+    62,
+    72,
+    60,
+    70
+   ],
+   [
+    70,
+    82,
+    68,
+    80
+   ],
+   [
+    80,
+    92,
+    78,
+    90
+   ],
+   [
+    90,
+    101,
+    88,
+    99
+   ]
+  ],
+  "delta": [
+   -200,
+   -350,
+   -500,
+   300,
+   -100,
+   250,
+   320,
+   -180,
+   -620,
+   400,
+   380,
+   420,
+   450,
+   390,
+   410,
+   350
+  ],
+  "levels": [
+   {
+    "value": 40,
+    "label": "LONG 26,540",
+    "kind": "gold",
+    "seg": 2,
+    "at": 0.4
+   },
+   {
+    "value": 20,
+    "label": "STOP 26,520",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.7
+   },
+   {
+    "value": 100,
+    "label": "TARGET 26,600",
+    "kind": "silver",
+    "seg": 2,
+    "at": 0.9
+   }
+  ],
+  "markers": [
+   {
+    "candle": 6,
+    "y": 51,
+    "label": "HALF OFF +10",
+    "kind": "pink",
+    "seg": 3,
+    "at": 0.5,
+    "side": "up",
+    "until": 6
+   },
+   {
+    "candle": 8,
+    "y": 37,
+    "label": "STOPPED AT ZERO",
+    "kind": "silver",
+    "seg": 4,
+    "at": 0.6,
+    "side": "down",
+    "until": 5
+   },
+   {
+    "candle": 8,
+    "y": 37,
+    "label": "ABSORPTION",
+    "kind": "pink",
+    "seg": 5,
+    "at": 0.5,
+    "side": "down"
+   },
+   {
+    "candle": 15,
+    "y": 101,
+    "label": "+3R WITHOUT YOU",
+    "kind": "pink",
+    "seg": 6,
+    "at": 0.7,
+    "side": "up"
+   }
+  ],
+  "bubbles": [
+   {
+    "candle": 8,
+    "y": 39,
+    "r": 26,
+    "buy": false,
+    "seg": 5,
+    "at": 0.2
+   }
+  ],
+  "hit": {
+   "seg": 4,
+   "at": 0.6
+  },
+  "axis": {
+   "value": 40,
+   "price": 26540,
+   "per_unit": 1.0
+  }
+ },
+ "myth": {
+  "myth": [
+   1,
+   "Early partial = safe"
+  ],
+  "reality": [
+   6,
+   "It shrinks your winner"
+  ]
+ },
+ "rule": [
+  7,
+  "Partial at a LEVEL.",
+  "Never at a feeling."
+ ],
+ "outro": {
+  "seg": 8,
+  "big": "SEND",
+  "small": "this to the friend who takes half at +10"
+ }
+}

@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "violet",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "MINDSET QUIZ",
+   "question": "Slow open. Volume at half of normal and no level touched for 40 minutes. What's the plan?",
+   "options": [
+    "Trade smaller, trade more",
+    "Wait for a level + volume",
+    "Switch to another market"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

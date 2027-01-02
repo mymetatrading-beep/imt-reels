@@ -1,0 +1,17 @@
+{
+ "format": "story",
+ "theme": "amber",
+ "slides": [
+  {
+   "kind": "quiz",
+   "kicker": "GOLD QUIZ",
+   "question": "Gold breaks the high after a long run. The breakout candle has the biggest volume of the whole move. What do you do?",
+   "options": [
+    "Buy the breakout now",
+    "Don't chase: wait",
+    "Short it right away"
+   ],
+   "footer": "Answer drops later today. Pick yours now."
+  }
+ ]
+}

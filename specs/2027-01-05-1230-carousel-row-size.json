@@ -1,0 +1,155 @@
+{
+ "format": "carousel",
+ "theme": "ember",
+ "slides": [
+  {
+   "kind": "cover",
+   "kicker": "ROW SIZE",
+   "title": [
+    "Same DAX bar.",
+    "Wrong row size.",
+    "The VOID vanishes."
+   ],
+   "pink": [
+    2
+   ],
+   "sub": "One of this week's most-watched Reels, now with real numbers. Check your settings before the next session."
+  },
+  {
+   "kind": "point",
+   "num": 1,
+   "title": "Big rows average it out.",
+   "body": "With 5-point rows, a price where thousands traded and a price where nobody traded end up in the same row. The thin spot simply disappears.",
+   "tip": "The chart isn't lying. Your settings are."
+  },
+  {
+   "kind": "point",
+   "num": 2,
+   "title": "5-point rows: looks balanced.",
+   "body": "DAX, 26,505 to 26,520. Every row is heavy, bid and ask close to each other, no imbalance anywhere. Nothing to trade here.",
+   "footprint": {
+    "rows": [
+     [
+      26520,
+      820,
+      760
+     ],
+     [
+      26515,
+      900,
+      870
+     ],
+     [
+      26510,
+      880,
+      910
+     ],
+     [
+      26505,
+      760,
+      800
+     ]
+    ],
+    "sell_imb": [],
+    "buy_imb": [],
+    "poc": 1,
+    "label": "5-point rows: nothing to see"
+   },
+   "tip": "Balanced-looking isn't balanced."
+  },
+  {
+   "kind": "point",
+   "num": 3,
+   "title": "1-point rows: there's a VOID.",
+   "body": "Same bar, same volume. Now 26,509-26,512 barely traded: price crossed it in seconds. And both edges of the void carry an imbalance.",
+   "footprint": {
+    "rows": [
+     [
+      26514,
+      130,
+      140
+     ],
+     [
+      26513,
+      120,
+      110
+     ],
+     [
+      26512,
+      14,
+      12
+     ],
+     [
+      26511,
+      6,
+      9
+     ],
+     [
+      26510,
+      5,
+      8
+     ],
+     [
+      26509,
+      12,
+      16
+     ],
+     [
+      26508,
+      150,
+      140
+     ]
+    ],
+    "sell_imb": [
+     6
+    ],
+    "buy_imb": [
+     1
+    ],
+    "poc": 6,
+    "label": "Thin rows 26,509-26,512 = void"
+   },
+   "tip": "Thin rows = price moved too fast for anyone to trade."
+  },
+  {
+   "kind": "point",
+   "num": 4,
+   "title": "Why the void matters.",
+   "body": "Price tends to travel through a void fast when it comes back, and the heavy rows on its edges are where it stops. That's your zone, not the middle of it.",
+   "tip": "Enter at the edge, never inside the void."
+  },
+  {
+   "kind": "point",
+   "num": 5,
+   "title": "How to set it.",
+   "body": "Shrink the rows until the thin ones appear, then stop. Too small and everything looks thin. On an intraday DAX chart, start from a few points and zoom in.",
+   "tip": "Change the row size, not the story."
+  },
+  {
+   "kind": "rule",
+   "title": "THE RULE",
+   "items": [
+    [
+     "Rows too big = ",
+     "NO VOID",
+     ""
+    ],
+    [
+     "Shrink until the ",
+     "THIN ROWS",
+     " show"
+    ],
+    [
+     "Trade the ",
+     "EDGE",
+     ", not the inside"
+    ]
+   ]
+  },
+  {
+   "kind": "cta",
+   "title": "SEND IT",
+   "sub": "To the friend whose profile has five rows for the whole day."
+  }
+ ]
+}
