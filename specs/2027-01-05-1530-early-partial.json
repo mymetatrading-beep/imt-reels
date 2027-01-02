@@ -54,8 +54,8 @@
   "x1": 790,
   "history": 14,
   "yrange": [
-   12,
-   160
+   8,
+   192
   ],
   "pre": 5,
   "reveal": [
@@ -240,15 +240,6 @@
     "seg": 5,
     "at": 0.5,
     "side": "down"
-   },
-   {
-    "candle": 15,
-    "y": 101,
-    "label": "+3R WITHOUT YOU",
-    "kind": "pink",
-    "seg": 6,
-    "at": 0.7,
-    "side": "up"
    }
   ],
   "bubbles": [
